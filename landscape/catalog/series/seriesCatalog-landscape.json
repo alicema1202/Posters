@@ -1,6 +1,6 @@
 {
   "name": "TMDB Top 10 Series Today",
-  "updated": "2026-11-30T04:41:57.522Z",
+  "updated": "2026-12-01T12:31:48.025Z",
   "metas": [
     {
       "id": "tt18224594",
@@ -9,13 +9,13 @@
       "description": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
       "releaseInfo": "2026",
       "rank": 1,
-      "imdbRating": 5.7,
+      "imdbRating": 5.9,
       "imdbId": "tt18224594",
       "genres": [
         "Sci-Fi & Fantasy",
         "Drama"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1796013696308/series-landscape1.png",
+      "poster": "https://posters-rank.vercel.app/image/1796128288259/series-landscape1.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/r80C4KkJcXV1eIJ3F7YGh0FFHbg.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
       "background": "https://image.tmdb.org/t/p/original/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
@@ -24,125 +24,19 @@
       "posterShape": "landscape"
     },
     {
-      "id": "tt7631058",
-      "type": "series",
-      "name": "The Lord of the Rings: The Rings of Power",
-      "description": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
-      "releaseInfo": "2022-",
-      "rank": 2,
-      "imdbRating": 6.8,
-      "imdbId": "tt7631058",
-      "genres": [
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1796013696308/series-landscape2.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/4pPzwFluOzZg9nOXvECZC4bSSlx.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
-      "background": "https://image.tmdb.org/t/p/original/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/qTMn0dFVxT6AreSF2Is2EEKxBZe.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/367506/clearlogo/61e9c86741d69.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "tt39201866",
-      "type": "series",
-      "name": "100 Days of Deception",
-      "description": "Hoping for freedom, Gyeongseong's top pickpocket infiltrates the Japanese colonial government to steal secrets — only to fall for her target's son.",
-      "releaseInfo": "2026",
-      "rank": 3,
-      "imdbRating": 8.5,
-      "imdbId": "tt39201866",
-      "genres": [
-        "Action & Adventure",
-        "Drama"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1796013696308/series-landscape3.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/oSe2Jbep2FZjaLiNiUDpV6DdIF3.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/b1g5Swp1QsRwrx0AoHUkZvdam1m.jpg",
-      "background": "https://image.tmdb.org/t/p/original/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/mZmAXmA08pKl3jVM9GGOc8QKI1P.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/466304/clearlogo/6abb5c7284418.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "tt33043892",
-      "type": "series",
-      "name": "Dexter: Resurrection",
-      "description": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
-      "releaseInfo": "2025-",
-      "rank": 4,
-      "imdbRating": 9,
-      "imdbId": "tt33043892",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1796013696308/series-landscape4.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/9KIliGHB1FcIS39Ucmn1rLLID9C.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
-      "background": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/m146j8Jdfnblx0ApCda8DpfxEEC.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/452595/clearlogo/6866f54158d3a.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "tt23112594",
-      "type": "series",
-      "name": "VisionQuest",
-      "description": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
-      "releaseInfo": "2026",
-      "rank": 5,
-      "imdbRating": 7.7,
-      "imdbId": "tt23112594",
-      "genres": [
-        "Sci-Fi & Fantasy",
-        "Drama"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1796013696308/series-landscape5.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/hzuvw1ypblYg2uJxVgz1dkeIvKd.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
-      "background": "https://image.tmdb.org/t/p/original/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/jfltxthL5nDD14AxOd6gxbBYX6v.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/426606/clearlogo/6aad13a381c66.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "tt31038430",
-      "type": "series",
-      "name": "The Hunting Wives",
-      "description": "Sophie trades New England for East Texas and falls into a wealthy socialite's magnetic orbit — where a clique of housewives hide deadly secrets.",
-      "releaseInfo": "2025-",
-      "rank": 6,
-      "imdbRating": 6.8,
-      "imdbId": "tt31038430",
-      "genres": [
-        "Drama",
-        "Mystery"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1796013696308/series-landscape6.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/toJ1QobboVXbBohqSqTwJ5KXB64.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/iKL02GmejLCGBJr7XHU82vvqA1C.jpg",
-      "background": "https://image.tmdb.org/t/p/original/hfhv6hCXP6U9BCSVESN2zATwO4X.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/eGPv5hOR3owKSKf1iRIM3llP8hH.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/dT0HdklknEGQYkn1dNACIs4IeAt.png",
-      "posterShape": "landscape"
-    },
-    {
       "id": "tt8014982",
       "type": "series",
       "name": "The Body",
       "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
       "releaseInfo": "2026-",
-      "rank": 7,
+      "rank": 2,
       "imdbRating": 7.4,
       "imdbId": "tt8014982",
       "genres": [
         "Mystery",
         "Drama"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1796013696308/series-landscape7.png",
+      "poster": "https://posters-rank.vercel.app/image/1796128288259/series-landscape2.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/nlmZnWtJwn5FnedWF52nHmdkNy.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/195kCuy2RqGaEAZDDpGTx7gBUBZ.jpg",
       "background": "https://image.tmdb.org/t/p/original/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
@@ -151,25 +45,109 @@
       "posterShape": "landscape"
     },
     {
-      "id": "tt5622316",
+      "id": "tt7631058",
       "type": "series",
-      "name": "The Chosen",
-      "description": "The life of Christ through the eyes of those who encountered him.",
-      "releaseInfo": "2019-",
-      "rank": 8,
-      "imdbRating": 9.1,
-      "imdbId": "tt5622316",
+      "name": "The Lord of the Rings: The Rings of Power",
+      "description": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
+      "releaseInfo": "2022-",
+      "rank": 3,
+      "imdbRating": 6.8,
+      "imdbId": "tt7631058",
       "genres": [
         "Action & Adventure",
-        "Family",
+        "Sci-Fi & Fantasy"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1796128288259/series-landscape3.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/4pPzwFluOzZg9nOXvECZC4bSSlx.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+      "background": "https://image.tmdb.org/t/p/original/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/qTMn0dFVxT6AreSF2Is2EEKxBZe.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/367506/clearlogo/61e9c86741d69.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "tt11218290",
+      "type": "series",
+      "name": "Sweetpea",
+      "description": "Rhiannon Lewis doesn't make much of an impression - people walk past her in the street without a second glance. That is until she is pushed over the edge and loses control. Rhiannon's life transforms, but can she keep her killer secret?",
+      "releaseInfo": "2024-",
+      "rank": 4,
+      "imdbRating": 7.2,
+      "imdbId": "tt11218290",
+      "genres": [
+        "Comedy",
         "Drama"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1796013696308/series-landscape8.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/at7IaR8qQ2TguqD4oHlYdbQxfHA.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
-      "background": "https://image.tmdb.org/t/p/original/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/gUGq7l1OtvvKyrNULQZdADqMH6p.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/356992/clearlogo/63bc185f57714.png",
+      "poster": "https://posters-rank.vercel.app/image/1796128288259/series-landscape4.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/iry08bkQ17JZTlCCGnr8jcIeGEq.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/A4A0juWk4ofqP6Q0TFY6CRhcCAa.jpg",
+      "background": "https://image.tmdb.org/t/p/original/xE8SLBIwNQ1kkCz45XDaPYzv0wz.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/oQKspvNx2WJNkKmX9XV6NAkXfnn.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/421654/clearlogo/67079e6e6c881.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "tt39201866",
+      "type": "series",
+      "name": "100 Days of Deception",
+      "description": "Hoping for freedom, Gyeongseong's top pickpocket infiltrates the Japanese colonial government to steal secrets — only to fall for her target's son.",
+      "releaseInfo": "2026",
+      "rank": 5,
+      "imdbRating": 8.5,
+      "imdbId": "tt39201866",
+      "genres": [
+        "Action & Adventure",
+        "Drama"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1796128288259/series-landscape5.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/oSe2Jbep2FZjaLiNiUDpV6DdIF3.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/b1g5Swp1QsRwrx0AoHUkZvdam1m.jpg",
+      "background": "https://image.tmdb.org/t/p/original/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/mZmAXmA08pKl3jVM9GGOc8QKI1P.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/466304/clearlogo/6abb5c7284418.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "tt21952924",
+      "type": "series",
+      "name": "Phony",
+      "description": "After waking up from a freak car accident, Sonny discovers that his mother has been replaced by an impostor.",
+      "releaseInfo": "2026-",
+      "rank": 6,
+      "imdbRating": 6.6,
+      "imdbId": "tt21952924",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Mystery"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1796128288259/series-landscape6.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/cpJPmgFZESC027UcOAJgqWsiJln.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/iCyQc8cSSHkxUHbkvzbC77owALt.jpg",
+      "background": "https://image.tmdb.org/t/p/original/roUD5m2nj6k88azMFsiqBae29cr.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/gUEMXTdjBhAXb6wmLakdcD8Vxmn.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/455844/clearlogo/6abe613969923.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "tt0182576",
+      "type": "series",
+      "name": "Family Guy",
+      "description": "Sick, twisted, politically incorrect and Freakin' Sweet animated series featuring the adventures of the dysfunctional Griffin family. Bumbling Peter and long-suffering Lois have three kids. Stewie (a brilliant but sadistic baby bent on killing his mother and taking over the world), Meg (the oldest, and is the most unpopular girl in town) and Chris (the middle kid, he's not very bright but has a passion for movies). The final member of the family is Brian - a talking dog and much more than a pet, he keeps Stewie in check whilst sipping Martinis and sorting through his own life issues.",
+      "releaseInfo": "1999-",
+      "rank": 7,
+      "imdbRating": 8.1,
+      "imdbId": "tt0182576",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1796128288259/series-landscape7.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/iAzcDIsUU6E18TgJo530j1IDBW0.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/3PFsEuAiyLkWsP4GG6dIV37Q6gu.jpg",
+      "background": "https://image.tmdb.org/t/p/original/jbTqU6BJMufoMnPSlO4ThrcXs3Y.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/woXlNGitaiF5d7jRIwccmdum6fz.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/75978/clearlogo/611b50c631dc2.png",
       "posterShape": "landscape"
     },
     {
@@ -178,7 +156,7 @@
       "name": "Percy Jackson and the Olympians",
       "description": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be.",
       "releaseInfo": "2023-",
-      "rank": 9,
+      "rank": 8,
       "imdbRating": 7,
       "imdbId": "tt12324366",
       "genres": [
@@ -187,7 +165,7 @@
         "Drama",
         "Family"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1796013696308/series-landscape9.png",
+      "poster": "https://posters-rank.vercel.app/image/1796128288259/series-landscape8.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/m2CJO1IFnoem4YEDxq9RdpPKGZT.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
       "background": "https://image.tmdb.org/t/p/original/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
@@ -196,24 +174,45 @@
       "posterShape": "landscape"
     },
     {
-      "id": "tt38734657",
+      "id": "tt0096697",
       "type": "series",
-      "name": "River of No Return",
-      "description": "In the Ming Dynasty, Crown Prince Zhu Zhanji races 2,200 miles from Nanjing to Beijing in 15 days to save himself and the empire.",
-      "releaseInfo": "2026",
+      "name": "The Simpsons",
+      "description": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
+      "releaseInfo": "1989-",
+      "rank": 9,
+      "imdbRating": 8.6,
+      "imdbId": "tt0096697",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1796128288259/series-landscape9.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/meRgydG6BdN9S2jML4fMYWSLdoq.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
+      "background": "https://image.tmdb.org/t/p/original/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/5NW6rUmsJSxtcdL3FgF6vq9Aanr.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/71663/clearlogo/611b473e14b3f.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "tt31038430",
+      "type": "series",
+      "name": "The Hunting Wives",
+      "description": "Sophie trades New England for East Texas and falls into a wealthy socialite's magnetic orbit — where a clique of housewives hide deadly secrets.",
+      "releaseInfo": "2025-",
       "rank": 10,
-      "imdbRating": null,
-      "imdbId": "tt38734657",
+      "imdbRating": 6.8,
+      "imdbId": "tt31038430",
       "genres": [
         "Drama",
-        "Action & Adventure"
+        "Mystery"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1796013696308/series-landscape10.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/sU7c8TYiCbV5Oljza2iPFdx472v.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/7fo6B7Wm75WwIlCZP17ohjUjdLd.jpg",
-      "background": "https://image.tmdb.org/t/p/original/pFTGCQ3oVhFkuOCjnvCPeVsQBaL.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/z6ZftyKsDKdFgAXNbsS9N3aRsvs.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/bgwzAEOFhhaUrOUixUf5Z9LKJhX.png",
+      "poster": "https://posters-rank.vercel.app/image/1796128288259/series-landscape10.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/toJ1QobboVXbBohqSqTwJ5KXB64.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/iKL02GmejLCGBJr7XHU82vvqA1C.jpg",
+      "background": "https://image.tmdb.org/t/p/original/hfhv6hCXP6U9BCSVESN2zATwO4X.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/eGPv5hOR3owKSKf1iRIM3llP8hH.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/dT0HdklknEGQYkn1dNACIs4IeAt.png",
       "posterShape": "landscape"
     }
   ]
