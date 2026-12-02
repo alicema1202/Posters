@@ -294,7 +294,20 @@ async function getIMDBRating(imdbId) {
 
     return imdb ?? null;
 }
+// The rating is optional: if MDBList fails (e.g. HTTP 429 once the key's
+// quota is used up), leave it out instead of failing the whole update.
 async function getIMDBRating2(type, tmdbID) {
+    try {
+        return await fetchMDBListRating(type, tmdbID);
+    } catch (error) {
+        console.warn(
+            `MDBList rating unavailable for ${type} ${tmdbID}:`,
+            error.message
+        );
+        return null;
+    }
+}
+async function fetchMDBListRating(type, tmdbID) {
     const response = await fetch(
         `https://api.mdblist.com/rating/${type}/imdb?apikey=${MDBLIST_KEY}`,
         {
@@ -543,7 +556,6 @@ async function getTopMovies() {
             }
 
             const imdbId = await getIMDbId("movie", movie.id);
-            const imdbRating = await getIMDBRating2("movie", movie.id);
 
             if (await isAnime("movie", movie.id)) {
 
@@ -580,6 +592,8 @@ async function getTopMovies() {
 
                 continue;
             }
+
+            const imdbRating = await getIMDBRating2("movie", movie.id);
 
             const images =
                 await getImages(
@@ -672,7 +686,6 @@ async function getTopSeries() {
 
         const externalIds = await getExternalIds("tv", show.id);
         const imdbId = externalIds.imdb_id || null;
-        const imdbRating = await getIMDBRating2("show", show.id);
 
         if (series.length >= 10) {
             break;
@@ -731,6 +744,8 @@ async function getTopSeries() {
                 details,
                 "series"
             );
+
+        const imdbRating = await getIMDBRating2("show", show.id);
 
         const images =
             await getImages(
