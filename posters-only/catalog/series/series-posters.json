@@ -1,6 +1,6 @@
 {
   "name": "TMDB Top 10 Series Today",
-  "updated": "2026-12-02T20:22:59.695Z",
+  "updated": "2026-12-03T22:27:43.607Z",
   "metas": [
     {
       "id": "tt37433759",
@@ -9,18 +9,18 @@
       "description": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
       "releaseInfo": "2026-",
       "rank": 1,
-      "imdbRating": null,
+      "imdbRating": 5.2,
       "imdbId": "tt37433759",
       "genres": [
         "War & Politics",
         "Drama",
         "Crime"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1796242971334/series-1.png",
+      "poster": "https://posters-rank.vercel.app/image/1796336852724/series-1.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/siNoW8QsO3yxiIw0waCejorzYzW.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
-      "background": "https://posters-rank.vercel.app/image/1796242971334/series-landscape1.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/7cR920YYq4I54HFfcBvmE2BGskL.jpg"
+      "background": "https://posters-rank.vercel.app/image/1796336852724/series-landscape1.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/9ZXE4CBdctR6GZTr4fwPasCfgAj.jpg"
     },
     {
       "id": "tt15203646",
@@ -29,36 +29,17 @@
       "description": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
       "releaseInfo": "2024-",
       "rank": 2,
-      "imdbRating": null,
+      "imdbRating": 7.4,
       "imdbId": "tt15203646",
       "genres": [
         "Comedy",
         "Crime"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1796242971334/series-2.png",
+      "poster": "https://posters-rank.vercel.app/image/1796336852724/series-2.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/gqPiai7K6mgxNr2O712iaA2EEbe.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
-      "background": "https://posters-rank.vercel.app/image/1796242971334/series-landscape2.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/ySVY5C62BXWOHGfS5KdQDbuWbpM.jpg"
-    },
-    {
-      "id": "tt18224594",
-      "type": "series",
-      "name": "Blade Runner 2099",
-      "description": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
-      "releaseInfo": "2026",
-      "rank": 3,
-      "imdbRating": null,
-      "imdbId": "tt18224594",
-      "genres": [
-        "Sci-Fi & Fantasy",
-        "Drama"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1796242971334/series-3.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/r80C4KkJcXV1eIJ3F7YGh0FFHbg.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-      "background": "https://posters-rank.vercel.app/image/1796242971334/series-landscape3.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/r2NdpdzuyeZEn0AdPk1d8iXnVJm.jpg"
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/sDbpr5VoxlcQvzvWFECr7bXCAwg.jpg",
+      "background": "https://posters-rank.vercel.app/image/1796336852724/series-landscape2.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/jFDfVnNyTn9AuQKOTb1FfPjUNUM.jpg"
     },
     {
       "id": "tt8014982",
@@ -66,37 +47,18 @@
       "name": "The Body",
       "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
       "releaseInfo": "2026-",
-      "rank": 4,
-      "imdbRating": null,
+      "rank": 3,
+      "imdbRating": 7.3,
       "imdbId": "tt8014982",
       "genres": [
         "Mystery",
         "Drama"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1796242971334/series-4.png",
+      "poster": "https://posters-rank.vercel.app/image/1796336852724/series-3.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/nlmZnWtJwn5FnedWF52nHmdkNy.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/195kCuy2RqGaEAZDDpGTx7gBUBZ.jpg",
-      "background": "https://posters-rank.vercel.app/image/1796242971334/series-landscape4.png",
+      "background": "https://posters-rank.vercel.app/image/1796336852724/series-landscape3.png",
       "backdropPoster": "https://image.tmdb.org/t/p/original/p5kAcb0ve2RWOe0i1H8KRsUYl38.jpg"
-    },
-    {
-      "id": "tt7631058",
-      "type": "series",
-      "name": "The Lord of the Rings: The Rings of Power",
-      "description": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
-      "releaseInfo": "2022-",
-      "rank": 5,
-      "imdbRating": null,
-      "imdbId": "tt7631058",
-      "genres": [
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1796242971334/series-5.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/4pPzwFluOzZg9nOXvECZC4bSSlx.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
-      "background": "https://posters-rank.vercel.app/image/1796242971334/series-landscape5.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/qTMn0dFVxT6AreSF2Is2EEKxBZe.jpg"
     },
     {
       "id": "tt12004706",
@@ -104,76 +66,75 @@
       "name": "Panchayat",
       "description": "Panchayat is a comedy-drama, which captures the journey of an engineering graduate Abhishek, who for lack of a better job option joins as secretary of a panchayat office in a remote village of Uttar Pradesh. Stuck between crazy villagers and a difficult village lifestyle Abhishek starts his job with the sole motivation of getting out of there as soon as possible, for which he even prepares for CAT.",
       "releaseInfo": "2020-",
-      "rank": 6,
-      "imdbRating": null,
+      "rank": 4,
+      "imdbRating": 9,
       "imdbId": "tt12004706",
       "genres": [
         "Comedy",
         "Drama"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1796242971334/series-6.png",
-      "HDPoster": null,
+      "poster": "https://posters-rank.vercel.app/image/1796336852724/series-4.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/nbUL7IsDoqFzer3hUfhFQWnxs1s.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/88SrKf1qnkhiCUp4HYkETyWPuoy.jpg",
-      "background": "https://posters-rank.vercel.app/image/1796242971334/series-landscape6.png",
-      "backdropPoster": null
+      "background": "https://posters-rank.vercel.app/image/1796336852724/series-landscape4.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/yPSjjb0XpjXBiJwjlWCc40ZSG1P.jpg"
     },
     {
-      "id": "tt39201866",
+      "id": "tt18224594",
       "type": "series",
-      "name": "100 Days of Deception",
-      "description": "Hoping for freedom, Gyeongseong's top pickpocket infiltrates the Japanese colonial government to steal secrets — only to fall for her target's son.",
+      "name": "Blade Runner 2099",
+      "description": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
+      "releaseInfo": "2026",
+      "rank": 5,
+      "imdbRating": 6.1,
+      "imdbId": "tt18224594",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Drama"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1796336852724/series-5.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/r80C4KkJcXV1eIJ3F7YGh0FFHbg.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+      "background": "https://posters-rank.vercel.app/image/1796336852724/series-landscape5.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/r2NdpdzuyeZEn0AdPk1d8iXnVJm.jpg"
+    },
+    {
+      "id": "tt7631058",
+      "type": "series",
+      "name": "The Lord of the Rings: The Rings of Power",
+      "description": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
+      "releaseInfo": "2022-",
+      "rank": 6,
+      "imdbRating": 6.8,
+      "imdbId": "tt7631058",
+      "genres": [
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1796336852724/series-6.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/4pPzwFluOzZg9nOXvECZC4bSSlx.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+      "background": "https://posters-rank.vercel.app/image/1796336852724/series-landscape6.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/qTMn0dFVxT6AreSF2Is2EEKxBZe.jpg"
+    },
+    {
+      "id": "tt38811120",
+      "type": "series",
+      "name": "The Good Boss",
+      "description": "In the Motor Valley, the stubborn manager of a steering-wheel factory struggles to maintain control of his family business—and his own life.",
       "releaseInfo": "2026",
       "rank": 7,
       "imdbRating": null,
-      "imdbId": "tt39201866",
-      "genres": [
-        "Action & Adventure",
-        "Drama"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1796242971334/series-7.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/oSe2Jbep2FZjaLiNiUDpV6DdIF3.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/b1g5Swp1QsRwrx0AoHUkZvdam1m.jpg",
-      "background": "https://posters-rank.vercel.app/image/1796242971334/series-landscape7.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/mZmAXmA08pKl3jVM9GGOc8QKI1P.jpg"
-    },
-    {
-      "id": "tt21952924",
-      "type": "series",
-      "name": "Phony",
-      "description": "After waking up from a freak car accident, Sonny discovers that his mother has been replaced by an impostor.",
-      "releaseInfo": "2026-",
-      "rank": 8,
-      "imdbRating": null,
-      "imdbId": "tt21952924",
+      "imdbId": "tt38811120",
       "genres": [
         "Comedy",
-        "Drama",
-        "Mystery"
+        "Drama"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1796242971334/series-8.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/cpJPmgFZESC027UcOAJgqWsiJln.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/iCyQc8cSSHkxUHbkvzbC77owALt.jpg",
-      "background": "https://posters-rank.vercel.app/image/1796242971334/series-landscape8.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/gUEMXTdjBhAXb6wmLakdcD8Vxmn.jpg"
-    },
-    {
-      "id": "tt31038430",
-      "type": "series",
-      "name": "The Hunting Wives",
-      "description": "Sophie trades New England for East Texas and falls into a wealthy socialite's magnetic orbit — where a clique of housewives hide deadly secrets.",
-      "releaseInfo": "2025-",
-      "rank": 9,
-      "imdbRating": null,
-      "imdbId": "tt31038430",
-      "genres": [
-        "Drama",
-        "Mystery"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1796242971334/series-9.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/toJ1QobboVXbBohqSqTwJ5KXB64.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/iKL02GmejLCGBJr7XHU82vvqA1C.jpg",
-      "background": "https://posters-rank.vercel.app/image/1796242971334/series-landscape9.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/eGPv5hOR3owKSKf1iRIM3llP8hH.jpg"
+      "poster": "https://posters-rank.vercel.app/image/1796336852724/series-7.png",
+      "HDPoster": null,
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/1DS9nmLoAslzvUdHeQ3sMoKEqCt.jpg",
+      "background": "https://posters-rank.vercel.app/image/1796336852724/series-landscape7.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/t7i2GK5JiKaTzspMLI2hptdqaBk.jpg"
     },
     {
       "id": "tt33043892",
@@ -181,19 +142,58 @@
       "name": "Dexter: Resurrection",
       "description": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
       "releaseInfo": "2025-",
-      "rank": 10,
-      "imdbRating": null,
+      "rank": 8,
+      "imdbRating": 9,
       "imdbId": "tt33043892",
       "genres": [
         "Crime",
         "Drama",
         "Mystery"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1796242971334/series-10.png",
+      "poster": "https://posters-rank.vercel.app/image/1796336852724/series-8.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/9KIliGHB1FcIS39Ucmn1rLLID9C.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
-      "background": "https://posters-rank.vercel.app/image/1796242971334/series-landscape10.png",
+      "background": "https://posters-rank.vercel.app/image/1796336852724/series-landscape8.png",
       "backdropPoster": "https://image.tmdb.org/t/p/original/m146j8Jdfnblx0ApCda8DpfxEEC.jpg"
+    },
+    {
+      "id": "tt31510819",
+      "type": "series",
+      "name": "MobLand",
+      "description": "Two mob families clash in a war that threatens to topple empires and lives.",
+      "releaseInfo": "2025-",
+      "rank": 9,
+      "imdbRating": 8.4,
+      "imdbId": "tt31510819",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1796336852724/series-9.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/rR5GRDRAwwA4O9YuagQmxxciTKw.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
+      "background": "https://posters-rank.vercel.app/image/1796336852724/series-landscape9.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/o38vOfVhLq1wtgDVCoE4HRDDl30.jpg"
+    },
+    {
+      "id": "tt16358384",
+      "type": "series",
+      "name": "Tulsa King",
+      "description": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
+      "releaseInfo": "2022-",
+      "rank": 10,
+      "imdbRating": 7.9,
+      "imdbId": "tt16358384",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Comedy"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1796336852724/series-10.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/ro6mCt4rHkSrLpu86pphY8Jn2lb.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
+      "background": "https://posters-rank.vercel.app/image/1796336852724/series-landscape10.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/yxWDzf7cFQIL99m0o8iu4rrzzWr.jpg"
     }
   ]
 }
