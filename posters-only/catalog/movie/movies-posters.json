@@ -1,6 +1,6 @@
 {
   "name": "TMDB Top 10 Movies Today",
-  "updated": "2026-12-03T22:27:43.607Z",
+  "updated": "2026-12-04T11:46:43.129Z",
   "metas": [
     {
       "id": "tt16995302",
@@ -17,19 +17,38 @@
       ],
       "imdbRating": null,
       "imdbId": "tt16995302",
-      "poster": "https://posters-rank.vercel.app/image/1796336852724/movie-1.png",
+      "poster": "https://posters-rank.vercel.app/image/1796384788234/movie-1.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/oxYK7kX7Vq9BaheUIJVHlap2Vfb.jpg",
-      "background": "https://posters-rank.vercel.app/image/1796336852724/movie-landscape1.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/h2GJOJrQwDPFStE8GNSrJwQptDO.jpg"
+      "background": "https://posters-rank.vercel.app/image/1796384788234/movie-landscape1.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/eWr5OuyZujStj36RNsentrPM9qY.jpg"
+    },
+    {
+      "id": "tt39107065",
+      "type": "movie",
+      "name": "My Crazy Feminist Girlfriend",
+      "description": "A first love comes back into your life after seven years, but this time, she’s a fiercely committed feminist who is unwavering in her beliefs. What follows is a clash of romance and principles, where neither 'love' nor 'rights' is up for compromise.",
+      "releaseInfo": "2026",
+      "rank": 2,
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "imdbRating": null,
+      "imdbId": "tt39107065",
+      "poster": "https://posters-rank.vercel.app/image/1796384788234/movie-2.png",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/wifnHZrBBmCdV3qlnFNQVoOV2su.jpg",
+      "HDPoster": null,
+      "background": "https://posters-rank.vercel.app/image/1796384788234/movie-landscape2.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/x1ucdJrMoc0DenSkMFeJ9iW7B90.jpg"
     },
     {
       "id": "tt34691287",
       "type": "movie",
       "name": "In a Holidaze",
-      "description": "After making a romantic mistake of epic proportions, an aimless twentysomething finds herself trapped in a holiday time-loop, forced to relive the same Christmas at her family’s cabin until she discovers what truly makes her happy.",
+      "description": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
       "releaseInfo": "2026",
-      "rank": 2,
+      "rank": 3,
       "genres": [
         "Romance",
         "Comedy",
@@ -37,31 +56,11 @@
       ],
       "imdbRating": null,
       "imdbId": "tt34691287",
-      "poster": "https://posters-rank.vercel.app/image/1796336852724/movie-2.png",
+      "poster": "https://posters-rank.vercel.app/image/1796384788234/movie-3.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/h70BqO9hEID6RoTZmZBs7uv2ZFa.jpg",
-      "background": "https://posters-rank.vercel.app/image/1796336852724/movie-landscape2.png",
+      "background": "https://posters-rank.vercel.app/image/1796384788234/movie-landscape3.png",
       "backdropPoster": "https://image.tmdb.org/t/p/original/4kDsH71VgJfSf0k280uZFpyvMFX.jpg"
-    },
-    {
-      "id": "tt22084616",
-      "type": "movie",
-      "name": "Spider-Man: Brand New Day",
-      "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
-      "releaseInfo": "2026",
-      "rank": 3,
-      "genres": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": 7.9,
-      "imdbId": "tt22084616",
-      "poster": "https://posters-rank.vercel.app/image/1796336852724/movie-3.png",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-      "HDPoster": "https://image.tmdb.org/t/p/original/f9mM7tDrZ3LlHPQu9I5A6TTxTb9.jpg",
-      "background": "https://posters-rank.vercel.app/image/1796336852724/movie-landscape3.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/yxOxOBxspl3NgC676W62G02g1cR.jpg"
     },
     {
       "id": "tt28535715",
@@ -75,30 +74,31 @@
       ],
       "imdbRating": 6.5,
       "imdbId": "tt28535715",
-      "poster": "https://posters-rank.vercel.app/image/1796336852724/movie-4.png",
+      "poster": "https://posters-rank.vercel.app/image/1796384788234/movie-4.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/91YzpW8dA5IUj3rsTdsxtC1OVvQ.jpg",
-      "background": "https://posters-rank.vercel.app/image/1796336852724/movie-landscape4.png",
+      "background": "https://posters-rank.vercel.app/image/1796384788234/movie-landscape4.png",
       "backdropPoster": "https://image.tmdb.org/t/p/original/jlmhrUgJ4oigabcysbEkfgR4QUu.jpg"
     },
     {
-      "id": "tt39107065",
+      "id": "tt22084616",
       "type": "movie",
-      "name": "My Crazy Feminist Girlfriend",
-      "description": "After seven years, his ex returns as an unapologetic feminist, clashing head-on without compromising \"love\" nor \"rights.\"",
+      "name": "Spider-Man: Brand New Day",
+      "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "releaseInfo": "2026",
       "rank": 5,
       "genres": [
-        "Romance",
-        "Comedy"
+        "Science Fiction",
+        "Action",
+        "Adventure"
       ],
-      "imdbRating": null,
-      "imdbId": "tt39107065",
-      "poster": "https://posters-rank.vercel.app/image/1796336852724/movie-5.png",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/wifnHZrBBmCdV3qlnFNQVoOV2su.jpg",
-      "HDPoster": null,
-      "background": "https://posters-rank.vercel.app/image/1796336852724/movie-landscape5.png",
-      "backdropPoster": null
+      "imdbRating": 7.9,
+      "imdbId": "tt22084616",
+      "poster": "https://posters-rank.vercel.app/image/1796384788234/movie-5.png",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "HDPoster": "https://image.tmdb.org/t/p/original/f9mM7tDrZ3LlHPQu9I5A6TTxTb9.jpg",
+      "background": "https://posters-rank.vercel.app/image/1796384788234/movie-landscape5.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/yxOxOBxspl3NgC676W62G02g1cR.jpg"
     },
     {
       "id": "tt33764258",
@@ -114,11 +114,51 @@
       ],
       "imdbRating": 8.3,
       "imdbId": "tt33764258",
-      "poster": "https://posters-rank.vercel.app/image/1796336852724/movie-6.png",
+      "poster": "https://posters-rank.vercel.app/image/1796384788234/movie-6.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/wkEZ7YmWdn7GeFBoNz2RAiLlwDB.jpg",
-      "background": "https://posters-rank.vercel.app/image/1796336852724/movie-landscape6.png",
+      "background": "https://posters-rank.vercel.app/image/1796384788234/movie-landscape6.png",
       "backdropPoster": "https://image.tmdb.org/t/p/original/ugEXTmwvFj8oqOui6ZwXjQgSwAp.jpg"
+    },
+    {
+      "id": "tt38192494",
+      "type": "movie",
+      "name": "Scene",
+      "description": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
+      "releaseInfo": "2026",
+      "rank": 7,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Crime",
+        "Action"
+      ],
+      "imdbRating": 8.1,
+      "imdbId": "tt38192494",
+      "poster": "https://posters-rank.vercel.app/image/1796384788234/movie-7.png",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+      "HDPoster": null,
+      "background": "https://posters-rank.vercel.app/image/1796384788234/movie-landscape7.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/f7FFHDlftxO59zoCYA5sVVc2wvK.jpg"
+    },
+    {
+      "id": "tt39370903",
+      "type": "movie",
+      "name": "Secrets",
+      "description": "A single mother’s carefully rebuilt life with her daughter is threatened when her dark, violent past resurfaces, forcing her to confront old wounds and hidden truths that could unravel everything she has fought for.",
+      "releaseInfo": "2026",
+      "rank": 8,
+      "genres": [
+        "Thriller",
+        "Drama"
+      ],
+      "imdbRating": null,
+      "imdbId": "tt39370903",
+      "poster": "https://posters-rank.vercel.app/image/1796384788234/movie-8.png",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/pyfRUmKa0m74Te86Cem5tJk1GM6.jpg",
+      "HDPoster": null,
+      "background": "https://posters-rank.vercel.app/image/1796384788234/movie-landscape8.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/nmJMx2pZxrewgyyUfnGuZvmgZVW.jpg"
     },
     {
       "id": "tt27419420",
@@ -126,17 +166,17 @@
       "name": "Street Fighter",
       "description": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
       "releaseInfo": "2026",
-      "rank": 7,
+      "rank": 9,
       "genres": [
         "Action",
         "Fantasy"
       ],
       "imdbRating": 5.9,
       "imdbId": "tt27419420",
-      "poster": "https://posters-rank.vercel.app/image/1796336852724/movie-7.png",
+      "poster": "https://posters-rank.vercel.app/image/1796384788234/movie-9.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/6kJENBnZsVZuhYTSR3zZi6FUe30.jpg",
-      "background": "https://posters-rank.vercel.app/image/1796336852724/movie-landscape7.png",
+      "background": "https://posters-rank.vercel.app/image/1796384788234/movie-landscape9.png",
       "backdropPoster": "https://image.tmdb.org/t/p/original/LqIboqIkbEJ0LXcfrY9Tk5uawL.jpg"
     },
     {
@@ -145,58 +185,18 @@
       "name": "LA BOLA NEGRA",
       "description": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
       "releaseInfo": "2026",
-      "rank": 8,
+      "rank": 10,
       "genres": [
         "Drama",
         "War"
       ],
       "imdbRating": 8.2,
       "imdbId": "tt35511966",
-      "poster": "https://posters-rank.vercel.app/image/1796336852724/movie-8.png",
+      "poster": "https://posters-rank.vercel.app/image/1796384788234/movie-10.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg",
       "HDPoster": null,
-      "background": "https://posters-rank.vercel.app/image/1796336852724/movie-landscape8.png",
+      "background": "https://posters-rank.vercel.app/image/1796384788234/movie-landscape10.png",
       "backdropPoster": "https://image.tmdb.org/t/p/original/ymGR2TJufnaHy4FRlwSVHGZ83HG.jpg"
-    },
-    {
-      "id": "tt35538033",
-      "type": "movie",
-      "name": "Resident Evil",
-      "description": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
-      "releaseInfo": "2026",
-      "rank": 9,
-      "genres": [
-        "Horror",
-        "Science Fiction",
-        "Adventure"
-      ],
-      "imdbRating": 7.4,
-      "imdbId": "tt35538033",
-      "poster": "https://posters-rank.vercel.app/image/1796336852724/movie-9.png",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
-      "HDPoster": "https://image.tmdb.org/t/p/original/qBzH6VAkjYTGP4MGvMYGasu8ZA0.jpg",
-      "background": "https://posters-rank.vercel.app/image/1796336852724/movie-landscape9.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/9YzsMLLSpCbAiDiEXlwkZr3m5Ri.jpg"
-    },
-    {
-      "id": "tt21285562",
-      "type": "movie",
-      "name": "The Dog Stars",
-      "description": "After the world's population has been ravaged by a pandemic, a man lives a lonesome existence in a Colorado airplane hangar with his dog and a dour gunman he has befriended. When a mysterious transmission comes through on the radio while he’s flying his old Cessna, it sparks a hunt for the provenance of the sound.",
-      "releaseInfo": "2026",
-      "rank": 10,
-      "genres": [
-        "Action",
-        "Thriller",
-        "Science Fiction"
-      ],
-      "imdbRating": 6.2,
-      "imdbId": "tt21285562",
-      "poster": "https://posters-rank.vercel.app/image/1796336852724/movie-10.png",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/5O616X9vmRzQdB68PHzBewPittd.jpg",
-      "HDPoster": "https://image.tmdb.org/t/p/original/qWlpfLSP704hXccHMoJCqoOanMr.jpg",
-      "background": "https://posters-rank.vercel.app/image/1796336852724/movie-landscape10.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/o3TY0dc236CM7eMwAsyghcXIzBL.jpg"
     }
   ]
 }
