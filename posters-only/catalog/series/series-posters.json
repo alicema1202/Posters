@@ -1,52 +1,14 @@
 {
   "name": "TMDB Top 10 Series Today",
-  "updated": "2026-12-05T04:51:41.254Z",
+  "updated": "2026-12-06T04:28:10.442Z",
   "metas": [
-    {
-      "id": "tt14379784",
-      "type": "series",
-      "name": "The Devil's Hour",
-      "description": "Lucy wakes every night at exactly 3:33 am. Nothing in her life has made sense for a long time. But the answers are out there, somewhere, at the end of a trail of brutal murders.",
-      "releaseInfo": "2022-2024",
-      "rank": 1,
-      "imdbRating": 7.6,
-      "imdbId": "tt14379784",
-      "genres": [
-        "Mystery",
-        "Crime",
-        "Drama"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1796446293012/series-1.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/lvYp556Ilf8fkYswhwnB0j1JTQP.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/na9wvf1AM1RUI6UuMYb6QmhKeg2.jpg",
-      "background": "https://posters-rank.vercel.app/image/1796446293012/series-landscape1.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/xng621ZRRlbnrYsOGPTd4ijSMTP.jpg"
-    },
-    {
-      "id": "tt36475261",
-      "type": "series",
-      "name": "Pride and Prejudice",
-      "description": "When wealthy bachelors arrive in their neighbourhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr Bingley, while Elizabeth clashes with Bingley's proud friend, Mr Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love.",
-      "releaseInfo": "2026",
-      "rank": 2,
-      "imdbRating": null,
-      "imdbId": "tt36475261",
-      "genres": [
-        "Drama"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1796446293012/series-2.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/mzHysUfpfysFb8j3NwHlPOeC1rg.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/aqJpnEB4Vo6ergqMD7Sc2G7T1pe.jpg",
-      "background": "https://posters-rank.vercel.app/image/1796446293012/series-landscape2.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/j6QCaIXstEjxKi0XgqRL7yuHRIz.jpg"
-    },
     {
       "id": "tt33043892",
       "type": "series",
       "name": "Dexter: Resurrection",
       "description": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
       "releaseInfo": "2025-",
-      "rank": 3,
+      "rank": 1,
       "imdbRating": 9,
       "imdbId": "tt33043892",
       "genres": [
@@ -54,11 +16,31 @@
         "Drama",
         "Mystery"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1796446293012/series-3.png",
+      "poster": "https://posters-rank.vercel.app/image/1796531281824/series-1.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/9KIliGHB1FcIS39Ucmn1rLLID9C.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
-      "background": "https://posters-rank.vercel.app/image/1796446293012/series-landscape3.png",
+      "background": "https://posters-rank.vercel.app/image/1796531281824/series-landscape1.png",
       "backdropPoster": "https://image.tmdb.org/t/p/original/m146j8Jdfnblx0ApCda8DpfxEEC.jpg"
+    },
+    {
+      "id": "tt14379784",
+      "type": "series",
+      "name": "The Devil's Hour",
+      "description": "Lucy wakes every night at exactly 3:33 am. Nothing in her life has made sense for a long time. But the answers are out there, somewhere, at the end of a trail of brutal murders.",
+      "releaseInfo": "2022-2026",
+      "rank": 2,
+      "imdbRating": 7.6,
+      "imdbId": "tt14379784",
+      "genres": [
+        "Mystery",
+        "Crime",
+        "Drama"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1796531281824/series-2.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/lvYp556Ilf8fkYswhwnB0j1JTQP.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/na9wvf1AM1RUI6UuMYb6QmhKeg2.jpg",
+      "background": "https://posters-rank.vercel.app/image/1796531281824/series-landscape2.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/bIu2xuurcIXVyfQecjiZVMUc4tF.jpg"
     },
     {
       "id": "tt37433759",
@@ -66,7 +48,7 @@
       "name": "Trinity",
       "description": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
       "releaseInfo": "2026-",
-      "rank": 4,
+      "rank": 3,
       "imdbRating": 5,
       "imdbId": "tt37433759",
       "genres": [
@@ -74,70 +56,11 @@
         "Drama",
         "Crime"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1796446293012/series-4.png",
+      "poster": "https://posters-rank.vercel.app/image/1796531281824/series-3.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/siNoW8QsO3yxiIw0waCejorzYzW.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
-      "background": "https://posters-rank.vercel.app/image/1796446293012/series-landscape4.png",
+      "background": "https://posters-rank.vercel.app/image/1796531281824/series-landscape3.png",
       "backdropPoster": "https://image.tmdb.org/t/p/original/495AEsJ2FvHlkyA8eETiESiqplr.jpg"
-    },
-    {
-      "id": "tt32375763",
-      "type": "series",
-      "name": "12 12 12",
-      "description": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
-      "releaseInfo": "2026-",
-      "rank": 5,
-      "imdbRating": 5.6,
-      "imdbId": "tt32375763",
-      "genres": [
-        "Action & Adventure",
-        "Crime",
-        "Drama"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1796446293012/series-5.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/6whFyOhqKUsjyJYQvXXadEMkse0.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-      "background": "https://posters-rank.vercel.app/image/1796446293012/series-landscape5.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/ySZ6MbJtojdeT4T8Op1tC9B7rZL.jpg"
-    },
-    {
-      "id": "tt16358384",
-      "type": "series",
-      "name": "Tulsa King",
-      "description": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
-      "releaseInfo": "2022-",
-      "rank": 6,
-      "imdbRating": 7.9,
-      "imdbId": "tt16358384",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Comedy"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1796446293012/series-6.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/ro6mCt4rHkSrLpu86pphY8Jn2lb.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
-      "background": "https://posters-rank.vercel.app/image/1796446293012/series-landscape6.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/yxWDzf7cFQIL99m0o8iu4rrzzWr.jpg"
-    },
-    {
-      "id": "tt8014982",
-      "type": "series",
-      "name": "The Body",
-      "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
-      "releaseInfo": "2026-",
-      "rank": 7,
-      "imdbRating": 7.3,
-      "imdbId": "tt8014982",
-      "genres": [
-        "Mystery",
-        "Drama"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1796446293012/series-7.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/nlmZnWtJwn5FnedWF52nHmdkNy.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/195kCuy2RqGaEAZDDpGTx7gBUBZ.jpg",
-      "background": "https://posters-rank.vercel.app/image/1796446293012/series-landscape7.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/p5kAcb0ve2RWOe0i1H8KRsUYl38.jpg"
     },
     {
       "id": "tt18224594",
@@ -145,56 +68,131 @@
       "name": "Blade Runner 2099",
       "description": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
       "releaseInfo": "2026",
-      "rank": 8,
+      "rank": 4,
       "imdbRating": 6.2,
       "imdbId": "tt18224594",
       "genres": [
         "Sci-Fi & Fantasy",
         "Drama"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1796446293012/series-8.png",
+      "poster": "https://posters-rank.vercel.app/image/1796531281824/series-4.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/qyZrgDkR5vGDjfGJBKdkFZ4cKyr.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-      "background": "https://posters-rank.vercel.app/image/1796446293012/series-landscape8.png",
+      "background": "https://posters-rank.vercel.app/image/1796531281824/series-landscape4.png",
       "backdropPoster": "https://image.tmdb.org/t/p/original/r2NdpdzuyeZEn0AdPk1d8iXnVJm.jpg"
     },
     {
-      "id": "tt26598805",
+      "id": "tt8014982",
       "type": "series",
-      "name": "Nocturne",
-      "description": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
+      "name": "The Body",
+      "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
       "releaseInfo": "2026-",
-      "rank": 9,
-      "imdbRating": 7.4,
-      "imdbId": "tt26598805",
+      "rank": 5,
+      "imdbRating": 7.3,
+      "imdbId": "tt8014982",
       "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
+        "Mystery",
+        "Drama"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1796446293012/series-9.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/4drDox9ypUrAProgRNSQjrr6zQR.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
-      "background": "https://posters-rank.vercel.app/image/1796446293012/series-landscape9.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/yllwzRiqYnUXSV4TwvQz0MVstGL.jpg"
+      "poster": "https://posters-rank.vercel.app/image/1796531281824/series-5.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/nlmZnWtJwn5FnedWF52nHmdkNy.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/195kCuy2RqGaEAZDDpGTx7gBUBZ.jpg",
+      "background": "https://posters-rank.vercel.app/image/1796531281824/series-landscape5.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/p5kAcb0ve2RWOe0i1H8KRsUYl38.jpg"
     },
     {
-      "id": "tt39749939",
+      "id": "tt36475261",
       "type": "series",
-      "name": "Empress of Flames",
-      "description": "Born of royal blood, a fallen princess weaves through treachery and betrayal, trading her virtue for vengeance in a bid to reclaim her throne.",
+      "name": "Pride and Prejudice",
+      "description": "When wealthy bachelors arrive in their neighbourhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr Bingley, while Elizabeth clashes with Bingley's proud friend, Mr Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love.",
       "releaseInfo": "2026",
-      "rank": 10,
-      "imdbRating": null,
-      "imdbId": "tt39749939",
+      "rank": 6,
+      "imdbRating": 6.3,
+      "imdbId": "tt36475261",
       "genres": [
         "Drama"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1796446293012/series-10.png",
+      "poster": "https://posters-rank.vercel.app/image/1796531281824/series-6.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/mzHysUfpfysFb8j3NwHlPOeC1rg.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
+      "background": "https://posters-rank.vercel.app/image/1796531281824/series-landscape6.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/j6QCaIXstEjxKi0XgqRL7yuHRIz.jpg"
+    },
+    {
+      "id": "tt28756872",
+      "type": "series",
+      "name": "All the Love Our Hearts Carry",
+      "description": "Across three generations and three countries, six couples discover how love, and the wounds it leaves behind, pass from one generation to the next.",
+      "releaseInfo": "2026-",
+      "rank": 7,
+      "imdbRating": null,
+      "imdbId": "tt28756872",
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1796531281824/series-7.png",
       "HDPoster": null,
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
-      "background": "https://posters-rank.vercel.app/image/1796446293012/series-landscape10.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/wQG5U6nzAgGrDLu6M4o1NMCv7h2.jpg"
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
+      "background": "https://posters-rank.vercel.app/image/1796531281824/series-landscape7.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/jKfdaZm6UmciTygqkZwRXSVURUj.jpg"
+    },
+    {
+      "id": "tt16358384",
+      "type": "series",
+      "name": "Tulsa King",
+      "description": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
+      "releaseInfo": "2022-",
+      "rank": 8,
+      "imdbRating": 7.9,
+      "imdbId": "tt16358384",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Comedy"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1796531281824/series-8.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/ro6mCt4rHkSrLpu86pphY8Jn2lb.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
+      "background": "https://posters-rank.vercel.app/image/1796531281824/series-landscape8.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/yxWDzf7cFQIL99m0o8iu4rrzzWr.jpg"
+    },
+    {
+      "id": "tt23112594",
+      "type": "series",
+      "name": "VisionQuest",
+      "description": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
+      "releaseInfo": "2026",
+      "rank": 9,
+      "imdbRating": 7.7,
+      "imdbId": "tt23112594",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Drama"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1796531281824/series-9.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/hzuvw1ypblYg2uJxVgz1dkeIvKd.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/9GYdl2JK4a8y3WfL3CA4sBPQuTq.jpg",
+      "background": "https://posters-rank.vercel.app/image/1796531281824/series-landscape9.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/jfltxthL5nDD14AxOd6gxbBYX6v.jpg"
+    },
+    {
+      "id": "tt7631058",
+      "type": "series",
+      "name": "The Lord of the Rings: The Rings of Power",
+      "description": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
+      "releaseInfo": "2022-",
+      "rank": 10,
+      "imdbRating": 6.8,
+      "imdbId": "tt7631058",
+      "genres": [
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1796531281824/series-10.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/4pPzwFluOzZg9nOXvECZC4bSSlx.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+      "background": "https://posters-rank.vercel.app/image/1796531281824/series-landscape10.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/qTMn0dFVxT6AreSF2Is2EEKxBZe.jpg"
     }
   ]
 }

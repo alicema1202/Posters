@@ -1,6 +1,6 @@
 {
   "name": "TMDB Top 10 Movies Today",
-  "updated": "2026-12-05T04:51:41.254Z",
+  "updated": "2026-12-06T04:28:10.441Z",
   "metas": [
     {
       "id": "tt16995302",
@@ -15,9 +15,9 @@
         "Action",
         "Fantasy"
       ],
-      "imdbRating": 5.8,
+      "imdbRating": 5.7,
       "imdbId": "tt16995302",
-      "poster": "https://posters-rank.vercel.app/image/1796446293012/movie-landscape1.png",
+      "poster": "https://posters-rank.vercel.app/image/1796531281824/movie-landscape1.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/oxYK7kX7Vq9BaheUIJVHlap2Vfb.jpg",
       "background": "https://image.tmdb.org/t/p/original/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg",
@@ -26,34 +26,12 @@
       "posterShape": "landscape"
     },
     {
-      "id": "tt22084616",
-      "type": "movie",
-      "name": "Spider-Man: Brand New Day",
-      "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
-      "releaseInfo": "2026",
-      "rank": 2,
-      "genres": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
-      ],
-      "imdbRating": 7.9,
-      "imdbId": "tt22084616",
-      "poster": "https://posters-rank.vercel.app/image/1796446293012/movie-landscape2.png",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-      "HDPoster": "https://image.tmdb.org/t/p/original/f9mM7tDrZ3LlHPQu9I5A6TTxTb9.jpg",
-      "background": "https://image.tmdb.org/t/p/original/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/yxOxOBxspl3NgC676W62G02g1cR.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/dGMb0iSnNp7UMAHkKX63Kh6AJvy.png",
-      "posterShape": "landscape"
-    },
-    {
       "id": "tt33764258",
       "type": "movie",
       "name": "The Odyssey",
       "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
       "releaseInfo": "2026",
-      "rank": 3,
+      "rank": 2,
       "genres": [
         "Adventure",
         "Action",
@@ -61,12 +39,34 @@
       ],
       "imdbRating": 8.3,
       "imdbId": "tt33764258",
-      "poster": "https://posters-rank.vercel.app/image/1796446293012/movie-landscape3.png",
+      "poster": "https://posters-rank.vercel.app/image/1796531281824/movie-landscape2.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/wkEZ7YmWdn7GeFBoNz2RAiLlwDB.jpg",
-      "background": "https://image.tmdb.org/t/p/original/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
+      "background": "https://image.tmdb.org/t/p/original/CB00q3rBf09v8OC0FVNPlBtwmN.jpg",
       "backdropPoster": "https://image.tmdb.org/t/p/original/ugEXTmwvFj8oqOui6ZwXjQgSwAp.jpg",
       "logo": "https://image.tmdb.org/t/p/original/kX6ZX4GL7km04332caiOVapR2lb.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "tt22084616",
+      "type": "movie",
+      "name": "Spider-Man: Brand New Day",
+      "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+      "releaseInfo": "2026",
+      "rank": 3,
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "imdbRating": 7.8,
+      "imdbId": "tt22084616",
+      "poster": "https://posters-rank.vercel.app/image/1796531281824/movie-landscape3.png",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "HDPoster": "https://image.tmdb.org/t/p/original/f9mM7tDrZ3LlHPQu9I5A6TTxTb9.jpg",
+      "background": "https://image.tmdb.org/t/p/original/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/yxOxOBxspl3NgC676W62G02g1cR.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/dGMb0iSnNp7UMAHkKX63Kh6AJvy.png",
       "posterShape": "landscape"
     },
     {
@@ -81,7 +81,7 @@
       ],
       "imdbRating": 6.4,
       "imdbId": "tt28535715",
-      "poster": "https://posters-rank.vercel.app/image/1796446293012/movie-landscape4.png",
+      "poster": "https://posters-rank.vercel.app/image/1796531281824/movie-landscape4.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/91YzpW8dA5IUj3rsTdsxtC1OVvQ.jpg",
       "background": "https://image.tmdb.org/t/p/original/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
@@ -103,7 +103,7 @@
       ],
       "imdbRating": null,
       "imdbId": "tt48503221",
-      "poster": "https://posters-rank.vercel.app/image/1796446293012/movie-landscape5.png",
+      "poster": "https://posters-rank.vercel.app/image/1796531281824/movie-landscape5.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/gj6yKD11MobzqXazADhb78EbvSo.jpg",
       "background": "https://image.tmdb.org/t/p/original/11duoXZ23yJPBSUdfyhK7FtZKlD.jpg",
@@ -112,24 +112,26 @@
       "posterShape": "landscape"
     },
     {
-      "id": "tt39107065",
+      "id": "tt38192494",
       "type": "movie",
-      "name": "My Crazy Feminist Girlfriend",
-      "description": "A first love comes back into your life after seven years, but this time, she’s a fiercely committed feminist who is unwavering in her beliefs. What follows is a clash of romance and principles, where neither 'love' nor 'rights' is up for compromise.",
+      "name": "Scene",
+      "description": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
       "releaseInfo": "2026",
       "rank": 6,
       "genres": [
+        "Comedy",
         "Romance",
-        "Comedy"
+        "Crime",
+        "Action"
       ],
-      "imdbRating": null,
-      "imdbId": "tt39107065",
-      "poster": "https://posters-rank.vercel.app/image/1796446293012/movie-landscape6.png",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/wifnHZrBBmCdV3qlnFNQVoOV2su.jpg",
-      "HDPoster": "https://image.tmdb.org/t/p/original/6P87R1KpG7CGougNIjbWGd6BA50.jpg",
-      "background": "https://image.tmdb.org/t/p/original/pdMyjet825NClkQFC5b6GSp3og5.jpg",
-      "backdropPoster": null,
-      "logo": "https://image.tmdb.org/t/p/original/kJvUfPzSIa0gbMYjljFfSdo5vvD.png",
+      "imdbRating": 8,
+      "imdbId": "tt38192494",
+      "poster": "https://posters-rank.vercel.app/image/1796531281824/movie-landscape6.png",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+      "HDPoster": null,
+      "background": "https://image.tmdb.org/t/p/original/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/f7FFHDlftxO59zoCYA5sVVc2wvK.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/1163bJ32ptjPVyZo7hgnvAQQhBP.png",
       "posterShape": "landscape"
     },
     {
@@ -146,7 +148,7 @@
       ],
       "imdbRating": 6.5,
       "imdbId": "tt27369017",
-      "poster": "https://posters-rank.vercel.app/image/1796446293012/movie-landscape7.png",
+      "poster": "https://posters-rank.vercel.app/image/1796531281824/movie-landscape7.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/yHEUhKs95ZYR0WshH7qcJDaO5hw.jpg",
       "background": "https://image.tmdb.org/t/p/original/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
@@ -155,34 +157,12 @@
       "posterShape": "landscape"
     },
     {
-      "id": "tt50901529",
-      "type": "movie",
-      "name": "Fraggle Rock: A Holiday Gift",
-      "description": "It's the holiday season in Fraggle Rock, and Wembley can't wait to spread cheer as the Spirit Captain. But when the festive spirit starts fading, Wembley sets out to discover what truly makes the season special.",
-      "releaseInfo": "2026",
-      "rank": 8,
-      "genres": [
-        "Comedy",
-        "Family",
-        "Music"
-      ],
-      "imdbRating": null,
-      "imdbId": "tt50901529",
-      "poster": "https://posters-rank.vercel.app/image/1796446293012/movie-landscape8.png",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/5u4JvPjA7Uv4ArGtVQ5XiOGBAoq.jpg",
-      "HDPoster": "https://image.tmdb.org/t/p/original/zaESa6nNtmqePOwZQFrXJaGnjYC.jpg",
-      "background": "https://image.tmdb.org/t/p/original/72GEYmf40psyPIQIRkjQKkv3900.jpg",
-      "backdropPoster": null,
-      "logo": "https://image.tmdb.org/t/p/original/5r2SfxPQSHggmDPNb1N3GgPC3lT.png",
-      "posterShape": "landscape"
-    },
-    {
       "id": "tt34691287",
       "type": "movie",
       "name": "In a Holidaze",
       "description": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
       "releaseInfo": "2026",
-      "rank": 9,
+      "rank": 8,
       "genres": [
         "Romance",
         "Comedy",
@@ -190,12 +170,33 @@
       ],
       "imdbRating": 5.8,
       "imdbId": "tt34691287",
-      "poster": "https://posters-rank.vercel.app/image/1796446293012/movie-landscape9.png",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
+      "poster": "https://posters-rank.vercel.app/image/1796531281824/movie-landscape8.png",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/7B4pJ0sZNJgIdFn4q5SiRnOIflZ.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/h70BqO9hEID6RoTZmZBs7uv2ZFa.jpg",
       "background": "https://image.tmdb.org/t/p/original/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
       "backdropPoster": "https://image.tmdb.org/t/p/original/4kDsH71VgJfSf0k280uZFpyvMFX.jpg",
       "logo": "https://image.tmdb.org/t/p/original/6nke72JVhKGChsXWyBJIBN0V5G9.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "tt27419420",
+      "type": "movie",
+      "name": "Street Fighter",
+      "description": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
+      "releaseInfo": "2026",
+      "rank": 9,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "imdbRating": 5.9,
+      "imdbId": "tt27419420",
+      "poster": "https://posters-rank.vercel.app/image/1796531281824/movie-landscape9.png",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+      "HDPoster": "https://image.tmdb.org/t/p/original/6kJENBnZsVZuhYTSR3zZi6FUe30.jpg",
+      "background": "https://image.tmdb.org/t/p/original/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/LqIboqIkbEJ0LXcfrY9Tk5uawL.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/qoyIWgvedhBFmoRFSoCPIFF3as8.png",
       "posterShape": "landscape"
     },
     {
@@ -211,12 +212,12 @@
       ],
       "imdbRating": 8.1,
       "imdbId": "tt35511966",
-      "poster": "https://posters-rank.vercel.app/image/1796446293012/movie-landscape10.png",
+      "poster": "https://posters-rank.vercel.app/image/1796531281824/movie-landscape10.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg",
       "HDPoster": null,
       "background": "https://image.tmdb.org/t/p/original/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
       "backdropPoster": "https://image.tmdb.org/t/p/original/ymGR2TJufnaHy4FRlwSVHGZ83HG.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/6MCU6m6kgtbSoh5UuUD069fRVn4.png",
+      "logo": "https://image.tmdb.org/t/p/original/yo5bUoiAGu5kYJvIjzMq0iCIAU2.png",
       "posterShape": "landscape"
     }
   ]
