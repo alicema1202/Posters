@@ -1,6 +1,6 @@
 {
   "name": "TMDB Top 10 Series Today",
-  "updated": "2026-12-08T08:46:15.289Z",
+  "updated": "2026-12-09T08:08:44.460Z",
   "metas": [
     {
       "id": "tt5332206",
@@ -17,99 +17,12 @@
         "Sci-Fi & Fantasy",
         "Drama"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1796719563018/series-landscape1.png",
+      "poster": "https://posters-rank.vercel.app/image/1796803716297/series-landscape1.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/zMVcQIAAAyBgJNEZ4EY2gkd4HCJ.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
-      "background": "https://image.tmdb.org/t/p/original/wuFv8PRksmARa0PDRnLAbPtVfUN.jpg",
+      "background": "https://image.tmdb.org/t/p/original/bxjcFJJrNkWZvE4FPqBhYG8vecU.jpg",
       "backdropPoster": "https://image.tmdb.org/t/p/original/q52ARXRGUMsAFt5N2d1moV0U55I.jpg",
       "logo": "https://image.tmdb.org/t/p/original/oRsNK9PnzLNoMst5m5OoPhVHGz0.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "tt41939482",
-      "type": "series",
-      "name": "Sacred Jewel",
-      "description": "In 1258, with defeat looming after nearly three decades of war against the Mongols, Goryeo's emperor orders the Sacred Jewel of Avalokitesvara retrieved. An elite Yabyeolcho unit leaves Gangdo to find this last hope, crossing ravaged lands and the Baekdu-daegan while evading Mongol forces. Reaching the mainland, they find Goryeo devastated and are soon pursued by the Mongols' deadliest unit.",
-      "releaseInfo": "2026-",
-      "rank": 2,
-      "imdbRating": 8.1,
-      "imdbId": "tt41939482",
-      "genres": [
-        "Drama",
-        "Action & Adventure"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1796719563018/series-landscape2.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/huvyuO3U7CmGXNxYmiRvwtOtghH.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
-      "background": "https://image.tmdb.org/t/p/original/yc7xi4ajWRsgI8GE7h80Wi0pnLj.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/ydKLeZ2WZB0Hyh5JWZGh8zSjGEC.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/452174/clearlogo/6a9e5ae44c84e.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "tt4276618",
-      "type": "series",
-      "name": "Strike",
-      "description": "A war veteran turned private detective operates out of a tiny office in London’s Denmark Street. Although wounded both physically and psychologically, his unique insight and background as a military police investigator prove crucial in solving complex crimes that have baffled the police. Based on the bestselling novels written by J.K. Rowling under the pseudonym Robert Galbraith.",
-      "releaseInfo": "2017-",
-      "rank": 3,
-      "imdbRating": 7.9,
-      "imdbId": "tt4276618",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1796719563018/series-landscape3.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/qMpqf9oIcrjce7Y70iPN3tEI21k.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
-      "background": "https://image.tmdb.org/t/p/original/x9yqsGeZjqmlCh5qVfhmFPp2kcH.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/uZU49YmvsaKK0VOUzN69yHxbHGQ.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/319742/clearlogo/611c13c14b687.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "tt33043892",
-      "type": "series",
-      "name": "Dexter: Resurrection",
-      "description": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
-      "releaseInfo": "2025-",
-      "rank": 4,
-      "imdbRating": 9,
-      "imdbId": "tt33043892",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1796719563018/series-landscape4.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/9KIliGHB1FcIS39Ucmn1rLLID9C.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
-      "background": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/m146j8Jdfnblx0ApCda8DpfxEEC.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/452595/clearlogo/6866f54158d3a.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "tt5622316",
-      "type": "series",
-      "name": "The Chosen",
-      "description": "The life of Christ through the eyes of those who encountered him.",
-      "releaseInfo": "2019-",
-      "rank": 5,
-      "imdbRating": 9.1,
-      "imdbId": "tt5622316",
-      "genres": [
-        "Action & Adventure",
-        "Family",
-        "Drama"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1796719563018/series-landscape5.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/at7IaR8qQ2TguqD4oHlYdbQxfHA.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
-      "background": "https://image.tmdb.org/t/p/original/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/gUGq7l1OtvvKyrNULQZdADqMH6p.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/356992/clearlogo/63bc185f57714.png",
       "posterShape": "landscape"
     },
     {
@@ -118,7 +31,7 @@
       "name": "Only Murders in the Building",
       "description": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
       "releaseInfo": "2021-",
-      "rank": 6,
+      "rank": 2,
       "imdbRating": 8,
       "imdbId": "tt11691774",
       "genres": [
@@ -126,12 +39,75 @@
         "Mystery",
         "Crime"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1796719563018/series-landscape6.png",
+      "poster": "https://posters-rank.vercel.app/image/1796803716297/series-landscape2.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/u3Q4UXvBqC5mH6AQY14KPXtAy0K.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
-      "background": "https://image.tmdb.org/t/p/original/WCnEPf4ZNPjszndmrFlDxZ5Uvd.jpg",
+      "background": "https://image.tmdb.org/t/p/original/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
       "backdropPoster": "https://image.tmdb.org/t/p/original/8BFa20YkGpKUf7GfNObpNJG35fM.jpg",
       "logo": "https://artworks.thetvdb.com/banners/v4/series/399959/clearlogo/641622126ada7.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "tt27792190",
+      "type": "series",
+      "name": "Maxton Hall – The World Between Us",
+      "description": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
+      "releaseInfo": "2024-",
+      "rank": 3,
+      "imdbRating": 7.5,
+      "imdbId": "tt27792190",
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1796803716297/series-landscape3.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/pUy4jEXXCKY0iW486NWj89chOLK.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
+      "background": "https://image.tmdb.org/t/p/original/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/wrHEdaqohl8orrsNxCb3kngaNiH.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/443586/clearlogo/664b803de20ba.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "tt4276618",
+      "type": "series",
+      "name": "Strike",
+      "description": "A war veteran turned private detective operates out of a tiny office in London’s Denmark Street. Although wounded both physically and psychologically, his unique insight and background as a military police investigator prove crucial in solving complex crimes that have baffled the police. Based on the bestselling novels written by J.K. Rowling under the pseudonym Robert Galbraith.",
+      "releaseInfo": "2017-",
+      "rank": 4,
+      "imdbRating": 7.9,
+      "imdbId": "tt4276618",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1796803716297/series-landscape4.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/qMpqf9oIcrjce7Y70iPN3tEI21k.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
+      "background": "https://image.tmdb.org/t/p/original/x9yqsGeZjqmlCh5qVfhmFPp2kcH.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/uZU49YmvsaKK0VOUzN69yHxbHGQ.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/319742/clearlogo/611c13c14b687.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "tt41939482",
+      "type": "series",
+      "name": "Sacred Jewel",
+      "description": "In 1258, with defeat looming after nearly three decades of war against the Mongols, Goryeo's emperor orders the Sacred Jewel of Avalokitesvara retrieved. An elite Yabyeolcho unit leaves Gangdo to find this last hope, crossing ravaged lands and the Baekdu-daegan while evading Mongol forces. Reaching the mainland, they find Goryeo devastated and are soon pursued by the Mongols' deadliest unit.",
+      "releaseInfo": "2026-",
+      "rank": 5,
+      "imdbRating": 8.1,
+      "imdbId": "tt41939482",
+      "genres": [
+        "Drama",
+        "Action & Adventure"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1796803716297/series-landscape5.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/huvyuO3U7CmGXNxYmiRvwtOtghH.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
+      "background": "https://image.tmdb.org/t/p/original/yc7xi4ajWRsgI8GE7h80Wi0pnLj.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/ydKLeZ2WZB0Hyh5JWZGh8zSjGEC.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/452174/clearlogo/6a9e5ae44c84e.png",
       "posterShape": "landscape"
     },
     {
@@ -140,14 +116,14 @@
       "name": "Blade Runner 2099",
       "description": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
       "releaseInfo": "2026",
-      "rank": 7,
+      "rank": 6,
       "imdbRating": 6.4,
       "imdbId": "tt18224594",
       "genres": [
         "Sci-Fi & Fantasy",
         "Drama"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1796719563018/series-landscape7.png",
+      "poster": "https://posters-rank.vercel.app/image/1796803716297/series-landscape6.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/qyZrgDkR5vGDjfGJBKdkFZ4cKyr.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
       "background": "https://image.tmdb.org/t/p/original/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
@@ -156,67 +132,88 @@
       "posterShape": "landscape"
     },
     {
-      "id": "tt36849871",
+      "id": "tt5622316",
       "type": "series",
-      "name": "Marshals",
-      "description": "With the Yellowstone Ranch behind him, Kayce Dutton joins an elite unit of U.S. Marshals, combining his skills as a cowboy and Navy SEAL to bring range justice to Montana, where he and his teammates must balance family, duty and the high psychological cost that comes with serving as the last line of defense in the region's war on violence.",
-      "releaseInfo": "2026-",
-      "rank": 8,
-      "imdbRating": 6.2,
-      "imdbId": "tt36849871",
+      "name": "The Chosen",
+      "description": "The life of Christ through the eyes of those who encountered him.",
+      "releaseInfo": "2019-",
+      "rank": 7,
+      "imdbRating": 9.1,
+      "imdbId": "tt5622316",
       "genres": [
-        "Drama",
-        "Crime",
-        "Action & Adventure"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1796719563018/series-landscape8.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/ipW2alnIHWHlpPjbPxi5cQcsCzS.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/zV1MRb6eqx6Uj3NSXquZFfz75pa.jpg",
-      "background": "https://image.tmdb.org/t/p/original/yGJGwt7DdIWTUXuahLfhcH1gi7G.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/Z2nsorZhADARy3717Lzll9gLf6.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/463433/clearlogo/6a20ac3c8ea05.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "tt8014982",
-      "type": "series",
-      "name": "The Body",
-      "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
-      "releaseInfo": "2026-",
-      "rank": 9,
-      "imdbRating": 7.3,
-      "imdbId": "tt8014982",
-      "genres": [
-        "Mystery",
+        "Action & Adventure",
+        "Family",
         "Drama"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1796719563018/series-landscape9.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/nlmZnWtJwn5FnedWF52nHmdkNy.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/195kCuy2RqGaEAZDDpGTx7gBUBZ.jpg",
-      "background": "https://image.tmdb.org/t/p/original/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/p5kAcb0ve2RWOe0i1H8KRsUYl38.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/c7PCh5wDlXODksBXElQHiotV9M5.png",
+      "poster": "https://posters-rank.vercel.app/image/1796803716297/series-landscape7.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/at7IaR8qQ2TguqD4oHlYdbQxfHA.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
+      "background": "https://image.tmdb.org/t/p/original/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/gUGq7l1OtvvKyrNULQZdADqMH6p.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/356992/clearlogo/63bc185f57714.png",
       "posterShape": "landscape"
     },
     {
-      "id": "tt0121955",
+      "id": "tt31510819",
       "type": "series",
-      "name": "South Park",
-      "description": "Follow the misadventures of four irreverent grade-schoolers in the quiet, dysfunctional town of South Park, Colorado.",
-      "releaseInfo": "1997-",
-      "rank": 10,
-      "imdbRating": 8.7,
-      "imdbId": "tt0121955",
+      "name": "MobLand",
+      "description": "Two mob families clash in a war that threatens to topple empires and lives.",
+      "releaseInfo": "2025-",
+      "rank": 8,
+      "imdbRating": 8.4,
+      "imdbId": "tt31510819",
       "genres": [
-        "Comedy",
-        "Animation"
+        "Crime",
+        "Drama"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1796719563018/series-landscape10.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/wMbyBgyzhn2eAAt8z9SUcRZVKTJ.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/k7n2EVge7G77eMr3brztRGG1fFU.jpg",
-      "background": "https://image.tmdb.org/t/p/original/3UviYOlhn8EgXMBuiT6MnUuo1w9.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/fqoPlnpwRBbTWDNFgGQvp9AsBOQ.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/75897/clearlogo/688f0949ebc1e.png",
+      "poster": "https://posters-rank.vercel.app/image/1796803716297/series-landscape8.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/rR5GRDRAwwA4O9YuagQmxxciTKw.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
+      "background": "https://image.tmdb.org/t/p/original/h0OC7ouop8YLwbAVfS3UUE2Lw4T.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/o38vOfVhLq1wtgDVCoE4HRDDl30.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/446831/clearlogo/68fd77028683b.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "tt36475261",
+      "type": "series",
+      "name": "Pride and Prejudice",
+      "description": "When wealthy bachelors arrive in their neighbourhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr Bingley, while Elizabeth clashes with Bingley's proud friend, Mr Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love.",
+      "releaseInfo": "2026",
+      "rank": 9,
+      "imdbRating": 6.5,
+      "imdbId": "tt36475261",
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1796803716297/series-landscape9.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/mzHysUfpfysFb8j3NwHlPOeC1rg.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
+      "background": "https://image.tmdb.org/t/p/original/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/j6QCaIXstEjxKi0XgqRL7yuHRIz.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/462458/clearlogo/6aaa3770df33a.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "tt37433759",
+      "type": "series",
+      "name": "Trinity",
+      "description": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
+      "releaseInfo": "2026-",
+      "rank": 10,
+      "imdbRating": 5,
+      "imdbId": "tt37433759",
+      "genres": [
+        "War & Politics",
+        "Drama",
+        "Crime"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1796803716297/series-landscape10.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/siNoW8QsO3yxiIw0waCejorzYzW.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+      "background": "https://image.tmdb.org/t/p/original/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/495AEsJ2FvHlkyA8eETiESiqplr.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/465102/clearlogo/6b0f9a79214df.png",
       "posterShape": "landscape"
     }
   ]
