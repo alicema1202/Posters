@@ -1,27 +1,46 @@
 {
   "name": "TMDB Top 10 Movies Today",
-  "updated": "2026-12-10T11:43:03.702Z",
+  "updated": "2026-12-11T12:27:19.769Z",
   "metas": [
     {
-      "id": "tt35866986",
+      "id": "tt37593192",
       "type": "movie",
-      "name": "How to Rob a Bank",
-      "description": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+      "name": "Bad Day",
+      "description": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
       "releaseInfo": "2026",
       "rank": 1,
       "genres": [
-        "Action",
-        "Crime",
-        "Thriller"
+        "Comedy"
       ],
-      "imdbRating": 6.4,
-      "imdbId": "tt35866986",
-      "poster": "https://posters-rank.vercel.app/image/1796902963182/movie-landscape1.png",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
-      "HDPoster": "https://image.tmdb.org/t/p/original/8PUI613HkvjL4te3M4ZRvOh9H7c.jpg",
-      "background": "https://image.tmdb.org/t/p/original/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/klsxdu8ubLerJxlDr631Kc3TDsF.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/kRnActYNrZlSHWFmd7Su0eNDZ3y.png",
+      "imdbRating": null,
+      "imdbId": "tt37593192",
+      "poster": "https://posters-rank.vercel.app/image/1796992029339/movie-landscape1.png",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/al623Fg6A586GAOkOJPxRerMFW9.jpg",
+      "HDPoster": null,
+      "background": "https://image.tmdb.org/t/p/original/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+      "backdropPoster": null,
+      "logo": "https://image.tmdb.org/t/p/original/lz7VfdJc6DLpvpoMqaHOzidCi40.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "tt39396318",
+      "type": "movie",
+      "name": "Permafrost",
+      "description": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremony.",
+      "releaseInfo": "2026",
+      "rank": 2,
+      "genres": [
+        "Comedy",
+        "Action"
+      ],
+      "imdbRating": null,
+      "imdbId": "tt39396318",
+      "poster": "https://posters-rank.vercel.app/image/1796992029339/movie-landscape2.png",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/3H3s1dA2jfY7SBM3YFPcaAdfk68.jpg",
+      "HDPoster": null,
+      "background": "https://image.tmdb.org/t/p/original/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/xmHOuhzjL59deEyyIZ6fAqRNc2U.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/cKCfSdeGx14XQU6Yh6hgmhbKHnq.png",
       "posterShape": "landscape"
     },
     {
@@ -30,7 +49,7 @@
       "name": "Clayface",
       "description": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
       "releaseInfo": "2026",
-      "rank": 2,
+      "rank": 3,
       "genres": [
         "Horror",
         "Thriller",
@@ -38,12 +57,34 @@
       ],
       "imdbRating": 7.4,
       "imdbId": "tt34890576",
-      "poster": "https://posters-rank.vercel.app/image/1796902963182/movie-landscape2.png",
+      "poster": "https://posters-rank.vercel.app/image/1796992029339/movie-landscape3.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/rkeppt4zPmqVS6jm1BMnThziSTs.jpg",
-      "background": "https://image.tmdb.org/t/p/original/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+      "background": "https://image.tmdb.org/t/p/original/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
       "backdropPoster": "https://image.tmdb.org/t/p/original/N02mrzHOb7ZUiLQiZ1rZgZhOFx.jpg",
       "logo": "https://image.tmdb.org/t/p/original/z2BW35kSA4QZrqs2LO5UpADoUWM.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "tt35866986",
+      "type": "movie",
+      "name": "How to Rob a Bank",
+      "description": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+      "releaseInfo": "2026",
+      "rank": 4,
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "imdbRating": 6.3,
+      "imdbId": "tt35866986",
+      "poster": "https://posters-rank.vercel.app/image/1796992029339/movie-landscape4.png",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+      "HDPoster": "https://image.tmdb.org/t/p/original/8PUI613HkvjL4te3M4ZRvOh9H7c.jpg",
+      "background": "https://image.tmdb.org/t/p/original/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/klsxdu8ubLerJxlDr631Kc3TDsF.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/kRnActYNrZlSHWFmd7Su0eNDZ3y.png",
       "posterShape": "landscape"
     },
     {
@@ -52,7 +93,7 @@
       "name": "Wildwood",
       "description": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
       "releaseInfo": "2026",
-      "rank": 3,
+      "rank": 5,
       "genres": [
         "Animation",
         "Adventure",
@@ -60,7 +101,7 @@
       ],
       "imdbRating": 8.5,
       "imdbId": "tt2056785",
-      "poster": "https://posters-rank.vercel.app/image/1796902963182/movie-landscape3.png",
+      "poster": "https://posters-rank.vercel.app/image/1796992029339/movie-landscape5.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/1CENaUiv104BzYJGeDmHJen0oEH.jpg",
       "background": "https://image.tmdb.org/t/p/original/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
@@ -69,23 +110,43 @@
       "posterShape": "landscape"
     },
     {
+      "id": "tt38973703",
+      "type": "movie",
+      "name": "Proxies",
+      "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+      "releaseInfo": "2026",
+      "rank": 6,
+      "genres": [
+        "Thriller"
+      ],
+      "imdbRating": null,
+      "imdbId": "tt38973703",
+      "poster": "https://posters-rank.vercel.app/image/1796992029339/movie-landscape6.png",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
+      "HDPoster": null,
+      "background": "https://image.tmdb.org/t/p/original/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/90DQ2n1DbTsJSYowJAVynB0Kmtd.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/hGE4ePHPNUHPJBtBusDB0q1tzyN.png",
+      "posterShape": "landscape"
+    },
+    {
       "id": "tt14371256",
       "type": "movie",
       "name": "Klara and the Sun",
       "description": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
       "releaseInfo": "2026",
-      "rank": 4,
+      "rank": 7,
       "genres": [
         "Science Fiction",
         "Drama"
       ],
       "imdbRating": 6.3,
       "imdbId": "tt14371256",
-      "poster": "https://posters-rank.vercel.app/image/1796902963182/movie-landscape4.png",
+      "poster": "https://posters-rank.vercel.app/image/1796992029339/movie-landscape7.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/my1WeGIy3QLhUkJivoTat9WvM0t.jpg",
       "background": "https://image.tmdb.org/t/p/original/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/ac41my7b3oy5YAZzRyATS7RgsSS.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/jxpPQjhTCVX0y0Svg2oGX1DV1jQ.jpg",
       "logo": "https://image.tmdb.org/t/p/original/rDSRPfLDSFcYUC0mowzoJm2G4uV.png",
       "posterShape": "landscape"
     },
@@ -95,7 +156,7 @@
       "name": "Spider-Man: Brand New Day",
       "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "releaseInfo": "2026",
-      "rank": 5,
+      "rank": 8,
       "genres": [
         "Science Fiction",
         "Action",
@@ -103,10 +164,10 @@
       ],
       "imdbRating": 7.8,
       "imdbId": "tt22084616",
-      "poster": "https://posters-rank.vercel.app/image/1796902963182/movie-landscape5.png",
+      "poster": "https://posters-rank.vercel.app/image/1796992029339/movie-landscape8.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/f9mM7tDrZ3LlHPQu9I5A6TTxTb9.jpg",
-      "background": "https://image.tmdb.org/t/p/original/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+      "background": "https://image.tmdb.org/t/p/original/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
       "backdropPoster": "https://image.tmdb.org/t/p/original/yxOxOBxspl3NgC676W62G02g1cR.jpg",
       "logo": "https://image.tmdb.org/t/p/original/dGMb0iSnNp7UMAHkKX63Kh6AJvy.png",
       "posterShape": "landscape"
@@ -117,7 +178,7 @@
       "name": "The Odyssey",
       "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
       "releaseInfo": "2026",
-      "rank": 6,
+      "rank": 9,
       "genres": [
         "Adventure",
         "Action",
@@ -125,10 +186,10 @@
       ],
       "imdbRating": 8.3,
       "imdbId": "tt33764258",
-      "poster": "https://posters-rank.vercel.app/image/1796902963182/movie-landscape6.png",
+      "poster": "https://posters-rank.vercel.app/image/1796992029339/movie-landscape9.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/wkEZ7YmWdn7GeFBoNz2RAiLlwDB.jpg",
-      "background": "https://image.tmdb.org/t/p/original/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
+      "background": "https://image.tmdb.org/t/p/original/CB00q3rBf09v8OC0FVNPlBtwmN.jpg",
       "backdropPoster": "https://image.tmdb.org/t/p/original/ugEXTmwvFj8oqOui6ZwXjQgSwAp.jpg",
       "logo": "https://image.tmdb.org/t/p/original/kX6ZX4GL7km04332caiOVapR2lb.png",
       "posterShape": "landscape"
@@ -139,7 +200,7 @@
       "name": "The Man with the Bag",
       "description": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
       "releaseInfo": "2026",
-      "rank": 7,
+      "rank": 10,
       "genres": [
         "Family",
         "Comedy",
@@ -148,78 +209,12 @@
       ],
       "imdbRating": 5.6,
       "imdbId": "tt16995302",
-      "poster": "https://posters-rank.vercel.app/image/1796902963182/movie-landscape7.png",
+      "poster": "https://posters-rank.vercel.app/image/1796992029339/movie-landscape10.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/oxYK7kX7Vq9BaheUIJVHlap2Vfb.jpg",
       "background": "https://image.tmdb.org/t/p/original/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
       "backdropPoster": "https://image.tmdb.org/t/p/original/eWr5OuyZujStj36RNsentrPM9qY.jpg",
       "logo": "https://image.tmdb.org/t/p/original/cxNapqIxbpCRssRJckLb9YnQ4LA.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "tt37287335",
-      "type": "movie",
-      "name": "Obsession",
-      "description": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
-      "releaseInfo": "2026",
-      "rank": 8,
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "imdbRating": 7.8,
-      "imdbId": "tt37287335",
-      "poster": "https://posters-rank.vercel.app/image/1796902963182/movie-landscape8.png",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
-      "HDPoster": "https://image.tmdb.org/t/p/original/e1qJyp8AE5ejXAaQjxWPTsWeTb.jpg",
-      "background": "https://image.tmdb.org/t/p/original/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/o5VincY0eEAq4GHHiKcWjSuNPCm.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/2y6qVk9YIPxTzO43anxUQ9iTuh4.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "tt10098420",
-      "type": "movie",
-      "name": "Drummer Boy",
-      "description": "As America’s fight for independence begins, a young drummer boy, an enslaved woman, and a divided family search for freedom. Through battle and loss, music carries hope in a deeply human story of faith and forgiveness.",
-      "releaseInfo": "2026",
-      "rank": 9,
-      "genres": [
-        "War",
-        "Romance",
-        "Music"
-      ],
-      "imdbRating": 7.6,
-      "imdbId": "tt10098420",
-      "poster": "https://posters-rank.vercel.app/image/1796902963182/movie-landscape9.png",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/bhjdgMm2fFrysSzVqv5RwRwIbVf.jpg",
-      "HDPoster": "https://image.tmdb.org/t/p/original/htHb4kOhH5Bpgq2HXfce36b1l4v.jpg",
-      "background": "https://image.tmdb.org/t/p/original/5KF459N6jOfRV7kV9XV7ZQdCLKK.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/bjBZkrdC9JllXFosowpBXPFhNK1.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/bx056S0x0dp7qt5HSQFx5Sc0KAc.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "tt38192494",
-      "type": "movie",
-      "name": "Scene",
-      "description": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
-      "releaseInfo": "2026",
-      "rank": 10,
-      "genres": [
-        "Comedy",
-        "Romance",
-        "Crime",
-        "Action"
-      ],
-      "imdbRating": 7.9,
-      "imdbId": "tt38192494",
-      "poster": "https://posters-rank.vercel.app/image/1796902963182/movie-landscape10.png",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
-      "HDPoster": "https://image.tmdb.org/t/p/original/jrS8H3jELH7LBXNzFT3mWJvSDpS.jpg",
-      "background": "https://image.tmdb.org/t/p/original/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/qLlMh80phlLwb2D4LZPnA8fonDb.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/1163bJ32ptjPVyZo7hgnvAQQhBP.png",
       "posterShape": "landscape"
     }
   ]

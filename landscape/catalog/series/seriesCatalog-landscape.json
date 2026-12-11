@@ -1,25 +1,26 @@
 {
   "name": "TMDB Top 10 Series Today",
-  "updated": "2026-12-10T11:43:03.702Z",
+  "updated": "2026-12-11T12:27:19.770Z",
   "metas": [
     {
-      "id": "tt27792190",
+      "id": "tt44082819",
       "type": "series",
-      "name": "Maxton Hall – The World Between Us",
-      "description": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
-      "releaseInfo": "2024-",
+      "name": "Who the Hell Is Hamish?",
+      "description": "Inspired by an industrious fraudster, and the group of victims who eventually decided they had had enough of him, the charming and cultured Hamish sets his sights on Bec, a recently divorced single mother with three sons and access to a significant family trust. When Bec notices gaps in his story and some odd behaviour, what starts as private unease widens into something far larger: a pattern of deception spanning continents and suspected of leaving more than $70 million in its wake.",
+      "releaseInfo": "2026-",
       "rank": 1,
-      "imdbRating": 7.5,
-      "imdbId": "tt27792190",
+      "imdbRating": null,
+      "imdbId": "tt44082819",
       "genres": [
+        "Crime",
         "Drama"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1796902963182/series-landscape1.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/pUy4jEXXCKY0iW486NWj89chOLK.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
-      "background": "https://image.tmdb.org/t/p/original/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/2w1CW39DnFXDwx9iDx9GNRxxsY0.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/443586/clearlogo/664b803de20ba.png",
+      "poster": "https://posters-rank.vercel.app/image/1796992029339/series-landscape1.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/2ERMTUf6AUb8sQVSefcoyctyWb0.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg",
+      "background": "https://image.tmdb.org/t/p/original/evOAQl8k7JbbyBo26odTf5eBJgE.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/qpaswfhriJDvdfEAVhuZpwd4oE0.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/481220/clearlogo/6b1b61888ef14.png",
       "posterShape": "landscape"
     },
     {
@@ -37,7 +38,7 @@
         "Sci-Fi & Fantasy",
         "Drama"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1796902963182/series-landscape2.png",
+      "poster": "https://posters-rank.vercel.app/image/1796992029339/series-landscape2.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/zMVcQIAAAyBgJNEZ4EY2gkd4HCJ.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
       "background": "https://image.tmdb.org/t/p/original/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
@@ -46,97 +47,12 @@
       "posterShape": "landscape"
     },
     {
-      "id": "tt11691774",
-      "type": "series",
-      "name": "Only Murders in the Building",
-      "description": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
-      "releaseInfo": "2021-",
-      "rank": 3,
-      "imdbRating": 8,
-      "imdbId": "tt11691774",
-      "genres": [
-        "Comedy",
-        "Mystery",
-        "Crime"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1796902963182/series-landscape3.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/u3Q4UXvBqC5mH6AQY14KPXtAy0K.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
-      "background": "https://image.tmdb.org/t/p/original/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/gGHKAlge8qI2ERnVNAlHQ6fGPrI.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/399959/clearlogo/641622126ada7.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "tt15203646",
-      "type": "series",
-      "name": "Bad Monkey",
-      "description": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
-      "releaseInfo": "2024-",
-      "rank": 4,
-      "imdbRating": 7.4,
-      "imdbId": "tt15203646",
-      "genres": [
-        "Comedy",
-        "Crime"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1796902963182/series-landscape4.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/ckNjHzKuSz7EAp8K0GgfOmYXDJ3.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
-      "background": "https://image.tmdb.org/t/p/original/p9pvP3f2e5IeR6HOwqwumEU38lh.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/jFDfVnNyTn9AuQKOTb1FfPjUNUM.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/408436/clearlogo/66bc104a4325a.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "tt8014982",
-      "type": "series",
-      "name": "The Body",
-      "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
-      "releaseInfo": "2026-",
-      "rank": 5,
-      "imdbRating": 7.3,
-      "imdbId": "tt8014982",
-      "genres": [
-        "Mystery",
-        "Drama"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1796902963182/series-landscape5.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/nlmZnWtJwn5FnedWF52nHmdkNy.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
-      "background": "https://image.tmdb.org/t/p/original/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/p5kAcb0ve2RWOe0i1H8KRsUYl38.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/c7PCh5wDlXODksBXElQHiotV9M5.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "tt38937897",
-      "type": "series",
-      "name": "Merry Berry Love",
-      "description": "When star Korean spatial designer Lee Yubin loses everything, he heads off to a Japanese island. There, he meets Karin, a resilient strawberry farmer. Hailing from different worlds, their lives collide in a big misunderstanding. Buckle up for \"Merry Berry Love,\" a sweet and sour Korea-Japan rom-com.",
-      "releaseInfo": "2026",
-      "rank": 6,
-      "imdbRating": 7.2,
-      "imdbId": "tt38937897",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1796902963182/series-landscape6.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/z4T6XZp1B3l6sr2KvPxVqAX4SCg.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/aOz2lRcVTkYZpz1dGIGtJsirvsu.jpg",
-      "background": "https://image.tmdb.org/t/p/original/vPDVee1j6w0hJ2xMJ2bU5HVBA0Z.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/wKAFppLHgC9CC3fRI1OlMbD5qXJ.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/470369/clearlogo/6ab1925b11b14.png",
-      "posterShape": "landscape"
-    },
-    {
       "id": "tt16358384",
       "type": "series",
       "name": "Tulsa King",
       "description": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
       "releaseInfo": "2022-",
-      "rank": 7,
+      "rank": 3,
       "imdbRating": 7.9,
       "imdbId": "tt16358384",
       "genres": [
@@ -144,7 +60,7 @@
         "Drama",
         "Comedy"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1796902963182/series-landscape7.png",
+      "poster": "https://posters-rank.vercel.app/image/1796992029339/series-landscape3.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/ro6mCt4rHkSrLpu86pphY8Jn2lb.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
       "background": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
@@ -153,46 +69,44 @@
       "posterShape": "landscape"
     },
     {
-      "id": "tt18224594",
+      "id": "tt52075430",
       "type": "series",
-      "name": "Blade Runner 2099",
-      "description": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
-      "releaseInfo": "2026",
-      "rank": 8,
-      "imdbRating": 6.4,
-      "imdbId": "tt18224594",
+      "name": "Grifters",
+      "description": "Tired of being broke and buried in family debt, Gabriel is tempted to fall in with his grifter friends, who commit online scams and live the high life.",
+      "releaseInfo": "2026-",
+      "rank": 4,
+      "imdbRating": 5.7,
+      "imdbId": "tt52075430",
       "genres": [
-        "Sci-Fi & Fantasy",
-        "Drama"
+        "Drama",
+        "Crime"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1796902963182/series-landscape8.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/qyZrgDkR5vGDjfGJBKdkFZ4cKyr.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-      "background": "https://image.tmdb.org/t/p/original/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/r2NdpdzuyeZEn0AdPk1d8iXnVJm.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/424855/clearlogo/6af3f1c11b709.png",
+      "poster": "https://posters-rank.vercel.app/image/1796992029339/series-landscape4.png",
+      "HDPoster": null,
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+      "background": "https://image.tmdb.org/t/p/original/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/p91V64tkmR6vv00Tthgi3F1h0zu.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/alirgrIH5ye9PL49Na2nLy2Xjol.png",
       "posterShape": "landscape"
     },
     {
-      "id": "tt9813792",
+      "id": "tt38681839",
       "type": "series",
-      "name": "FROM",
-      "description": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
-      "releaseInfo": "2022-",
-      "rank": 9,
-      "imdbRating": 7.7,
-      "imdbId": "tt9813792",
+      "name": "The Riot",
+      "description": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard.",
+      "releaseInfo": "2026-",
+      "rank": 5,
+      "imdbRating": 8.1,
+      "imdbId": "tt38681839",
       "genres": [
-        "Mystery",
-        "Drama",
-        "Sci-Fi & Fantasy"
+        "Drama"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1796902963182/series-landscape9.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/tS8PQabvc5jVTOYPyOQgOiotIK0.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
-      "background": "https://image.tmdb.org/t/p/original/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/mPFwg9BjfgSFcINA0U7i1lpQAIS.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/401003/clearlogo/6206d93cdb469.png",
+      "poster": "https://posters-rank.vercel.app/image/1796992029339/series-landscape5.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/2htxnUOgu9mvFGSJkSUZ6f3mLCt.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/nbZc24BwcJjUwLZWqKqIj7IWVIx.jpg",
+      "background": "https://image.tmdb.org/t/p/original/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/6KhLqiuSkSIiEjIheFRIz8ZatW5.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/oK8Foq2fE1YBdl7Q2lVU75yAv4P.png",
       "posterShape": "landscape"
     },
     {
@@ -201,7 +115,7 @@
       "name": "Dexter: Resurrection",
       "description": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
       "releaseInfo": "2025-",
-      "rank": 10,
+      "rank": 6,
       "imdbRating": 9,
       "imdbId": "tt33043892",
       "genres": [
@@ -209,12 +123,96 @@
         "Drama",
         "Mystery"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1796902963182/series-landscape10.png",
+      "poster": "https://posters-rank.vercel.app/image/1796992029339/series-landscape6.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/9KIliGHB1FcIS39Ucmn1rLLID9C.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
       "background": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
       "backdropPoster": "https://image.tmdb.org/t/p/original/m146j8Jdfnblx0ApCda8DpfxEEC.jpg",
       "logo": "https://artworks.thetvdb.com/banners/v4/series/452595/clearlogo/6866f54158d3a.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "tt27792190",
+      "type": "series",
+      "name": "Maxton Hall – The World Between Us",
+      "description": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
+      "releaseInfo": "2024-",
+      "rank": 7,
+      "imdbRating": 7.5,
+      "imdbId": "tt27792190",
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1796992029339/series-landscape7.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/pUy4jEXXCKY0iW486NWj89chOLK.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
+      "background": "https://image.tmdb.org/t/p/original/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/2w1CW39DnFXDwx9iDx9GNRxxsY0.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/443586/clearlogo/664b803de20ba.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "tt11041332",
+      "type": "series",
+      "name": "Yellowjackets",
+      "description": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
+      "releaseInfo": "2021-",
+      "rank": 8,
+      "imdbRating": 7.7,
+      "imdbId": "tt11041332",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1796992029339/series-landscape8.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/zoZn9LLNPZvOhd6Pzt0qAYKirzk.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg",
+      "background": "https://image.tmdb.org/t/p/original/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/pP7K0FhNXzZd3J9Po0gXFzZ1Dpo.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/399731/clearlogo/619cd9f3a4a31.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "tt11379026",
+      "type": "series",
+      "name": "Ghosts",
+      "description": "Samantha and Jay throw caution to the wind when they convert their recently inherited country estate into a bed-and-breakfast. Call it mislaid plans. Not only is the place falling apart, but it’s also inhabited by spirits of previous residents -- whom only Samantha can see and hear.",
+      "releaseInfo": "2021-",
+      "rank": 9,
+      "imdbRating": 7.9,
+      "imdbId": "tt11379026",
+      "genres": [
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1796992029339/series-landscape9.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/l724XqDmjNObhAz2VwAR9zA8FeB.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/8yBQYa6AdvMY5H9CiAv0HkvF3UE.jpg",
+      "background": "https://image.tmdb.org/t/p/original/p5FOkor90VRBJEEhUMFdFdkixfe.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/6CF94ni9eQNYolZ0Uf0lAda3woe.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/400267/clearlogo/6147605947d66.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "tt26598805",
+      "type": "series",
+      "name": "Nocturne",
+      "description": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
+      "releaseInfo": "2026-",
+      "rank": 10,
+      "imdbRating": 7.4,
+      "imdbId": "tt26598805",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1796992029339/series-landscape10.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/4drDox9ypUrAProgRNSQjrr6zQR.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
+      "background": "https://image.tmdb.org/t/p/original/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/yllwzRiqYnUXSV4TwvQz0MVstGL.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/430654/clearlogo/6b088e91458ff.png",
       "posterShape": "landscape"
     }
   ]
