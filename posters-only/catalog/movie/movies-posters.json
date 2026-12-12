@@ -1,6 +1,6 @@
 {
   "name": "TMDB Top 10 Movies Today",
-  "updated": "2026-12-11T12:27:19.770Z",
+  "updated": "2026-12-12T12:36:59.992Z",
   "metas": [
     {
       "id": "tt37593192",
@@ -14,10 +14,30 @@
       ],
       "imdbRating": null,
       "imdbId": "tt37593192",
-      "poster": "https://posters-rank.vercel.app/image/1796992029339/movie-1.png",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/al623Fg6A586GAOkOJPxRerMFW9.jpg",
+      "poster": "https://posters-rank.vercel.app/image/1797079005884/movie-1.png",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/3fyvYNmYKlMBscYnmlMJ5BaXyAQ.jpg",
+      "HDPoster": "https://image.tmdb.org/t/p/original/7ftxVwIpx9yXYs1RZigEkDG9SZs.jpg",
+      "background": "https://posters-rank.vercel.app/image/1797079005884/movie-landscape1.png",
+      "backdropPoster": null
+    },
+    {
+      "id": "tt38973703",
+      "type": "movie",
+      "name": "Proxies",
+      "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+      "releaseInfo": "2026",
+      "rank": 2,
+      "genres": [
+        "Mystery",
+        "Thriller",
+        "Drama"
+      ],
+      "imdbRating": null,
+      "imdbId": "tt38973703",
+      "poster": "https://posters-rank.vercel.app/image/1797079005884/movie-2.png",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
       "HDPoster": null,
-      "background": "https://posters-rank.vercel.app/image/1796992029339/movie-landscape1.png",
+      "background": "https://posters-rank.vercel.app/image/1797079005884/movie-landscape2.png",
       "backdropPoster": null
     },
     {
@@ -26,58 +46,18 @@
       "name": "Permafrost",
       "description": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremony.",
       "releaseInfo": "2026",
-      "rank": 2,
-      "genres": [
-        "Comedy",
-        "Action"
-      ],
-      "imdbRating": null,
-      "imdbId": "tt39396318",
-      "poster": "https://posters-rank.vercel.app/image/1796992029339/movie-2.png",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/3H3s1dA2jfY7SBM3YFPcaAdfk68.jpg",
-      "HDPoster": null,
-      "background": "https://posters-rank.vercel.app/image/1796992029339/movie-landscape2.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/xmHOuhzjL59deEyyIZ6fAqRNc2U.jpg"
-    },
-    {
-      "id": "tt34890576",
-      "type": "movie",
-      "name": "Clayface",
-      "description": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
-      "releaseInfo": "2026",
       "rank": 3,
       "genres": [
-        "Horror",
-        "Thriller",
-        "Science Fiction"
-      ],
-      "imdbRating": 7.4,
-      "imdbId": "tt34890576",
-      "poster": "https://posters-rank.vercel.app/image/1796992029339/movie-3.png",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-      "HDPoster": "https://image.tmdb.org/t/p/original/rkeppt4zPmqVS6jm1BMnThziSTs.jpg",
-      "background": "https://posters-rank.vercel.app/image/1796992029339/movie-landscape3.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/N02mrzHOb7ZUiLQiZ1rZgZhOFx.jpg"
-    },
-    {
-      "id": "tt35866986",
-      "type": "movie",
-      "name": "How to Rob a Bank",
-      "description": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
-      "releaseInfo": "2026",
-      "rank": 4,
-      "genres": [
         "Action",
-        "Crime",
-        "Thriller"
+        "Comedy"
       ],
-      "imdbRating": 6.3,
-      "imdbId": "tt35866986",
-      "poster": "https://posters-rank.vercel.app/image/1796992029339/movie-4.png",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
-      "HDPoster": "https://image.tmdb.org/t/p/original/8PUI613HkvjL4te3M4ZRvOh9H7c.jpg",
-      "background": "https://posters-rank.vercel.app/image/1796992029339/movie-landscape4.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/klsxdu8ubLerJxlDr631Kc3TDsF.jpg"
+      "imdbRating": 6,
+      "imdbId": "tt39396318",
+      "poster": "https://posters-rank.vercel.app/image/1797079005884/movie-3.png",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/c71BpBKqHB8eu3aUG2R48SSGYQq.jpg",
+      "HDPoster": null,
+      "background": "https://posters-rank.vercel.app/image/1797079005884/movie-landscape3.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/gPzaBj052pM3tyrcdko8ghQkIV2.jpg"
     },
     {
       "id": "tt2056785",
@@ -85,7 +65,7 @@
       "name": "Wildwood",
       "description": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
       "releaseInfo": "2026",
-      "rank": 5,
+      "rank": 4,
       "genres": [
         "Animation",
         "Adventure",
@@ -93,29 +73,51 @@
       ],
       "imdbRating": 8.5,
       "imdbId": "tt2056785",
-      "poster": "https://posters-rank.vercel.app/image/1796992029339/movie-5.png",
+      "poster": "https://posters-rank.vercel.app/image/1797079005884/movie-4.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/1CENaUiv104BzYJGeDmHJen0oEH.jpg",
-      "background": "https://posters-rank.vercel.app/image/1796992029339/movie-landscape5.png",
+      "background": "https://posters-rank.vercel.app/image/1797079005884/movie-landscape4.png",
       "backdropPoster": "https://image.tmdb.org/t/p/original/q1LLTu5kHA4DDwepavnpBmdTtWk.jpg"
     },
     {
-      "id": "tt38973703",
+      "id": "tt35866986",
       "type": "movie",
-      "name": "Proxies",
-      "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+      "name": "How to Rob a Bank",
+      "description": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+      "releaseInfo": "2026",
+      "rank": 5,
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "imdbRating": 6.3,
+      "imdbId": "tt35866986",
+      "poster": "https://posters-rank.vercel.app/image/1797079005884/movie-5.png",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+      "HDPoster": "https://image.tmdb.org/t/p/original/8PUI613HkvjL4te3M4ZRvOh9H7c.jpg",
+      "background": "https://posters-rank.vercel.app/image/1797079005884/movie-landscape5.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/klsxdu8ubLerJxlDr631Kc3TDsF.jpg"
+    },
+    {
+      "id": "tt34890576",
+      "type": "movie",
+      "name": "Clayface",
+      "description": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
       "releaseInfo": "2026",
       "rank": 6,
       "genres": [
-        "Thriller"
+        "Horror",
+        "Thriller",
+        "Science Fiction"
       ],
-      "imdbRating": null,
-      "imdbId": "tt38973703",
-      "poster": "https://posters-rank.vercel.app/image/1796992029339/movie-6.png",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
-      "HDPoster": null,
-      "background": "https://posters-rank.vercel.app/image/1796992029339/movie-landscape6.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/90DQ2n1DbTsJSYowJAVynB0Kmtd.jpg"
+      "imdbRating": 7.3,
+      "imdbId": "tt34890576",
+      "poster": "https://posters-rank.vercel.app/image/1797079005884/movie-6.png",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+      "HDPoster": "https://image.tmdb.org/t/p/original/rkeppt4zPmqVS6jm1BMnThziSTs.jpg",
+      "background": "https://posters-rank.vercel.app/image/1797079005884/movie-landscape6.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/N02mrzHOb7ZUiLQiZ1rZgZhOFx.jpg"
     },
     {
       "id": "tt14371256",
@@ -130,10 +132,10 @@
       ],
       "imdbRating": 6.3,
       "imdbId": "tt14371256",
-      "poster": "https://posters-rank.vercel.app/image/1796992029339/movie-7.png",
+      "poster": "https://posters-rank.vercel.app/image/1797079005884/movie-7.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/my1WeGIy3QLhUkJivoTat9WvM0t.jpg",
-      "background": "https://posters-rank.vercel.app/image/1796992029339/movie-landscape7.png",
+      "background": "https://posters-rank.vercel.app/image/1797079005884/movie-landscape7.png",
       "backdropPoster": "https://image.tmdb.org/t/p/original/jxpPQjhTCVX0y0Svg2oGX1DV1jQ.jpg"
     },
     {
@@ -150,10 +152,10 @@
       ],
       "imdbRating": 7.8,
       "imdbId": "tt22084616",
-      "poster": "https://posters-rank.vercel.app/image/1796992029339/movie-8.png",
+      "poster": "https://posters-rank.vercel.app/image/1797079005884/movie-8.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/f9mM7tDrZ3LlHPQu9I5A6TTxTb9.jpg",
-      "background": "https://posters-rank.vercel.app/image/1796992029339/movie-landscape8.png",
+      "background": "https://posters-rank.vercel.app/image/1797079005884/movie-landscape8.png",
       "backdropPoster": "https://image.tmdb.org/t/p/original/yxOxOBxspl3NgC676W62G02g1cR.jpg"
     },
     {
@@ -170,32 +172,31 @@
       ],
       "imdbRating": 8.3,
       "imdbId": "tt33764258",
-      "poster": "https://posters-rank.vercel.app/image/1796992029339/movie-9.png",
+      "poster": "https://posters-rank.vercel.app/image/1797079005884/movie-9.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/wkEZ7YmWdn7GeFBoNz2RAiLlwDB.jpg",
-      "background": "https://posters-rank.vercel.app/image/1796992029339/movie-landscape9.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/ugEXTmwvFj8oqOui6ZwXjQgSwAp.jpg"
+      "background": "https://posters-rank.vercel.app/image/1797079005884/movie-landscape9.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/20qM1aN3a2XJizswc4LmfXEGEPh.jpg"
     },
     {
-      "id": "tt16995302",
+      "id": "tt27672817",
       "type": "movie",
-      "name": "The Man with the Bag",
-      "description": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
+      "name": "In Waves",
+      "description": "Amid the sun-soaked surf culture of Southern California, two lovestruck teens face a tragic twist of fate but find strength in friends and the ocean.",
       "releaseInfo": "2026",
       "rank": 10,
       "genres": [
-        "Family",
-        "Comedy",
-        "Action",
-        "Fantasy"
+        "Animation",
+        "Drama",
+        "Romance"
       ],
-      "imdbRating": 5.6,
-      "imdbId": "tt16995302",
-      "poster": "https://posters-rank.vercel.app/image/1796992029339/movie-10.png",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-      "HDPoster": "https://image.tmdb.org/t/p/original/oxYK7kX7Vq9BaheUIJVHlap2Vfb.jpg",
-      "background": "https://posters-rank.vercel.app/image/1796992029339/movie-landscape10.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/eWr5OuyZujStj36RNsentrPM9qY.jpg"
+      "imdbRating": 7.3,
+      "imdbId": "tt27672817",
+      "poster": "https://posters-rank.vercel.app/image/1797079005884/movie-10.png",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/MdVv2ZgNk6f9g6oU4o2wpZvROV.jpg",
+      "HDPoster": "https://image.tmdb.org/t/p/original/n5kQwSxl8H0eI2zsoX1C5ttalfg.jpg",
+      "background": "https://posters-rank.vercel.app/image/1797079005884/movie-landscape10.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/8dtbLo0EZAh92ZvRFQBLDK2iGgK.jpg"
     }
   ]
 }
