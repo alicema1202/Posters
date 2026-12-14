@@ -1,6 +1,6 @@
 {
   "name": "TMDB Top 10 Series Today",
-  "updated": "2026-12-13T10:26:36.385Z",
+  "updated": "2026-12-14T11:10:45.200Z",
   "metas": [
     {
       "id": "tt35685457",
@@ -9,17 +9,39 @@
       "description": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
       "releaseInfo": "2026-",
       "rank": 1,
-      "imdbRating": 8.1,
+      "imdbRating": 8,
       "imdbId": "tt35685457",
       "genres": [
         "Drama"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1797157580850/series-1.png",
+      "poster": "https://posters-rank.vercel.app/image/1797246635057/series-1.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/w0qAGvgbVBO1kjRJRPO6Mduz2tY.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-      "background": "https://image.tmdb.org/t/p/original/dfK0JVcyrl3L8UejUFVMAtxiJkp.jpg",
+      "background": "https://image.tmdb.org/t/p/original/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
       "backdropPoster": "https://image.tmdb.org/t/p/original/xq9KjNWb6tLSvUrcJk0ifFu6GR5.jpg",
       "logo": "https://artworks.thetvdb.com/banners/v4/series/451186/clearlogo/6b14408737e99.png",
+      "posterShape": "portrait"
+    },
+    {
+      "id": "tt40476444",
+      "type": "series",
+      "name": "Garfield",
+      "description": "Follows Garfield, the lasagna-loving orange cat, along with his owner Jon Arbuckle and Odie the dog, as they navigate daily life and various adventures.",
+      "releaseInfo": "2026-",
+      "rank": 2,
+      "imdbRating": 6.8,
+      "imdbId": "tt40476444",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1797246635057/series-2.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/lFlzXOa6qKcD01D2hfRZov7uILn.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg",
+      "background": "https://image.tmdb.org/t/p/original/jIDrv6pj4vXXDOfmeC202Ajd32N.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/k0ejRkEV3YUmaWnBs0LNa8yCj3K.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/346018/clearlogo/6b1d143badfe4.png",
       "posterShape": "portrait"
     },
     {
@@ -28,7 +50,7 @@
       "name": "Dexter: Resurrection",
       "description": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
       "releaseInfo": "2025-",
-      "rank": 2,
+      "rank": 3,
       "imdbRating": 9,
       "imdbId": "tt33043892",
       "genres": [
@@ -36,7 +58,7 @@
         "Drama",
         "Mystery"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1797157580850/series-2.png",
+      "poster": "https://posters-rank.vercel.app/image/1797246635057/series-3.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/9KIliGHB1FcIS39Ucmn1rLLID9C.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
       "background": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
@@ -50,7 +72,7 @@
       "name": "Percy Jackson and the Olympians",
       "description": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be.",
       "releaseInfo": "2023-",
-      "rank": 3,
+      "rank": 4,
       "imdbRating": 7,
       "imdbId": "tt12324366",
       "genres": [
@@ -59,7 +81,7 @@
         "Drama",
         "Family"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1797157580850/series-3.png",
+      "poster": "https://posters-rank.vercel.app/image/1797246635057/series-4.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/m2CJO1IFnoem4YEDxq9RdpPKGZT.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
       "background": "https://image.tmdb.org/t/p/original/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
@@ -68,48 +90,24 @@
       "posterShape": "portrait"
     },
     {
-      "id": "tt5332206",
+      "id": "tt41939482",
       "type": "series",
-      "name": "Signal",
-      "description": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
-      "releaseInfo": "2016-",
-      "rank": 4,
-      "imdbRating": 8.4,
-      "imdbId": "tt5332206",
-      "genres": [
-        "Crime",
-        "Mystery",
-        "Sci-Fi & Fantasy",
-        "Drama"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1797157580850/series-4.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/zMVcQIAAAyBgJNEZ4EY2gkd4HCJ.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
-      "background": "https://image.tmdb.org/t/p/original/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/c6x7ijSymT4kVMqlywwVnmaqyNP.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/oRsNK9PnzLNoMst5m5OoPhVHGz0.png",
-      "posterShape": "portrait"
-    },
-    {
-      "id": "tt16358384",
-      "type": "series",
-      "name": "Tulsa King",
-      "description": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
-      "releaseInfo": "2022-",
+      "name": "Sacred Jewel",
+      "description": "In 1258, with defeat looming after nearly three decades of war against the Mongols, Goryeo's emperor orders the Sacred Jewel of Avalokitesvara retrieved. An elite Yabyeolcho unit leaves Gangdo to find this last hope, crossing ravaged lands and the Baekdu-daegan while evading Mongol forces. Reaching the mainland, they find Goryeo devastated and are soon pursued by the Mongols' deadliest unit.",
+      "releaseInfo": "2026-",
       "rank": 5,
-      "imdbRating": 7.9,
-      "imdbId": "tt16358384",
+      "imdbRating": 7,
+      "imdbId": "tt41939482",
       "genres": [
-        "Crime",
         "Drama",
-        "Comedy"
+        "Action & Adventure"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1797157580850/series-5.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/ro6mCt4rHkSrLpu86pphY8Jn2lb.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
-      "background": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/yxWDzf7cFQIL99m0o8iu4rrzzWr.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/413215/clearlogo/63c60802ef8df.png",
+      "poster": "https://posters-rank.vercel.app/image/1797246635057/series-5.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/huvyuO3U7CmGXNxYmiRvwtOtghH.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
+      "background": "https://image.tmdb.org/t/p/original/wJ3gltGyEKmFidro2MoNNHbi9NS.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/ydKLeZ2WZB0Hyh5JWZGh8zSjGEC.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/452174/clearlogo/6a9e5ae44c84e.png",
       "posterShape": "portrait"
     },
     {
@@ -125,7 +123,7 @@
         "Drama",
         "Crime"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1797157580850/series-6.png",
+      "poster": "https://posters-rank.vercel.app/image/1797246635057/series-6.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/kGFPECjw0xC4pyElcqeG0VX5gSc.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
       "background": "https://image.tmdb.org/t/p/original/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
@@ -134,46 +132,65 @@
       "posterShape": "portrait"
     },
     {
-      "id": "tt32375763",
+      "id": "tt7631058",
       "type": "series",
-      "name": "12 12 12",
-      "description": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
-      "releaseInfo": "2026-",
+      "name": "The Lord of the Rings: The Rings of Power",
+      "description": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
+      "releaseInfo": "2022-",
       "rank": 7,
-      "imdbRating": 5.6,
-      "imdbId": "tt32375763",
+      "imdbRating": 6.8,
+      "imdbId": "tt7631058",
       "genres": [
         "Action & Adventure",
-        "Crime",
-        "Drama"
+        "Sci-Fi & Fantasy"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1797157580850/series-7.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/6whFyOhqKUsjyJYQvXXadEMkse0.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-      "background": "https://image.tmdb.org/t/p/original/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/ySZ6MbJtojdeT4T8Op1tC9B7rZL.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/450094/clearlogo/6aea249cb2df9.png",
+      "poster": "https://posters-rank.vercel.app/image/1797246635057/series-7.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/4pPzwFluOzZg9nOXvECZC4bSSlx.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+      "background": "https://image.tmdb.org/t/p/original/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/qTMn0dFVxT6AreSF2Is2EEKxBZe.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/367506/clearlogo/61e9c86741d69.png",
       "posterShape": "portrait"
     },
     {
-      "id": "tt23112594",
+      "id": "tt10946316",
       "type": "series",
-      "name": "VisionQuest",
-      "description": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
-      "releaseInfo": "2026",
+      "name": "The Institute",
+      "description": "When 14 year old genius Luke Ellis is kidnapped, he awakens at The Institute, a facility full of children who all got there the same way he did, and who are all possessed of unusual abilities. In a nearby town, haunted former police officer Tim Jamieson has come looking to start a new life, but the peace and quiet won’t last, as his story and Luke’s are destined to collide.",
+      "releaseInfo": "2025-",
       "rank": 8,
-      "imdbRating": 7.6,
-      "imdbId": "tt23112594",
+      "imdbRating": 6.7,
+      "imdbId": "tt10946316",
       "genres": [
-        "Sci-Fi & Fantasy",
+        "Mystery",
+        "Sci-Fi & Fantasy"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1797246635057/series-8.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/1UVkmpj8x2t8t2PXJOd0sVaFYVe.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/4MwXkOAMd9ObxdacasPFM32n9dZ.jpg",
+      "background": "https://image.tmdb.org/t/p/original/9LALiE3I9dInFmMlI1BvzlhFMmP.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/aaXaJgX4L20j16ODQk9JNvff4Fm.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/451177/clearlogo/686aeb1dd4bd1.png",
+      "posterShape": "portrait"
+    },
+    {
+      "id": "tt47963072",
+      "type": "series",
+      "name": "Gift",
+      "description": "When a struggling coach becomes strangely gifted at predicting baseball talent, he takes on the task of guiding a failing high school team to victory.",
+      "releaseInfo": "2026-",
+      "rank": 9,
+      "imdbRating": 7.6,
+      "imdbId": "tt47963072",
+      "genres": [
         "Drama"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1797157580850/series-8.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/hzuvw1ypblYg2uJxVgz1dkeIvKd.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/9GYdl2JK4a8y3WfL3CA4sBPQuTq.jpg",
-      "background": "https://image.tmdb.org/t/p/original/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/jfltxthL5nDD14AxOd6gxbBYX6v.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/426606/clearlogo/6aad13a381c66.png",
+      "poster": "https://posters-rank.vercel.app/image/1797246635057/series-9.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/guh901LS2kKp3TSXKVa1w9R6L3V.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
+      "background": "https://image.tmdb.org/t/p/original/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/uQumfRf2y0qDaO835E1dMT63St0.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/473943/clearlogo/6b143ed4525a8.png",
       "posterShape": "portrait"
     },
     {
@@ -182,7 +199,7 @@
       "name": "FROM",
       "description": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
       "releaseInfo": "2022-",
-      "rank": 9,
+      "rank": 10,
       "imdbRating": 7.7,
       "imdbId": "tt9813792",
       "genres": [
@@ -190,33 +207,12 @@
         "Drama",
         "Sci-Fi & Fantasy"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1797157580850/series-9.png",
+      "poster": "https://posters-rank.vercel.app/image/1797246635057/series-10.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/tS8PQabvc5jVTOYPyOQgOiotIK0.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
       "background": "https://image.tmdb.org/t/p/original/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
       "backdropPoster": "https://image.tmdb.org/t/p/original/mPFwg9BjfgSFcINA0U7i1lpQAIS.jpg",
       "logo": "https://artworks.thetvdb.com/banners/v4/series/401003/clearlogo/6206d93cdb469.png",
-      "posterShape": "portrait"
-    },
-    {
-      "id": "tt41939482",
-      "type": "series",
-      "name": "Sacred Jewel",
-      "description": "In 1258, with defeat looming after nearly three decades of war against the Mongols, Goryeo's emperor orders the Sacred Jewel of Avalokitesvara retrieved. An elite Yabyeolcho unit leaves Gangdo to find this last hope, crossing ravaged lands and the Baekdu-daegan while evading Mongol forces. Reaching the mainland, they find Goryeo devastated and are soon pursued by the Mongols' deadliest unit.",
-      "releaseInfo": "2026-",
-      "rank": 10,
-      "imdbRating": 7.2,
-      "imdbId": "tt41939482",
-      "genres": [
-        "Drama",
-        "Action & Adventure"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1797157580850/series-10.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/huvyuO3U7CmGXNxYmiRvwtOtghH.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
-      "background": "https://image.tmdb.org/t/p/original/wJ3gltGyEKmFidro2MoNNHbi9NS.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/ydKLeZ2WZB0Hyh5JWZGh8zSjGEC.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/452174/clearlogo/6a9e5ae44c84e.png",
       "posterShape": "portrait"
     }
   ]
