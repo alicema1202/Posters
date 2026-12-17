@@ -1,6 +1,6 @@
 {
   "name": "TMDB Top 10 Movies Today",
-  "updated": "2026-12-16T10:24:05.318Z",
+  "updated": "2026-12-17T03:39:06.134Z",
   "metas": [
     {
       "id": "tt34385689",
@@ -16,10 +16,10 @@
       ],
       "imdbRating": 7,
       "imdbId": "tt34385689",
-      "poster": "https://posters-rank.vercel.app/image/1797416627949/movie-1.png",
+      "poster": "https://posters-rank.vercel.app/image/1797478736126/movie-1.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-      "HDPoster": "https://image.tmdb.org/t/p/original/ybo2PAuTI1PXSWh9IbWHhmzZ9jg.jpg",
-      "background": "https://posters-rank.vercel.app/image/1797416627949/movie-landscape1.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/pmBNI8hL7QFg7pMcvyQhcEZcfS8.jpg",
+      "background": "https://posters-rank.vercel.app/image/1797478736126/movie-landscape1.png",
       "backdropPoster": "https://image.tmdb.org/t/p/original/yFA05tonourMNjeZS3DcjNyeTwt.jpg"
     },
     {
@@ -36,30 +36,11 @@
       ],
       "imdbRating": 7.3,
       "imdbId": "tt36482679",
-      "poster": "https://posters-rank.vercel.app/image/1797416627949/movie-2.png",
+      "poster": "https://posters-rank.vercel.app/image/1797478736126/movie-2.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/dGpEEo3OsVy1EUr2t7xjNc3qD6w.jpg",
-      "background": "https://posters-rank.vercel.app/image/1797416627949/movie-landscape2.png",
+      "background": "https://posters-rank.vercel.app/image/1797478736126/movie-landscape2.png",
       "backdropPoster": "https://image.tmdb.org/t/p/original/sopStZluh0o4xJprScoGPaFYra7.jpg"
-    },
-    {
-      "id": "tt39385923",
-      "type": "movie",
-      "name": "The Champs",
-      "description": "A stubborn and hotheaded minor league basketball coach is forced to train a Special Olympics team when he is sentenced to community service.",
-      "releaseInfo": "2026",
-      "rank": 3,
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "imdbRating": null,
-      "imdbId": "tt39385923",
-      "poster": "https://posters-rank.vercel.app/image/1797416627949/movie-3.png",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/zLttIeKvJdJyacMRMUNknlL3QHW.jpg",
-      "HDPoster": null,
-      "background": "https://posters-rank.vercel.app/image/1797416627949/movie-landscape3.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/mb4MskCtf51VInMaZwAONP60S93.jpg"
     },
     {
       "id": "tt22084616",
@@ -67,7 +48,7 @@
       "name": "Spider-Man: Brand New Day",
       "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "releaseInfo": "2026",
-      "rank": 4,
+      "rank": 3,
       "genres": [
         "Science Fiction",
         "Action",
@@ -75,50 +56,48 @@
       ],
       "imdbRating": 7.8,
       "imdbId": "tt22084616",
-      "poster": "https://posters-rank.vercel.app/image/1797416627949/movie-4.png",
+      "poster": "https://posters-rank.vercel.app/image/1797478736126/movie-3.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/f9mM7tDrZ3LlHPQu9I5A6TTxTb9.jpg",
-      "background": "https://posters-rank.vercel.app/image/1797416627949/movie-landscape4.png",
+      "background": "https://posters-rank.vercel.app/image/1797478736126/movie-landscape3.png",
       "backdropPoster": "https://image.tmdb.org/t/p/original/yxOxOBxspl3NgC676W62G02g1cR.jpg"
     },
     {
-      "id": "tt34374553",
+      "id": "tt38884617",
       "type": "movie",
-      "name": "Victorian Psycho",
-      "description": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be—but the truth may be far more dangerous than they imagine.",
+      "name": "Give Me Some Sugah",
+      "description": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
+      "releaseInfo": "2026",
+      "rank": 4,
+      "genres": [
+        "Drama"
+      ],
+      "imdbRating": null,
+      "imdbId": "tt38884617",
+      "poster": "https://posters-rank.vercel.app/image/1797478736126/movie-4.png",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+      "HDPoster": "https://image.tmdb.org/t/p/original/gB1k8GBsCqBnHT3lBTVb3nBC8Lt.jpg",
+      "background": "https://posters-rank.vercel.app/image/1797478736126/movie-landscape4.png",
+      "backdropPoster": null
+    },
+    {
+      "id": "tt39385923",
+      "type": "movie",
+      "name": "The Champs",
+      "description": "A stubborn and hotheaded minor league basketball coach is forced to train a Special Olympics team when he is sentenced to community service.",
       "releaseInfo": "2026",
       "rank": 5,
       "genres": [
-        "Horror",
-        "Thriller"
+        "Comedy",
+        "Drama"
       ],
-      "imdbRating": 6.3,
-      "imdbId": "tt34374553",
-      "poster": "https://posters-rank.vercel.app/image/1797416627949/movie-5.png",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg",
-      "HDPoster": "https://image.tmdb.org/t/p/original/kvMvjKjGhkvi9r3Ox1jqoFfO01H.jpg",
-      "background": "https://posters-rank.vercel.app/image/1797416627949/movie-landscape5.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/3gZkiPIkhupDuQw0e9jPm66SbCU.jpg"
-    },
-    {
-      "id": "tt38973703",
-      "type": "movie",
-      "name": "Proxies",
-      "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
-      "releaseInfo": "2026",
-      "rank": 6,
-      "genres": [
-        "Mystery",
-        "Thriller",
-        "Crime"
-      ],
-      "imdbRating": 7.5,
-      "imdbId": "tt38973703",
-      "poster": "https://posters-rank.vercel.app/image/1797416627949/movie-6.png",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
-      "HDPoster": "https://image.tmdb.org/t/p/original/umpA9MNlEzJmCC0CwgwHSRUKuCu.jpg",
-      "background": "https://posters-rank.vercel.app/image/1797416627949/movie-landscape6.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/j4PAGuOycVeqETmNQNY2asp22L2.jpg"
+      "imdbRating": null,
+      "imdbId": "tt39385923",
+      "poster": "https://posters-rank.vercel.app/image/1797478736126/movie-5.png",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/dD3xCuVLUOTF1vy1PvZK3AsgZIX.jpg",
+      "HDPoster": null,
+      "background": "https://posters-rank.vercel.app/image/1797478736126/movie-landscape5.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/mb4MskCtf51VInMaZwAONP60S93.jpg"
     },
     {
       "id": "tt17055444",
@@ -126,7 +105,7 @@
       "name": "Hershey",
       "description": "Based on the life of Milton Hershey, founder of the iconic Hershey chocolate company. Milton's grit and determination to conquer the world of candy-making propel him from bankruptcy to monumental success, and the love of his life, Kitty, helps him build a legacy sweeter than any candy bar. But when Kitty falls ill, Milton’s wild optimism teeters on the edge of destruction, and she sparks an even bolder dream: to leave their fortune in the hands of America’s children in need.",
       "releaseInfo": "2026",
-      "rank": 7,
+      "rank": 6,
       "genres": [
         "Drama",
         "History",
@@ -134,11 +113,31 @@
       ],
       "imdbRating": 6.9,
       "imdbId": "tt17055444",
-      "poster": "https://posters-rank.vercel.app/image/1797416627949/movie-7.png",
+      "poster": "https://posters-rank.vercel.app/image/1797478736126/movie-6.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/s9spNiFREwNLLr0CbXZavwpjrxT.jpg",
-      "background": "https://posters-rank.vercel.app/image/1797416627949/movie-landscape7.png",
+      "background": "https://posters-rank.vercel.app/image/1797478736126/movie-landscape6.png",
       "backdropPoster": "https://image.tmdb.org/t/p/original/uidx9Fjeri3T0aD6sy9ZfwK1aLh.jpg"
+    },
+    {
+      "id": "tt38973703",
+      "type": "movie",
+      "name": "Proxies",
+      "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+      "releaseInfo": "2026",
+      "rank": 7,
+      "genres": [
+        "Mystery",
+        "Thriller",
+        "Crime"
+      ],
+      "imdbRating": 7.5,
+      "imdbId": "tt38973703",
+      "poster": "https://posters-rank.vercel.app/image/1797478736126/movie-7.png",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+      "HDPoster": "https://image.tmdb.org/t/p/original/umpA9MNlEzJmCC0CwgwHSRUKuCu.jpg",
+      "background": "https://posters-rank.vercel.app/image/1797478736126/movie-landscape7.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/j4PAGuOycVeqETmNQNY2asp22L2.jpg"
     },
     {
       "id": "tt37593192",
@@ -152,31 +151,30 @@
       ],
       "imdbRating": 5.7,
       "imdbId": "tt37593192",
-      "poster": "https://posters-rank.vercel.app/image/1797416627949/movie-8.png",
+      "poster": "https://posters-rank.vercel.app/image/1797478736126/movie-8.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/7ftxVwIpx9yXYs1RZigEkDG9SZs.jpg",
-      "background": "https://posters-rank.vercel.app/image/1797416627949/movie-landscape8.png",
+      "background": "https://posters-rank.vercel.app/image/1797478736126/movie-landscape8.png",
       "backdropPoster": "https://image.tmdb.org/t/p/original/fFvsYvL5v04k3FWhpBm2XiA8Pgq.jpg"
     },
     {
-      "id": "tt33764258",
+      "id": "tt34374553",
       "type": "movie",
-      "name": "The Odyssey",
-      "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+      "name": "Victorian Psycho",
+      "description": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be—but the truth may be far more dangerous than they imagine.",
       "releaseInfo": "2026",
       "rank": 9,
       "genres": [
-        "Adventure",
-        "Action",
-        "Fantasy"
+        "Horror",
+        "Thriller"
       ],
-      "imdbRating": 8.3,
-      "imdbId": "tt33764258",
-      "poster": "https://posters-rank.vercel.app/image/1797416627949/movie-9.png",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "HDPoster": "https://image.tmdb.org/t/p/original/wkEZ7YmWdn7GeFBoNz2RAiLlwDB.jpg",
-      "background": "https://posters-rank.vercel.app/image/1797416627949/movie-landscape9.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/20qM1aN3a2XJizswc4LmfXEGEPh.jpg"
+      "imdbRating": 6.3,
+      "imdbId": "tt34374553",
+      "poster": "https://posters-rank.vercel.app/image/1797478736126/movie-9.png",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg",
+      "HDPoster": "https://image.tmdb.org/t/p/original/kvMvjKjGhkvi9r3Ox1jqoFfO01H.jpg",
+      "background": "https://posters-rank.vercel.app/image/1797478736126/movie-landscape9.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/3gZkiPIkhupDuQw0e9jPm66SbCU.jpg"
     },
     {
       "id": "tt34890576",
@@ -192,10 +190,10 @@
       ],
       "imdbRating": 7.3,
       "imdbId": "tt34890576",
-      "poster": "https://posters-rank.vercel.app/image/1797416627949/movie-10.png",
+      "poster": "https://posters-rank.vercel.app/image/1797478736126/movie-10.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/rkeppt4zPmqVS6jm1BMnThziSTs.jpg",
-      "background": "https://posters-rank.vercel.app/image/1797416627949/movie-landscape10.png",
+      "background": "https://posters-rank.vercel.app/image/1797478736126/movie-landscape10.png",
       "backdropPoster": "https://image.tmdb.org/t/p/original/N02mrzHOb7ZUiLQiZ1rZgZhOFx.jpg"
     }
   ]
