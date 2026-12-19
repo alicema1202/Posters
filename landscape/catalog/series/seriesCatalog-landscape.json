@@ -1,6 +1,6 @@
 {
   "name": "TMDB Top 10 Series Today",
-  "updated": "2026-12-18T02:53:11.562Z",
+  "updated": "2026-12-19T02:49:38.380Z",
   "metas": [
     {
       "id": "tt33043892",
@@ -16,7 +16,7 @@
         "Drama",
         "Mystery"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1797562381053/series-landscape1.png",
+      "poster": "https://posters-rank.vercel.app/image/1797648570576/series-landscape1.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/9KIliGHB1FcIS39Ucmn1rLLID9C.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
       "background": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
@@ -25,74 +25,12 @@
       "posterShape": "landscape"
     },
     {
-      "id": "tt13918446",
-      "type": "series",
-      "name": "Harry Potter",
-      "description": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
-      "releaseInfo": "2026-",
-      "rank": 2,
-      "imdbRating": null,
-      "imdbId": "tt13918446",
-      "genres": [
-        "Sci-Fi & Fantasy",
-        "Action & Adventure"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1797562381053/series-landscape2.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/lqezKRfI8g8Fnjn6N2g918HDFI6.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
-      "background": "https://image.tmdb.org/t/p/original/8wWi0uWbHlsp2L304PnRI4CgeHY.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/g8jh7pWoPes2zhj7YzjXF2r9Mcw.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/yt48YkQPnutGCyCXSXkHnpRjPFM.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "tt36721183",
-      "type": "series",
-      "name": "Liao Zhai",
-      "description": "A mysterious beauty’s severed head appears in the bustling marketplace. A fox spirit, trapped in the treacherous depths of human desire, struggles to escape her fate. When the Judge of the Underworld descends to swap heads and hearts, chaos erupts. A paper doll awakens to life with the final stroke of a brush, a wooden puppet grows a beating heart, and a withered tree stirs with forbidden longing. In this world where the boundaries between flesh and fantasy blur, ancient magic and human folly collide—revealing that even the most lifeless things may hunger for a soul.",
-      "releaseInfo": "2026-",
-      "rank": 3,
-      "imdbRating": null,
-      "imdbId": "tt36721183",
-      "genres": [
-        "Drama",
-        "Sci-Fi & Fantasy"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1797562381053/series-landscape3.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/xpmtvevMDIitWH3VdymjbcbAfhp.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/c3YB3GuORVLbvu5D3Hr7PVmbpBV.jpg",
-      "background": "https://image.tmdb.org/t/p/original/o8xpiyAPLeVZSRrjoi2YXAerLov.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/1sLsxcV66Qaez7iyMdrGhTQpMxy.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/ifE7owFGJ89YJbvp4yV60ze1hq5.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "tt31812476",
-      "type": "series",
-      "name": "Beast Games",
-      "description": "I gathered 1,000 people to fight for $5,000,000, the LARGEST cash prize in TV history! We're also giving away a private island, Lamborghinis, and millions more in cash throughout the competition! Go watch to see the greatest show ever made!",
-      "releaseInfo": "2024-",
-      "rank": 4,
-      "imdbRating": 5.9,
-      "imdbId": "tt31812476",
-      "genres": [
-        "Reality"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1797562381053/series-landscape4.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/8bTGv81yN6Smz0HCgEye3Db6bBb.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/pxuXTR0iyBm2bMVzP5U9W9JA1JF.jpg",
-      "background": "https://image.tmdb.org/t/p/original/vK4dOhUKeBvroylOwFaNISLbJdg.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/9qO5kxTZ9vM6WUrslrTcYkw9Ddg.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/447806/clearlogo/67647d190fe2d.png",
-      "posterShape": "landscape"
-    },
-    {
       "id": "tt16358384",
       "type": "series",
       "name": "Tulsa King",
       "description": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
       "releaseInfo": "2022-",
-      "rank": 5,
+      "rank": 2,
       "imdbRating": 7.9,
       "imdbId": "tt16358384",
       "genres": [
@@ -100,7 +38,7 @@
         "Drama",
         "Comedy"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1797562381053/series-landscape5.png",
+      "poster": "https://posters-rank.vercel.app/image/1797648570576/series-landscape2.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/ro6mCt4rHkSrLpu86pphY8Jn2lb.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
       "background": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
@@ -109,88 +47,87 @@
       "posterShape": "landscape"
     },
     {
-      "id": "tt26598805",
+      "id": "tt36881756",
       "type": "series",
-      "name": "Nocturne",
-      "description": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
+      "name": "ted: the animated series",
+      "description": "Now with families of their own, lovable stoners John and Ted continue enabling each other's bad ideas about marriage, parenting and adulthood.",
       "releaseInfo": "2026-",
-      "rank": 6,
-      "imdbRating": 7.4,
-      "imdbId": "tt26598805",
+      "rank": 3,
+      "imdbRating": null,
+      "imdbId": "tt36881756",
       "genres": [
-        "Crime",
+        "Animation",
+        "Comedy"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1797648570576/series-landscape3.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/A5DWF3jFyc5OfysVBo3r0Dboe1H.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",
+      "background": "https://image.tmdb.org/t/p/original/hpIr8WUqHwd1cwIOMuqdD4ZBYJo.jpg",
+      "backdropPoster": null,
+      "logo": "https://image.tmdb.org/t/p/original/aDH1YRtXdRrPIa9As6KNU86RooX.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "tt35609216",
+      "type": "series",
+      "name": "Quiztopia",
+      "description": "In an alternate Japan, a charismatic host runs a deadly quiz where winners get any wish and losers pay dearly. His world unravels when rebels target him.",
+      "releaseInfo": "2026-",
+      "rank": 4,
+      "imdbRating": null,
+      "imdbId": "tt35609216",
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1797648570576/series-landscape4.png",
+      "HDPoster": null,
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/fBSI61BqrbpW6LXTFXl5JfxlgbT.jpg",
+      "background": "https://image.tmdb.org/t/p/original/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/Ajheh7bpGgqoiEsJm8izVLZeklq.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/459497/clearlogo/6b1d15ac39d63.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "tt36634761",
+      "type": "series",
+      "name": "Unaccustomed Earth",
+      "description": "When a health crisis forces a devoted mother and her family to return to the US, she confronts buried desires that upend her Indian American community.",
+      "releaseInfo": "2026-",
+      "rank": 5,
+      "imdbRating": null,
+      "imdbId": "tt36634761",
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1797648570576/series-landscape5.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/2cCTiVmwziEEenFFm4nVEN0zKDi.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+      "background": "https://image.tmdb.org/t/p/original/kAckfXPW0jEAuP9Xz0WlvYqca91.jpg",
+      "backdropPoster": null,
+      "logo": "https://image.tmdb.org/t/p/original/v27ZgqTWCa0cUvuTOoiXstbc1Go.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "tt31510539",
+      "type": "series",
+      "name": "Family Matters",
+      "description": "A group of people with supernatural powers form a surrogate family to protect themselves from a criminal syndicate.",
+      "releaseInfo": "2024-",
+      "rank": 6,
+      "imdbRating": 8,
+      "imdbId": "tt31510539",
+      "genres": [
         "Drama",
+        "Crime",
+        "Comedy",
         "Mystery"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1797562381053/series-landscape6.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/4drDox9ypUrAProgRNSQjrr6zQR.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
-      "background": "https://image.tmdb.org/t/p/original/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/yllwzRiqYnUXSV4TwvQz0MVstGL.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/430654/clearlogo/6b088e91458ff.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "tt28288478",
-      "type": "series",
-      "name": "The Cage",
-      "description": "Dreaming of going pro, a young fighter struggles to be seen until an unexpected face-off lands him a shot at the big time — and a ruthless rivalry.",
-      "releaseInfo": "2024-",
-      "rank": 7,
-      "imdbRating": 6.5,
-      "imdbId": "tt28288478",
-      "genres": [
-        "Action & Adventure",
-        "Drama"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1797562381053/series-landscape7.png",
-      "HDPoster": null,
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/4qoqqvKbugSYYE2rfpOmLb0I5kP.jpg",
-      "background": "https://image.tmdb.org/t/p/original/5jjjX3oo5tY9woSGwRvFG8N8W1l.jpg",
-      "backdropPoster": null,
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/436900/clearlogo/672e486de529d.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "tt27792190",
-      "type": "series",
-      "name": "Maxton Hall – The World Between Us",
-      "description": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
-      "releaseInfo": "2024-",
-      "rank": 8,
-      "imdbRating": 7.5,
-      "imdbId": "tt27792190",
-      "genres": [
-        "Drama"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1797562381053/series-landscape8.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/pUy4jEXXCKY0iW486NWj89chOLK.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
-      "background": "https://image.tmdb.org/t/p/original/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/2w1CW39DnFXDwx9iDx9GNRxxsY0.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/443586/clearlogo/664b803de20ba.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "tt9813792",
-      "type": "series",
-      "name": "FROM",
-      "description": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
-      "releaseInfo": "2022-",
-      "rank": 9,
-      "imdbRating": 7.7,
-      "imdbId": "tt9813792",
-      "genres": [
-        "Mystery",
-        "Drama",
-        "Sci-Fi & Fantasy"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1797562381053/series-landscape9.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/tS8PQabvc5jVTOYPyOQgOiotIK0.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
-      "background": "https://image.tmdb.org/t/p/original/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/mPFwg9BjfgSFcINA0U7i1lpQAIS.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/401003/clearlogo/6206d93cdb469.png",
+      "poster": "https://posters-rank.vercel.app/image/1797648570576/series-landscape6.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/tYf6f2TpgKlAn8kxyIU1pkDWT23.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/wJpyuCzi9rYTC2pyw4lWds1DX3Q.jpg",
+      "background": "https://image.tmdb.org/t/p/original/6vc8vByREgrux3GhrQ0eYtJgXbc.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/d82deR8ct6rNW3BVgZunX9S1tDv.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/439891/clearlogo/6b1b041106265.png",
       "posterShape": "landscape"
     },
     {
@@ -199,18 +136,84 @@
       "name": "Tantara",
       "description": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
       "releaseInfo": "2026-",
-      "rank": 10,
-      "imdbRating": 7.9,
+      "rank": 7,
+      "imdbRating": 7.8,
       "imdbId": "tt35685457",
       "genres": [
         "Drama"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1797562381053/series-landscape10.png",
+      "poster": "https://posters-rank.vercel.app/image/1797648570576/series-landscape7.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/w0qAGvgbVBO1kjRJRPO6Mduz2tY.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
       "background": "https://image.tmdb.org/t/p/original/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
       "backdropPoster": "https://image.tmdb.org/t/p/original/xq9KjNWb6tLSvUrcJk0ifFu6GR5.jpg",
       "logo": "https://artworks.thetvdb.com/banners/v4/series/451186/clearlogo/6b14408737e99.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "tt26598805",
+      "type": "series",
+      "name": "Nocturne",
+      "description": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
+      "releaseInfo": "2026-",
+      "rank": 8,
+      "imdbRating": 7.4,
+      "imdbId": "tt26598805",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1797648570576/series-landscape8.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/4drDox9ypUrAProgRNSQjrr6zQR.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
+      "background": "https://image.tmdb.org/t/p/original/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/yllwzRiqYnUXSV4TwvQz0MVstGL.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/430654/clearlogo/6b088e91458ff.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "tt32375763",
+      "type": "series",
+      "name": "12 12 12",
+      "description": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
+      "releaseInfo": "2026-",
+      "rank": 9,
+      "imdbRating": 5.6,
+      "imdbId": "tt32375763",
+      "genres": [
+        "Action & Adventure",
+        "Crime",
+        "Drama"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1797648570576/series-landscape9.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/6whFyOhqKUsjyJYQvXXadEMkse0.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+      "background": "https://image.tmdb.org/t/p/original/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/z2op4oY7ob46BQrYNsNC7iBDVeO.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/450094/clearlogo/6aea249cb2df9.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "tt39973316",
+      "type": "series",
+      "name": "Hide and See!",
+      "description": "When a murder lands on a fearless journalist's desk, a sleepy small town's tangled bonds and buried secrets come undone, one devastating truth at a time.",
+      "releaseInfo": "2026-",
+      "rank": 10,
+      "imdbRating": null,
+      "imdbId": "tt39973316",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Crime"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1797648570576/series-landscape10.png",
+      "HDPoster": null,
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+      "background": "https://image.tmdb.org/t/p/original/yazecNX2Zav5b6HopTpdJQUKc3x.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/jMzYfiQuH6mlLJ1igZ8qMc2iaJI.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/fHw37GHJmRyluBnvz4m58kgwmMm.png",
       "posterShape": "landscape"
     }
   ]
