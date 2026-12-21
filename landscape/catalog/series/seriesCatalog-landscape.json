@@ -1,6 +1,6 @@
 {
   "name": "TMDB Top 10 Series Today",
-  "updated": "2026-12-20T02:31:27.795Z",
+  "updated": "2026-12-21T02:50:19.933Z",
   "metas": [
     {
       "id": "tt37196475",
@@ -16,34 +16,12 @@
         "Drama",
         "Comedy"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1797733878878/series-landscape1.png",
+      "poster": "https://posters-rank.vercel.app/image/1797821409893/series-landscape1.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/fSJJuNTQIk9K4M37jYOvmzZa2FH.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-      "background": "https://image.tmdb.org/t/p/original/6MG430e13pF7hGfI2ke0Luw4sP4.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/mvRoY83EjWRaYHHfbeCNViNbWmU.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/dncNg4ZWGOB9QEZql5ew7DfctGf.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "tt16358384",
-      "type": "series",
-      "name": "Tulsa King",
-      "description": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
-      "releaseInfo": "2022-",
-      "rank": 2,
-      "imdbRating": 7.9,
-      "imdbId": "tt16358384",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Comedy"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1797733878878/series-landscape2.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/iAdMMDTlKKfHmEX8BTBwCDSqxdx.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
-      "background": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/yxWDzf7cFQIL99m0o8iu4rrzzWr.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/413215/clearlogo/63c60802ef8df.png",
+      "background": "https://image.tmdb.org/t/p/original/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/rwHlXNKcFVK9uMzIQSzjqcZbGtd.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/464494/clearlogo/6b2792216005a.png",
       "posterShape": "landscape"
     },
     {
@@ -52,7 +30,7 @@
       "name": "Dexter: Resurrection",
       "description": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
       "releaseInfo": "2025-",
-      "rank": 3,
+      "rank": 2,
       "imdbRating": 9,
       "imdbId": "tt33043892",
       "genres": [
@@ -60,7 +38,7 @@
         "Drama",
         "Mystery"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1797733878878/series-landscape3.png",
+      "poster": "https://posters-rank.vercel.app/image/1797821409893/series-landscape2.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/9KIliGHB1FcIS39Ucmn1rLLID9C.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
       "background": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
@@ -69,48 +47,67 @@
       "posterShape": "landscape"
     },
     {
-      "id": "tt31510539",
+      "id": "tt10946316",
       "type": "series",
-      "name": "Family Matters",
-      "description": "A group of people with supernatural powers form a surrogate family to protect themselves from a criminal syndicate.",
-      "releaseInfo": "2024-",
-      "rank": 4,
-      "imdbRating": 8,
-      "imdbId": "tt31510539",
+      "name": "The Institute",
+      "description": "When 14 year old genius Luke Ellis is kidnapped, he awakens at The Institute, a facility full of children who all got there the same way he did, and who are all possessed of unusual abilities. In a nearby town, haunted former police officer Tim Jamieson has come looking to start a new life, but the peace and quiet won’t last, as his story and Luke’s are destined to collide.",
+      "releaseInfo": "2025-",
+      "rank": 3,
+      "imdbRating": 6.7,
+      "imdbId": "tt10946316",
       "genres": [
-        "Drama",
-        "Crime",
-        "Comedy",
-        "Mystery"
+        "Mystery",
+        "Sci-Fi & Fantasy"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1797733878878/series-landscape4.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/tYf6f2TpgKlAn8kxyIU1pkDWT23.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/wJpyuCzi9rYTC2pyw4lWds1DX3Q.jpg",
-      "background": "https://image.tmdb.org/t/p/original/6vc8vByREgrux3GhrQ0eYtJgXbc.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/d82deR8ct6rNW3BVgZunX9S1tDv.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/439891/clearlogo/6b1b041106265.png",
+      "poster": "https://posters-rank.vercel.app/image/1797821409893/series-landscape3.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/1UVkmpj8x2t8t2PXJOd0sVaFYVe.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/4MwXkOAMd9ObxdacasPFM32n9dZ.jpg",
+      "background": "https://image.tmdb.org/t/p/original/9LALiE3I9dInFmMlI1BvzlhFMmP.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/aaXaJgX4L20j16ODQk9JNvff4Fm.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/451177/clearlogo/686aeb1dd4bd1.png",
       "posterShape": "landscape"
     },
     {
-      "id": "tt32375763",
+      "id": "tt16358384",
       "type": "series",
-      "name": "12 12 12",
-      "description": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
-      "releaseInfo": "2026-",
+      "name": "Tulsa King",
+      "description": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
+      "releaseInfo": "2022-",
+      "rank": 4,
+      "imdbRating": 7.9,
+      "imdbId": "tt16358384",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Comedy"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1797821409893/series-landscape4.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/iAdMMDTlKKfHmEX8BTBwCDSqxdx.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
+      "background": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/yxWDzf7cFQIL99m0o8iu4rrzzWr.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/413215/clearlogo/63c60802ef8df.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "tt7631058",
+      "type": "series",
+      "name": "The Lord of the Rings: The Rings of Power",
+      "description": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
+      "releaseInfo": "2022-",
       "rank": 5,
-      "imdbRating": 5.6,
-      "imdbId": "tt32375763",
+      "imdbRating": 6.8,
+      "imdbId": "tt7631058",
       "genres": [
         "Action & Adventure",
-        "Crime",
-        "Drama"
+        "Sci-Fi & Fantasy"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1797733878878/series-landscape5.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/6whFyOhqKUsjyJYQvXXadEMkse0.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-      "background": "https://image.tmdb.org/t/p/original/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/z2op4oY7ob46BQrYNsNC7iBDVeO.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/450094/clearlogo/6aea249cb2df9.png",
+      "poster": "https://posters-rank.vercel.app/image/1797821409893/series-landscape5.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/4pPzwFluOzZg9nOXvECZC4bSSlx.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+      "background": "https://image.tmdb.org/t/p/original/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/qTMn0dFVxT6AreSF2Is2EEKxBZe.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/367506/clearlogo/61e9c86741d69.png",
       "posterShape": "landscape"
     },
     {
@@ -120,12 +117,12 @@
       "description": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
       "releaseInfo": "2026-",
       "rank": 6,
-      "imdbRating": 7.9,
+      "imdbRating": 7.8,
       "imdbId": "tt35685457",
       "genres": [
         "Drama"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1797733878878/series-landscape6.png",
+      "poster": "https://posters-rank.vercel.app/image/1797821409893/series-landscape6.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/w0qAGvgbVBO1kjRJRPO6Mduz2tY.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
       "background": "https://image.tmdb.org/t/p/original/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
@@ -134,12 +131,80 @@
       "posterShape": "landscape"
     },
     {
+      "id": "tt32375763",
+      "type": "series",
+      "name": "12 12 12",
+      "description": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
+      "releaseInfo": "2026",
+      "rank": 7,
+      "imdbRating": 5.6,
+      "imdbId": "tt32375763",
+      "genres": [
+        "Action & Adventure",
+        "Crime",
+        "Drama"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1797821409893/series-landscape7.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/6whFyOhqKUsjyJYQvXXadEMkse0.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+      "background": "https://image.tmdb.org/t/p/original/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/z2op4oY7ob46BQrYNsNC7iBDVeO.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/450094/clearlogo/6aea249cb2df9.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "tt31510539",
+      "type": "series",
+      "name": "Family Matters",
+      "description": "A group of people with supernatural powers form a surrogate family to protect themselves from a criminal syndicate.",
+      "releaseInfo": "2024-",
+      "rank": 8,
+      "imdbRating": 8,
+      "imdbId": "tt31510539",
+      "genres": [
+        "Drama",
+        "Crime",
+        "Comedy",
+        "Mystery"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1797821409893/series-landscape8.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/tYf6f2TpgKlAn8kxyIU1pkDWT23.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/wJpyuCzi9rYTC2pyw4lWds1DX3Q.jpg",
+      "background": "https://image.tmdb.org/t/p/original/6vc8vByREgrux3GhrQ0eYtJgXbc.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/d82deR8ct6rNW3BVgZunX9S1tDv.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/439891/clearlogo/6b1b041106265.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "tt5332206",
+      "type": "series",
+      "name": "Signal",
+      "description": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
+      "releaseInfo": "2016-",
+      "rank": 9,
+      "imdbRating": 8.4,
+      "imdbId": "tt5332206",
+      "genres": [
+        "Crime",
+        "Mystery",
+        "Sci-Fi & Fantasy",
+        "Drama"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1797821409893/series-landscape9.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/zMVcQIAAAyBgJNEZ4EY2gkd4HCJ.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
+      "background": "https://image.tmdb.org/t/p/original/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/c6x7ijSymT4kVMqlywwVnmaqyNP.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/305167/clearlogo/6b25567fa8715.png",
+      "posterShape": "landscape"
+    },
+    {
       "id": "tt26598805",
       "type": "series",
       "name": "Nocturne",
       "description": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
       "releaseInfo": "2026-",
-      "rank": 7,
+      "rank": 10,
       "imdbRating": 7.4,
       "imdbId": "tt26598805",
       "genres": [
@@ -147,75 +212,12 @@
         "Drama",
         "Mystery"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1797733878878/series-landscape7.png",
+      "poster": "https://posters-rank.vercel.app/image/1797821409893/series-landscape10.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/4drDox9ypUrAProgRNSQjrr6zQR.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
       "background": "https://image.tmdb.org/t/p/original/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
       "backdropPoster": "https://image.tmdb.org/t/p/original/yllwzRiqYnUXSV4TwvQz0MVstGL.jpg",
       "logo": "https://artworks.thetvdb.com/banners/v4/series/430654/clearlogo/6b088e91458ff.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "tt38935871",
-      "type": "series",
-      "name": "Living the Dream",
-      "description": "Best friends Des and Ray are a couple of guys from London who feel they should have made it big by now. Instead they’re stuck at a we’re-gonna-save-the-planet type company called Ecofood, working on its social media team for hardly any money. Now they must navigate awkward workplace romance, HR blunders, directives from the Los Angeles office and Ray’s dad’s disapproval.",
-      "releaseInfo": "2026-",
-      "rank": 8,
-      "imdbRating": null,
-      "imdbId": "tt38935871",
-      "genres": [
-        "Animation",
-        "Comedy"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1797733878878/series-landscape8.png",
-      "HDPoster": null,
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/jbLrXQiw8HBZ7x3gzNWOZLPuY1v.jpg",
-      "background": "https://image.tmdb.org/t/p/original/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/eZw5AR1FIgZeYg2gOGHQibQZhNb.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/xHlfPW0TdTXUCdxyWIKs7lCJZ0l.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "tt0096697",
-      "type": "series",
-      "name": "The Simpsons",
-      "description": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
-      "releaseInfo": "1989-",
-      "rank": 9,
-      "imdbRating": 8.6,
-      "imdbId": "tt0096697",
-      "genres": [
-        "Animation",
-        "Comedy"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1797733878878/series-landscape9.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/meRgydG6BdN9S2jML4fMYWSLdoq.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
-      "background": "https://image.tmdb.org/t/p/original/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/5NW6rUmsJSxtcdL3FgF6vq9Aanr.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/71663/clearlogo/611b473e14b3f.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "tt11041332",
-      "type": "series",
-      "name": "Yellowjackets",
-      "description": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
-      "releaseInfo": "2021-",
-      "rank": 10,
-      "imdbRating": 7.7,
-      "imdbId": "tt11041332",
-      "genres": [
-        "Drama",
-        "Mystery"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1797733878878/series-landscape10.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/zoZn9LLNPZvOhd6Pzt0qAYKirzk.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/fW8ZDhrle0t6gQ0FSrIMWqVhbMl.jpg",
-      "background": "https://image.tmdb.org/t/p/original/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/pP7K0FhNXzZd3J9Po0gXFzZ1Dpo.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/399731/clearlogo/619cd9f3a4a31.png",
       "posterShape": "landscape"
     }
   ]
