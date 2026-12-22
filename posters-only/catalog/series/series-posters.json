@@ -1,6 +1,6 @@
 {
   "name": "TMDB Top 10 Series Today",
-  "updated": "2026-12-21T02:50:19.934Z",
+  "updated": "2026-12-22T04:32:19.223Z",
   "metas": [
     {
       "id": "tt37196475",
@@ -9,17 +9,17 @@
       "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
       "releaseInfo": "2026-",
       "rank": 1,
-      "imdbRating": null,
+      "imdbRating": 7.3,
       "imdbId": "tt37196475",
       "genres": [
         "Crime",
         "Drama",
         "Comedy"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1797821409893/series-1.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/fSJJuNTQIk9K4M37jYOvmzZa2FH.jpg",
+      "poster": "https://posters-rank.vercel.app/image/1797913924624/series-1.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/pupHNLmRPcfUVHKPTwxZcLfDGDN.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-      "background": "https://posters-rank.vercel.app/image/1797821409893/series-landscape1.png",
+      "background": "https://posters-rank.vercel.app/image/1797913924624/series-landscape1.png",
       "backdropPoster": "https://image.tmdb.org/t/p/original/rwHlXNKcFVK9uMzIQSzjqcZbGtd.jpg"
     },
     {
@@ -36,30 +36,29 @@
         "Drama",
         "Mystery"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1797821409893/series-2.png",
+      "poster": "https://posters-rank.vercel.app/image/1797913924624/series-2.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/9KIliGHB1FcIS39Ucmn1rLLID9C.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
-      "background": "https://posters-rank.vercel.app/image/1797821409893/series-landscape2.png",
+      "background": "https://posters-rank.vercel.app/image/1797913924624/series-landscape2.png",
       "backdropPoster": "https://image.tmdb.org/t/p/original/m146j8Jdfnblx0ApCda8DpfxEEC.jpg"
     },
     {
-      "id": "tt10946316",
+      "id": "tt4406178",
       "type": "series",
-      "name": "The Institute",
-      "description": "When 14 year old genius Luke Ellis is kidnapped, he awakens at The Institute, a facility full of children who all got there the same way he did, and who are all possessed of unusual abilities. In a nearby town, haunted former police officer Tim Jamieson has come looking to start a new life, but the peace and quiet won’t last, as his story and Luke’s are destined to collide.",
-      "releaseInfo": "2025-",
+      "name": "The Gilded Age",
+      "description": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adhering to the rules or forging her own path.",
+      "releaseInfo": "2022-",
       "rank": 3,
-      "imdbRating": 6.7,
-      "imdbId": "tt10946316",
+      "imdbRating": 8.1,
+      "imdbId": "tt4406178",
       "genres": [
-        "Mystery",
-        "Sci-Fi & Fantasy"
+        "Drama"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1797821409893/series-3.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/1UVkmpj8x2t8t2PXJOd0sVaFYVe.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/4MwXkOAMd9ObxdacasPFM32n9dZ.jpg",
-      "background": "https://posters-rank.vercel.app/image/1797821409893/series-landscape3.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/aaXaJgX4L20j16ODQk9JNvff4Fm.jpg"
+      "poster": "https://posters-rank.vercel.app/image/1797913924624/series-3.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/bRPyNJ69m8lr7Ufx5jdVrRpA2EG.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
+      "background": "https://posters-rank.vercel.app/image/1797913924624/series-landscape3.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/LDnajfoCciN6LRrc8ZJsg5A0C9.jpg"
     },
     {
       "id": "tt16358384",
@@ -75,89 +74,50 @@
         "Drama",
         "Comedy"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1797821409893/series-4.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/iAdMMDTlKKfHmEX8BTBwCDSqxdx.jpg",
+      "poster": "https://posters-rank.vercel.app/image/1797913924624/series-4.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/8DF3u6u0s24wxEtZ3tB4BECTpG9.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
-      "background": "https://posters-rank.vercel.app/image/1797821409893/series-landscape4.png",
+      "background": "https://posters-rank.vercel.app/image/1797913924624/series-landscape4.png",
       "backdropPoster": "https://image.tmdb.org/t/p/original/yxWDzf7cFQIL99m0o8iu4rrzzWr.jpg"
     },
     {
-      "id": "tt7631058",
+      "id": "tt15428778",
       "type": "series",
-      "name": "The Lord of the Rings: The Rings of Power",
-      "description": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
-      "releaseInfo": "2022-",
+      "name": "Mayfair Witches",
+      "description": "An intuitive young neurosurgeon discovers that she is the unlikely heir to a family of witches. As she grapples with her newfound powers, she must contend with a sinister presence that has haunted her family for generations.",
+      "releaseInfo": "2023-",
       "rank": 5,
-      "imdbRating": 6.8,
-      "imdbId": "tt7631058",
-      "genres": [
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1797821409893/series-5.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/4pPzwFluOzZg9nOXvECZC4bSSlx.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
-      "background": "https://posters-rank.vercel.app/image/1797821409893/series-landscape5.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/qTMn0dFVxT6AreSF2Is2EEKxBZe.jpg"
-    },
-    {
-      "id": "tt35685457",
-      "type": "series",
-      "name": "Tantara",
-      "description": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
-      "releaseInfo": "2026-",
-      "rank": 6,
-      "imdbRating": 7.8,
-      "imdbId": "tt35685457",
-      "genres": [
-        "Drama"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1797821409893/series-6.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/w0qAGvgbVBO1kjRJRPO6Mduz2tY.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-      "background": "https://posters-rank.vercel.app/image/1797821409893/series-landscape6.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/xq9KjNWb6tLSvUrcJk0ifFu6GR5.jpg"
-    },
-    {
-      "id": "tt32375763",
-      "type": "series",
-      "name": "12 12 12",
-      "description": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
-      "releaseInfo": "2026",
-      "rank": 7,
-      "imdbRating": 5.6,
-      "imdbId": "tt32375763",
-      "genres": [
-        "Action & Adventure",
-        "Crime",
-        "Drama"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1797821409893/series-7.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/6whFyOhqKUsjyJYQvXXadEMkse0.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-      "background": "https://posters-rank.vercel.app/image/1797821409893/series-landscape7.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/z2op4oY7ob46BQrYNsNC7iBDVeO.jpg"
-    },
-    {
-      "id": "tt31510539",
-      "type": "series",
-      "name": "Family Matters",
-      "description": "A group of people with supernatural powers form a surrogate family to protect themselves from a criminal syndicate.",
-      "releaseInfo": "2024-",
-      "rank": 8,
-      "imdbRating": 8,
-      "imdbId": "tt31510539",
+      "imdbRating": 6.2,
+      "imdbId": "tt15428778",
       "genres": [
         "Drama",
-        "Crime",
-        "Comedy",
-        "Mystery"
+        "Sci-Fi & Fantasy"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1797821409893/series-8.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/tYf6f2TpgKlAn8kxyIU1pkDWT23.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/wJpyuCzi9rYTC2pyw4lWds1DX3Q.jpg",
-      "background": "https://posters-rank.vercel.app/image/1797821409893/series-landscape8.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/d82deR8ct6rNW3BVgZunX9S1tDv.jpg"
+      "poster": "https://posters-rank.vercel.app/image/1797913924624/series-5.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/gTnvzAYWcjiWCcAPY5FV17OqgXg.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/izvjj53bs0XpMxHNuh80hE31AxA.jpg",
+      "background": "https://posters-rank.vercel.app/image/1797913924624/series-landscape5.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/4hZt3bD36LIVPNAgBkF1lzmPXMe.jpg"
+    },
+    {
+      "id": "tt9813792",
+      "type": "series",
+      "name": "FROM",
+      "description": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
+      "releaseInfo": "2022-",
+      "rank": 6,
+      "imdbRating": 7.7,
+      "imdbId": "tt9813792",
+      "genres": [
+        "Mystery",
+        "Drama",
+        "Sci-Fi & Fantasy"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1797913924624/series-6.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/tS8PQabvc5jVTOYPyOQgOiotIK0.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
+      "background": "https://posters-rank.vercel.app/image/1797913924624/series-landscape6.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/mPFwg9BjfgSFcINA0U7i1lpQAIS.jpg"
     },
     {
       "id": "tt5332206",
@@ -165,7 +125,7 @@
       "name": "Signal",
       "description": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
       "releaseInfo": "2016-",
-      "rank": 9,
+      "rank": 7,
       "imdbRating": 8.4,
       "imdbId": "tt5332206",
       "genres": [
@@ -174,31 +134,69 @@
         "Sci-Fi & Fantasy",
         "Drama"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1797821409893/series-9.png",
+      "poster": "https://posters-rank.vercel.app/image/1797913924624/series-7.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/zMVcQIAAAyBgJNEZ4EY2gkd4HCJ.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
-      "background": "https://posters-rank.vercel.app/image/1797821409893/series-landscape9.png",
+      "background": "https://posters-rank.vercel.app/image/1797913924624/series-landscape7.png",
       "backdropPoster": "https://image.tmdb.org/t/p/original/c6x7ijSymT4kVMqlywwVnmaqyNP.jpg"
     },
     {
-      "id": "tt26598805",
+      "id": "tt32375763",
       "type": "series",
-      "name": "Nocturne",
-      "description": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
+      "name": "12 12 12",
+      "description": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
+      "releaseInfo": "2026-",
+      "rank": 8,
+      "imdbRating": 5.6,
+      "imdbId": "tt32375763",
+      "genres": [
+        "Action & Adventure",
+        "Crime",
+        "Drama"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1797913924624/series-8.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/6whFyOhqKUsjyJYQvXXadEMkse0.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+      "background": "https://posters-rank.vercel.app/image/1797913924624/series-landscape8.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/z2op4oY7ob46BQrYNsNC7iBDVeO.jpg"
+    },
+    {
+      "id": "tt10946316",
+      "type": "series",
+      "name": "The Institute",
+      "description": "When 14 year old genius Luke Ellis is kidnapped, he awakens at The Institute, a facility full of children who all got there the same way he did, and who are all possessed of unusual abilities. In a nearby town, haunted former police officer Tim Jamieson has come looking to start a new life, but the peace and quiet won’t last, as his story and Luke’s are destined to collide.",
+      "releaseInfo": "2025-",
+      "rank": 9,
+      "imdbRating": 6.7,
+      "imdbId": "tt10946316",
+      "genres": [
+        "Mystery",
+        "Sci-Fi & Fantasy"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1797913924624/series-9.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/1UVkmpj8x2t8t2PXJOd0sVaFYVe.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/4MwXkOAMd9ObxdacasPFM32n9dZ.jpg",
+      "background": "https://posters-rank.vercel.app/image/1797913924624/series-landscape9.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/aaXaJgX4L20j16ODQk9JNvff4Fm.jpg"
+    },
+    {
+      "id": "tt36881756",
+      "type": "series",
+      "name": "ted: the animated series",
+      "description": "Now with families of their own, lovable stoners John and Ted continue enabling each other's bad ideas about marriage, parenting and adulthood.",
       "releaseInfo": "2026-",
       "rank": 10,
-      "imdbRating": 7.4,
-      "imdbId": "tt26598805",
+      "imdbRating": 6.5,
+      "imdbId": "tt36881756",
       "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
+        "Animation",
+        "Comedy"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1797821409893/series-10.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/4drDox9ypUrAProgRNSQjrr6zQR.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
-      "background": "https://posters-rank.vercel.app/image/1797821409893/series-landscape10.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/yllwzRiqYnUXSV4TwvQz0MVstGL.jpg"
+      "poster": "https://posters-rank.vercel.app/image/1797913924624/series-10.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/A5DWF3jFyc5OfysVBo3r0Dboe1H.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",
+      "background": "https://posters-rank.vercel.app/image/1797913924624/series-landscape10.png",
+      "backdropPoster": null
     }
   ]
 }
