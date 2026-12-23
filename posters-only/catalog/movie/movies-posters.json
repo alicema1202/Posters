@@ -1,6 +1,6 @@
 {
   "name": "TMDB Top 10 Movies Today",
-  "updated": "2026-12-22T04:32:19.224Z",
+  "updated": "2026-12-23T03:46:28.554Z",
   "metas": [
     {
       "id": "tt18270542",
@@ -17,33 +17,30 @@
       ],
       "imdbRating": 7.5,
       "imdbId": "tt18270542",
-      "poster": "https://posters-rank.vercel.app/image/1797913924624/movie-1.png",
+      "poster": "https://posters-rank.vercel.app/image/1797997569329/movie-1.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/gffUh2PKbBepST6eh7ZAOKpVOhC.jpg",
-      "background": "https://posters-rank.vercel.app/image/1797913924624/movie-landscape1.png",
+      "background": "https://posters-rank.vercel.app/image/1797997569329/movie-landscape1.png",
       "backdropPoster": "https://image.tmdb.org/t/p/original/dBxPAcSbbx6aXFFuSxjhAswG713.jpg"
     },
     {
-      "id": "tt2321555",
+      "id": "tt38058097",
       "type": "movie",
-      "name": "The Cat in the Hat",
-      "description": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
+      "name": "Club Kid",
+      "description": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
       "releaseInfo": "2026",
       "rank": 2,
       "genres": [
-        "Animation",
-        "Fantasy",
-        "Adventure",
-        "Family",
+        "Drama",
         "Comedy"
       ],
-      "imdbRating": 6.4,
-      "imdbId": "tt2321555",
-      "poster": "https://posters-rank.vercel.app/image/1797913924624/movie-2.png",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
-      "HDPoster": "https://image.tmdb.org/t/p/original/zzmC4GABOQWo2ozYt4vHVhSnLQq.jpg",
-      "background": "https://posters-rank.vercel.app/image/1797913924624/movie-landscape2.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/nOAcMnEYe7M3meH9EHBqeMnXeiZ.jpg"
+      "imdbRating": 8.1,
+      "imdbId": "tt38058097",
+      "poster": "https://posters-rank.vercel.app/image/1797997569329/movie-2.png",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+      "HDPoster": "https://image.tmdb.org/t/p/original/jBys8UDRdqpakEqTK5WBw8qRAZ.jpg",
+      "background": "https://posters-rank.vercel.app/image/1797997569329/movie-landscape2.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/xO7DdDE28ABBge7B2qvOwRMZljw.jpg"
     },
     {
       "id": "tt22084616",
@@ -59,11 +56,33 @@
       ],
       "imdbRating": 7.8,
       "imdbId": "tt22084616",
-      "poster": "https://posters-rank.vercel.app/image/1797913924624/movie-3.png",
+      "poster": "https://posters-rank.vercel.app/image/1797997569329/movie-3.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/f9mM7tDrZ3LlHPQu9I5A6TTxTb9.jpg",
-      "background": "https://posters-rank.vercel.app/image/1797913924624/movie-landscape3.png",
+      "background": "https://posters-rank.vercel.app/image/1797997569329/movie-landscape3.png",
       "backdropPoster": "https://image.tmdb.org/t/p/original/yxOxOBxspl3NgC676W62G02g1cR.jpg"
+    },
+    {
+      "id": "tt2321555",
+      "type": "movie",
+      "name": "The Cat in the Hat",
+      "description": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
+      "releaseInfo": "2026",
+      "rank": 4,
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Adventure",
+        "Family",
+        "Comedy"
+      ],
+      "imdbRating": 6.4,
+      "imdbId": "tt2321555",
+      "poster": "https://posters-rank.vercel.app/image/1797997569329/movie-4.png",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "HDPoster": "https://image.tmdb.org/t/p/original/zzmC4GABOQWo2ozYt4vHVhSnLQq.jpg",
+      "background": "https://posters-rank.vercel.app/image/1797997569329/movie-landscape4.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/nOAcMnEYe7M3meH9EHBqeMnXeiZ.jpg"
     },
     {
       "id": "tt33764258",
@@ -71,7 +90,7 @@
       "name": "The Odyssey",
       "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
       "releaseInfo": "2026",
-      "rank": 4,
+      "rank": 5,
       "genres": [
         "Adventure",
         "Action",
@@ -79,10 +98,10 @@
       ],
       "imdbRating": 8.3,
       "imdbId": "tt33764258",
-      "poster": "https://posters-rank.vercel.app/image/1797913924624/movie-4.png",
+      "poster": "https://posters-rank.vercel.app/image/1797997569329/movie-5.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/wkEZ7YmWdn7GeFBoNz2RAiLlwDB.jpg",
-      "background": "https://posters-rank.vercel.app/image/1797913924624/movie-landscape4.png",
+      "background": "https://posters-rank.vercel.app/image/1797997569329/movie-landscape5.png",
       "backdropPoster": "https://image.tmdb.org/t/p/original/20qM1aN3a2XJizswc4LmfXEGEPh.jpg"
     },
     {
@@ -91,7 +110,7 @@
       "name": "Wildwood",
       "description": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
       "releaseInfo": "2026",
-      "rank": 5,
+      "rank": 6,
       "genres": [
         "Animation",
         "Fantasy",
@@ -99,31 +118,11 @@
       ],
       "imdbRating": 8.4,
       "imdbId": "tt2056785",
-      "poster": "https://posters-rank.vercel.app/image/1797913924624/movie-5.png",
+      "poster": "https://posters-rank.vercel.app/image/1797997569329/movie-6.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/1CENaUiv104BzYJGeDmHJen0oEH.jpg",
-      "background": "https://posters-rank.vercel.app/image/1797913924624/movie-landscape5.png",
+      "background": "https://posters-rank.vercel.app/image/1797997569329/movie-landscape6.png",
       "backdropPoster": "https://image.tmdb.org/t/p/original/q1LLTu5kHA4DDwepavnpBmdTtWk.jpg"
-    },
-    {
-      "id": "tt38973703",
-      "type": "movie",
-      "name": "Proxies",
-      "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
-      "releaseInfo": "2026",
-      "rank": 6,
-      "genres": [
-        "Mystery",
-        "Thriller",
-        "Crime"
-      ],
-      "imdbRating": 7.5,
-      "imdbId": "tt38973703",
-      "poster": "https://posters-rank.vercel.app/image/1797913924624/movie-6.png",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
-      "HDPoster": "https://image.tmdb.org/t/p/original/umpA9MNlEzJmCC0CwgwHSRUKuCu.jpg",
-      "background": "https://posters-rank.vercel.app/image/1797913924624/movie-landscape6.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/j4PAGuOycVeqETmNQNY2asp22L2.jpg"
     },
     {
       "id": "tt37287335",
@@ -138,10 +137,10 @@
       ],
       "imdbRating": 7.8,
       "imdbId": "tt37287335",
-      "poster": "https://posters-rank.vercel.app/image/1797913924624/movie-7.png",
+      "poster": "https://posters-rank.vercel.app/image/1797997569329/movie-7.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/e1qJyp8AE5ejXAaQjxWPTsWeTb.jpg",
-      "background": "https://posters-rank.vercel.app/image/1797913924624/movie-landscape7.png",
+      "background": "https://posters-rank.vercel.app/image/1797997569329/movie-landscape7.png",
       "backdropPoster": "https://image.tmdb.org/t/p/original/o5VincY0eEAq4GHHiKcWjSuNPCm.jpg"
     },
     {
@@ -158,11 +157,31 @@
       ],
       "imdbRating": 7.4,
       "imdbId": "tt35538033",
-      "poster": "https://posters-rank.vercel.app/image/1797913924624/movie-8.png",
+      "poster": "https://posters-rank.vercel.app/image/1797997569329/movie-8.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/gS79qO9K1WYk2GWZbORARO3OiVL.jpg",
-      "background": "https://posters-rank.vercel.app/image/1797913924624/movie-landscape8.png",
+      "background": "https://posters-rank.vercel.app/image/1797997569329/movie-landscape8.png",
       "backdropPoster": "https://image.tmdb.org/t/p/original/9YzsMLLSpCbAiDiEXlwkZr3m5Ri.jpg"
+    },
+    {
+      "id": "tt38973703",
+      "type": "movie",
+      "name": "Proxies",
+      "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+      "releaseInfo": "2026",
+      "rank": 9,
+      "genres": [
+        "Mystery",
+        "Thriller",
+        "Crime"
+      ],
+      "imdbRating": 7.5,
+      "imdbId": "tt38973703",
+      "poster": "https://posters-rank.vercel.app/image/1797997569329/movie-9.png",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+      "HDPoster": "https://image.tmdb.org/t/p/original/umpA9MNlEzJmCC0CwgwHSRUKuCu.jpg",
+      "background": "https://posters-rank.vercel.app/image/1797997569329/movie-landscape9.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/j4PAGuOycVeqETmNQNY2asp22L2.jpg"
     },
     {
       "id": "tt34890576",
@@ -170,7 +189,7 @@
       "name": "Clayface",
       "description": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
       "releaseInfo": "2026",
-      "rank": 9,
+      "rank": 10,
       "genres": [
         "Horror",
         "Thriller",
@@ -178,29 +197,11 @@
       ],
       "imdbRating": 7.3,
       "imdbId": "tt34890576",
-      "poster": "https://posters-rank.vercel.app/image/1797913924624/movie-9.png",
+      "poster": "https://posters-rank.vercel.app/image/1797997569329/movie-10.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/rkeppt4zPmqVS6jm1BMnThziSTs.jpg",
-      "background": "https://posters-rank.vercel.app/image/1797913924624/movie-landscape9.png",
+      "background": "https://posters-rank.vercel.app/image/1797997569329/movie-landscape10.png",
       "backdropPoster": "https://image.tmdb.org/t/p/original/N02mrzHOb7ZUiLQiZ1rZgZhOFx.jpg"
-    },
-    {
-      "id": "tt51000136",
-      "type": "movie",
-      "name": "The Chosen: The Three Kings",
-      "description": "An impossible bright light over the tiny town of Bethlehem astonishes even distant lands. But for three kings, it fulfills a prophecy signaling the birth of a new ruler. Terrified of regime change or even death, they set out on a high-stakes journey to pay tribute to the newborn king. But when they arrive, their shocking discovery changes their lives, and the entire world, forever.",
-      "releaseInfo": "2026",
-      "rank": 10,
-      "genres": [
-        "Drama"
-      ],
-      "imdbRating": 7.7,
-      "imdbId": "tt51000136",
-      "poster": "https://posters-rank.vercel.app/image/1797913924624/movie-10.png",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/pNqSTOACufAVr8GPLz0qXmxAYNs.jpg",
-      "HDPoster": "https://image.tmdb.org/t/p/original/6M7uMn6QwpgWP5Yvt3UmIEtoWkX.jpg",
-      "background": "https://posters-rank.vercel.app/image/1797913924624/movie-landscape10.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/68wIJ4lJNkzOyZV2w5HOQmw907R.jpg"
     }
   ]
 }
