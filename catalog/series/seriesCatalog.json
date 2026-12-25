@@ -1,14 +1,35 @@
 {
   "name": "TMDB Top 10 Series Today",
-  "updated": "2026-12-24T03:50:11.606Z",
+  "updated": "2026-12-25T03:35:10.293Z",
   "metas": [
+    {
+      "id": "tt8962124",
+      "type": "series",
+      "name": "Emily in Paris",
+      "description": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
+      "releaseInfo": "2020-2026",
+      "rank": 1,
+      "imdbRating": 6.8,
+      "imdbId": "tt8962124",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1798169693031/series-1.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/zZvPLXYzHX5IelIrA1n7qTPCvO4.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
+      "background": "https://image.tmdb.org/t/p/original/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/bEaRI3PZ0dqmDNoZ8xfHdbWMYKJ.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/364439/clearlogo/611cdffe048e4.png",
+      "posterShape": "portrait"
+    },
     {
       "id": "tt32375763",
       "type": "series",
       "name": "12 12 12",
       "description": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
       "releaseInfo": "2026",
-      "rank": 1,
+      "rank": 2,
       "imdbRating": 5.6,
       "imdbId": "tt32375763",
       "genres": [
@@ -16,34 +37,12 @@
         "Crime",
         "Drama"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1798084201921/series-1.png",
+      "poster": "https://posters-rank.vercel.app/image/1798169693031/series-2.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/6whFyOhqKUsjyJYQvXXadEMkse0.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-      "background": "https://image.tmdb.org/t/p/original/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
+      "background": "https://image.tmdb.org/t/p/original/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
       "backdropPoster": "https://image.tmdb.org/t/p/original/z2op4oY7ob46BQrYNsNC7iBDVeO.jpg",
       "logo": "https://artworks.thetvdb.com/banners/v4/series/450094/clearlogo/6aea249cb2df9.png",
-      "posterShape": "portrait"
-    },
-    {
-      "id": "tt26598805",
-      "type": "series",
-      "name": "Nocturne",
-      "description": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
-      "releaseInfo": "2026-",
-      "rank": 2,
-      "imdbRating": 7.4,
-      "imdbId": "tt26598805",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1798084201921/series-2.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/4drDox9ypUrAProgRNSQjrr6zQR.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
-      "background": "https://image.tmdb.org/t/p/original/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/yllwzRiqYnUXSV4TwvQz0MVstGL.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/430654/clearlogo/6b088e91458ff.png",
       "posterShape": "portrait"
     },
     {
@@ -60,7 +59,7 @@
         "Drama",
         "Mystery"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1798084201921/series-3.png",
+      "poster": "https://posters-rank.vercel.app/image/1798169693031/series-3.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/9KIliGHB1FcIS39Ucmn1rLLID9C.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
       "background": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
@@ -69,18 +68,62 @@
       "posterShape": "portrait"
     },
     {
+      "id": "tt26598805",
+      "type": "series",
+      "name": "Nocturne",
+      "description": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
+      "releaseInfo": "2026-",
+      "rank": 4,
+      "imdbRating": 7.4,
+      "imdbId": "tt26598805",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1798169693031/series-4.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/4drDox9ypUrAProgRNSQjrr6zQR.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
+      "background": "https://image.tmdb.org/t/p/original/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/yllwzRiqYnUXSV4TwvQz0MVstGL.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/430654/clearlogo/6b088e91458ff.png",
+      "posterShape": "portrait"
+    },
+    {
+      "id": "tt37196475",
+      "type": "series",
+      "name": "Frisco King",
+      "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+      "releaseInfo": "2026-",
+      "rank": 5,
+      "imdbRating": 7.2,
+      "imdbId": "tt37196475",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Comedy"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1798169693031/series-5.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/pupHNLmRPcfUVHKPTwxZcLfDGDN.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+      "background": "https://image.tmdb.org/t/p/original/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/rwHlXNKcFVK9uMzIQSzjqcZbGtd.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/464494/clearlogo/6b2792216005a.png",
+      "posterShape": "portrait"
+    },
+    {
       "id": "tt27792190",
       "type": "series",
       "name": "Maxton Hall – The World Between Us",
       "description": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
       "releaseInfo": "2024-2026",
-      "rank": 4,
+      "rank": 6,
       "imdbRating": 7.5,
       "imdbId": "tt27792190",
       "genres": [
         "Drama"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1798084201921/series-4.png",
+      "poster": "https://posters-rank.vercel.app/image/1798169693031/series-6.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/pUy4jEXXCKY0iW486NWj89chOLK.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
       "background": "https://image.tmdb.org/t/p/original/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
@@ -89,12 +132,55 @@
       "posterShape": "portrait"
     },
     {
+      "id": "tt16358384",
+      "type": "series",
+      "name": "Tulsa King",
+      "description": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
+      "releaseInfo": "2022-",
+      "rank": 7,
+      "imdbRating": 7.9,
+      "imdbId": "tt16358384",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Comedy"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1798169693031/series-7.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/ro6mCt4rHkSrLpu86pphY8Jn2lb.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
+      "background": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/8sg6hDWHQLlcZYWQbJcfMKebxys.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/413215/clearlogo/63c60802ef8df.png",
+      "posterShape": "portrait"
+    },
+    {
+      "id": "tt8014982",
+      "type": "series",
+      "name": "The Body",
+      "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
+      "releaseInfo": "2026-",
+      "rank": 8,
+      "imdbRating": 7.3,
+      "imdbId": "tt8014982",
+      "genres": [
+        "Mystery",
+        "Drama"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1798169693031/series-8.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/nlmZnWtJwn5FnedWF52nHmdkNy.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
+      "background": "https://image.tmdb.org/t/p/original/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/p5kAcb0ve2RWOe0i1H8KRsUYl38.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/c7PCh5wDlXODksBXElQHiotV9M5.png",
+      "posterShape": "portrait"
+    },
+    {
       "id": "tt5332206",
       "type": "series",
       "name": "Signal",
       "description": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
       "releaseInfo": "2016-",
-      "rank": 5,
+      "rank": 9,
       "imdbRating": 8.4,
       "imdbId": "tt5332206",
       "genres": [
@@ -103,7 +189,7 @@
         "Sci-Fi & Fantasy",
         "Drama"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1798084201921/series-5.png",
+      "poster": "https://posters-rank.vercel.app/image/1798169693031/series-9.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/zMVcQIAAAyBgJNEZ4EY2gkd4HCJ.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
       "background": "https://image.tmdb.org/t/p/original/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
@@ -117,7 +203,7 @@
       "name": "FROM",
       "description": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
       "releaseInfo": "2022-",
-      "rank": 6,
+      "rank": 10,
       "imdbRating": 7.7,
       "imdbId": "tt9813792",
       "genres": [
@@ -125,97 +211,12 @@
         "Drama",
         "Sci-Fi & Fantasy"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1798084201921/series-6.png",
+      "poster": "https://posters-rank.vercel.app/image/1798169693031/series-10.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/tS8PQabvc5jVTOYPyOQgOiotIK0.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
       "background": "https://image.tmdb.org/t/p/original/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
       "backdropPoster": "https://image.tmdb.org/t/p/original/mPFwg9BjfgSFcINA0U7i1lpQAIS.jpg",
       "logo": "https://artworks.thetvdb.com/banners/v4/series/401003/clearlogo/6206d93cdb469.png",
-      "posterShape": "portrait"
-    },
-    {
-      "id": "tt23112594",
-      "type": "series",
-      "name": "VisionQuest",
-      "description": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
-      "releaseInfo": "2026",
-      "rank": 7,
-      "imdbRating": 7.6,
-      "imdbId": "tt23112594",
-      "genres": [
-        "Sci-Fi & Fantasy",
-        "Drama"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1798084201921/series-7.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/hzuvw1ypblYg2uJxVgz1dkeIvKd.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
-      "background": "https://image.tmdb.org/t/p/original/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/jfltxthL5nDD14AxOd6gxbBYX6v.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/426606/clearlogo/6aad13a381c66.png",
-      "posterShape": "portrait"
-    },
-    {
-      "id": "tt37196475",
-      "type": "series",
-      "name": "Frisco King",
-      "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
-      "releaseInfo": "2026-",
-      "rank": 8,
-      "imdbRating": 7.3,
-      "imdbId": "tt37196475",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Comedy"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1798084201921/series-8.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/pupHNLmRPcfUVHKPTwxZcLfDGDN.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-      "background": "https://image.tmdb.org/t/p/original/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/rwHlXNKcFVK9uMzIQSzjqcZbGtd.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/464494/clearlogo/6b2792216005a.png",
-      "posterShape": "portrait"
-    },
-    {
-      "id": "tt7631058",
-      "type": "series",
-      "name": "The Lord of the Rings: The Rings of Power",
-      "description": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
-      "releaseInfo": "2022-",
-      "rank": 9,
-      "imdbRating": 6.8,
-      "imdbId": "tt7631058",
-      "genres": [
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1798084201921/series-9.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/4pPzwFluOzZg9nOXvECZC4bSSlx.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
-      "background": "https://image.tmdb.org/t/p/original/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/qTMn0dFVxT6AreSF2Is2EEKxBZe.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/367506/clearlogo/61e9c86741d69.png",
-      "posterShape": "portrait"
-    },
-    {
-      "id": "tt8014982",
-      "type": "series",
-      "name": "The Body",
-      "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
-      "releaseInfo": "2026-",
-      "rank": 10,
-      "imdbRating": 7.3,
-      "imdbId": "tt8014982",
-      "genres": [
-        "Mystery",
-        "Drama"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1798084201921/series-10.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/nlmZnWtJwn5FnedWF52nHmdkNy.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
-      "background": "https://image.tmdb.org/t/p/original/hCQox3jyaNTpdGAaBQFAfgOV8v7.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/p5kAcb0ve2RWOe0i1H8KRsUYl38.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/c7PCh5wDlXODksBXElQHiotV9M5.png",
       "posterShape": "portrait"
     }
   ]

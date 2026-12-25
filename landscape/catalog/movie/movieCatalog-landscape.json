@@ -1,6 +1,6 @@
 {
   "name": "TMDB Top 10 Movies Today",
-  "updated": "2026-12-24T03:50:11.606Z",
+  "updated": "2026-12-25T03:35:10.293Z",
   "metas": [
     {
       "id": "tt36408401",
@@ -10,13 +10,13 @@
       "releaseInfo": "2026",
       "rank": 1,
       "genres": [
-        "Thriller",
         "Comedy",
-        "Drama"
+        "Drama",
+        "Crime"
       ],
       "imdbRating": 7.7,
       "imdbId": "tt36408401",
-      "poster": "https://posters-rank.vercel.app/image/1798084201921/movie-landscape1.png",
+      "poster": "https://posters-rank.vercel.app/image/1798169693031/movie-landscape1.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/9pqKz05V2l2ALgyk6JFa3tbfbCX.jpg",
       "background": "https://image.tmdb.org/t/p/original/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
@@ -25,24 +25,26 @@
       "posterShape": "landscape"
     },
     {
-      "id": "tt38058097",
+      "id": "tt18270542",
       "type": "movie",
-      "name": "Club Kid",
-      "description": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+      "name": "Ray Gunn",
+      "description": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
       "releaseInfo": "2026",
       "rank": 2,
       "genres": [
-        "Drama",
-        "Comedy"
+        "Animation",
+        "Science Fiction",
+        "Crime",
+        "Mystery"
       ],
-      "imdbRating": 8.1,
-      "imdbId": "tt38058097",
-      "poster": "https://posters-rank.vercel.app/image/1798084201921/movie-landscape2.png",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
-      "HDPoster": "https://image.tmdb.org/t/p/original/jBys8UDRdqpakEqTK5WBw8qRAZ.jpg",
-      "background": "https://image.tmdb.org/t/p/original/4gOsPyhL50VaSpmHXffquJsbYQB.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/uRcJdeCkoG4Qn2gehjeXnEEHTj2.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/2pYUl5wWyQnOuHe6opDtYRGKNN.png",
+      "imdbRating": 7.4,
+      "imdbId": "tt18270542",
+      "poster": "https://posters-rank.vercel.app/image/1798169693031/movie-landscape2.png",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+      "HDPoster": "https://image.tmdb.org/t/p/original/gffUh2PKbBepST6eh7ZAOKpVOhC.jpg",
+      "background": "https://image.tmdb.org/t/p/original/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/xdEnDobjfy9iHP3veDT3GQeI0JC.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/eddnqbuR4wCD8qLwHbtuDIgoCTE.png",
       "posterShape": "landscape"
     },
     {
@@ -59,7 +61,7 @@
       ],
       "imdbRating": 7.8,
       "imdbId": "tt22084616",
-      "poster": "https://posters-rank.vercel.app/image/1798084201921/movie-landscape3.png",
+      "poster": "https://posters-rank.vercel.app/image/1798169693031/movie-landscape3.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/f9mM7tDrZ3LlHPQu9I5A6TTxTb9.jpg",
       "background": "https://image.tmdb.org/t/p/original/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
@@ -68,35 +70,12 @@
       "posterShape": "landscape"
     },
     {
-      "id": "tt18270542",
-      "type": "movie",
-      "name": "Ray Gunn",
-      "description": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-      "releaseInfo": "2026",
-      "rank": 4,
-      "genres": [
-        "Animation",
-        "Science Fiction",
-        "Crime",
-        "Mystery"
-      ],
-      "imdbRating": 7.5,
-      "imdbId": "tt18270542",
-      "poster": "https://posters-rank.vercel.app/image/1798084201921/movie-landscape4.png",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "HDPoster": "https://image.tmdb.org/t/p/original/gffUh2PKbBepST6eh7ZAOKpVOhC.jpg",
-      "background": "https://image.tmdb.org/t/p/original/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/xdEnDobjfy9iHP3veDT3GQeI0JC.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/eddnqbuR4wCD8qLwHbtuDIgoCTE.png",
-      "posterShape": "landscape"
-    },
-    {
       "id": "tt33764258",
       "type": "movie",
       "name": "The Odyssey",
       "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
       "releaseInfo": "2026",
-      "rank": 5,
+      "rank": 4,
       "genres": [
         "Adventure",
         "Action",
@@ -104,12 +83,33 @@
       ],
       "imdbRating": 8.3,
       "imdbId": "tt33764258",
-      "poster": "https://posters-rank.vercel.app/image/1798084201921/movie-landscape5.png",
+      "poster": "https://posters-rank.vercel.app/image/1798169693031/movie-landscape4.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/wkEZ7YmWdn7GeFBoNz2RAiLlwDB.jpg",
       "background": "https://image.tmdb.org/t/p/original/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
       "backdropPoster": "https://image.tmdb.org/t/p/original/20qM1aN3a2XJizswc4LmfXEGEPh.jpg",
       "logo": "https://image.tmdb.org/t/p/original/kX6ZX4GL7km04332caiOVapR2lb.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "tt38058097",
+      "type": "movie",
+      "name": "Club Kid",
+      "description": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+      "releaseInfo": "2026",
+      "rank": 5,
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "imdbRating": 8.1,
+      "imdbId": "tt38058097",
+      "poster": "https://posters-rank.vercel.app/image/1798169693031/movie-landscape5.png",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+      "HDPoster": "https://image.tmdb.org/t/p/original/jBys8UDRdqpakEqTK5WBw8qRAZ.jpg",
+      "background": "https://image.tmdb.org/t/p/original/4gOsPyhL50VaSpmHXffquJsbYQB.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/uRcJdeCkoG4Qn2gehjeXnEEHTj2.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/2pYUl5wWyQnOuHe6opDtYRGKNN.png",
       "posterShape": "landscape"
     },
     {
@@ -126,12 +126,34 @@
       ],
       "imdbRating": null,
       "imdbId": "tt39384188",
-      "poster": "https://posters-rank.vercel.app/image/1798084201921/movie-landscape6.png",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/ugJoeuCPhOXZaRhsgqv7bsUSuCx.jpg",
+      "poster": "https://posters-rank.vercel.app/image/1798169693031/movie-landscape6.png",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/gZr9x7N980CwcOrTYyY90Y8vokf.jpg",
       "HDPoster": null,
-      "background": "https://image.tmdb.org/t/p/original/ykoBM2aDAdtARmsXEtJasqjLK2u.jpg",
+      "background": "https://image.tmdb.org/t/p/original/9yYJleNiTZYsdFkHh9pV1EK3DhO.jpg",
       "backdropPoster": "https://image.tmdb.org/t/p/original/ikx0nF6P1XBsOHvNaFjGHexlowI.jpg",
       "logo": "https://image.tmdb.org/t/p/original/p4J8WkSGfezqneLyymP3R1N78ij.png",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "tt2056785",
+      "type": "movie",
+      "name": "Wildwood",
+      "description": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+      "releaseInfo": "2026",
+      "rank": 7,
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Adventure"
+      ],
+      "imdbRating": 8.4,
+      "imdbId": "tt2056785",
+      "poster": "https://posters-rank.vercel.app/image/1798169693031/movie-landscape7.png",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+      "HDPoster": "https://image.tmdb.org/t/p/original/1CENaUiv104BzYJGeDmHJen0oEH.jpg",
+      "background": "https://image.tmdb.org/t/p/original/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/q1LLTu5kHA4DDwepavnpBmdTtWk.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/g9MoyXHtNgaR1UC2MoztL80iZl3.png",
       "posterShape": "landscape"
     },
     {
@@ -140,7 +162,7 @@
       "name": "The Cat in the Hat",
       "description": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
       "releaseInfo": "2026",
-      "rank": 7,
+      "rank": 8,
       "genres": [
         "Animation",
         "Fantasy",
@@ -150,7 +172,7 @@
       ],
       "imdbRating": 6.4,
       "imdbId": "tt2321555",
-      "poster": "https://posters-rank.vercel.app/image/1798084201921/movie-landscape7.png",
+      "poster": "https://posters-rank.vercel.app/image/1798169693031/movie-landscape8.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/zzmC4GABOQWo2ozYt4vHVhSnLQq.jpg",
       "background": "https://image.tmdb.org/t/p/original/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
@@ -159,68 +181,46 @@
       "posterShape": "landscape"
     },
     {
-      "id": "tt2056785",
+      "id": "tt38866383",
       "type": "movie",
-      "name": "Wildwood",
-      "description": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
-      "releaseInfo": "2026",
-      "rank": 8,
-      "genres": [
-        "Animation",
-        "Fantasy",
-        "Adventure"
-      ],
-      "imdbRating": 8.4,
-      "imdbId": "tt2056785",
-      "poster": "https://posters-rank.vercel.app/image/1798084201921/movie-landscape8.png",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
-      "HDPoster": "https://image.tmdb.org/t/p/original/1CENaUiv104BzYJGeDmHJen0oEH.jpg",
-      "background": "https://image.tmdb.org/t/p/original/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/q1LLTu5kHA4DDwepavnpBmdTtWk.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/g9MoyXHtNgaR1UC2MoztL80iZl3.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "tt35538033",
-      "type": "movie",
-      "name": "Resident Evil",
-      "description": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
+      "name": "Adhure Hum Adhure Tum",
+      "description": "Former cricket star Raghav Dhawan scrambles to reclaim his life and estranged wife, only to find her dating the captain of the team he coaches.",
       "releaseInfo": "2026",
       "rank": 9,
       "genres": [
-        "Horror",
-        "Science Fiction",
-        "Adventure"
+        "Comedy",
+        "Romance"
       ],
-      "imdbRating": 7.4,
-      "imdbId": "tt35538033",
-      "poster": "https://posters-rank.vercel.app/image/1798084201921/movie-landscape9.png",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
-      "HDPoster": "https://image.tmdb.org/t/p/original/gS79qO9K1WYk2GWZbORARO3OiVL.jpg",
-      "background": "https://image.tmdb.org/t/p/original/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/9YzsMLLSpCbAiDiEXlwkZr3m5Ri.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/vMIJP6pOvzh6vZQ8SNSM4q4LlVA.png",
+      "imdbRating": null,
+      "imdbId": "tt38866383",
+      "poster": "https://posters-rank.vercel.app/image/1798169693031/movie-landscape9.png",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/bskO1SdsjPQPc4tOaayb0Z3Gpf5.jpg",
+      "HDPoster": "https://image.tmdb.org/t/p/original/pY2fCqH4zwaAVI2NpbuveBWFkHJ.jpg",
+      "background": "https://image.tmdb.org/t/p/original/aHr0QzfhxP6Mp7YOP5KJk4Gv7Rh.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/8JLe1HskOCqPBGvj0NsoOunars.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/dQBkknRulMuJAk2SWqZ0qESVVVo.png",
       "posterShape": "landscape"
     },
     {
-      "id": "tt37287335",
+      "id": "tt34890576",
       "type": "movie",
-      "name": "Obsession",
-      "description": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
+      "name": "Clayface",
+      "description": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
       "releaseInfo": "2026",
       "rank": 10,
       "genres": [
         "Horror",
-        "Thriller"
+        "Thriller",
+        "Science Fiction"
       ],
-      "imdbRating": 7.8,
-      "imdbId": "tt37287335",
-      "poster": "https://posters-rank.vercel.app/image/1798084201921/movie-landscape10.png",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
-      "HDPoster": "https://image.tmdb.org/t/p/original/e1qJyp8AE5ejXAaQjxWPTsWeTb.jpg",
-      "background": "https://image.tmdb.org/t/p/original/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/bGEiO6pqVzpaBymZ2azW0LClLSy.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/2y6qVk9YIPxTzO43anxUQ9iTuh4.png",
+      "imdbRating": 7.3,
+      "imdbId": "tt34890576",
+      "poster": "https://posters-rank.vercel.app/image/1798169693031/movie-landscape10.png",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+      "HDPoster": "https://image.tmdb.org/t/p/original/rkeppt4zPmqVS6jm1BMnThziSTs.jpg",
+      "background": "https://image.tmdb.org/t/p/original/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/N02mrzHOb7ZUiLQiZ1rZgZhOFx.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/z2BW35kSA4QZrqs2LO5UpADoUWM.png",
       "posterShape": "landscape"
     }
   ]
