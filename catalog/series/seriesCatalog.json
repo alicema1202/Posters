@@ -1,57 +1,14 @@
 {
   "name": "TMDB Top 10 Series Today",
-  "updated": "2026-12-25T03:35:10.293Z",
+  "updated": "2026-12-26T03:31:34.324Z",
   "metas": [
-    {
-      "id": "tt8962124",
-      "type": "series",
-      "name": "Emily in Paris",
-      "description": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
-      "releaseInfo": "2020-2026",
-      "rank": 1,
-      "imdbRating": 6.8,
-      "imdbId": "tt8962124",
-      "genres": [
-        "Drama",
-        "Comedy"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1798169693031/series-1.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/zZvPLXYzHX5IelIrA1n7qTPCvO4.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
-      "background": "https://image.tmdb.org/t/p/original/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/bEaRI3PZ0dqmDNoZ8xfHdbWMYKJ.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/364439/clearlogo/611cdffe048e4.png",
-      "posterShape": "portrait"
-    },
-    {
-      "id": "tt32375763",
-      "type": "series",
-      "name": "12 12 12",
-      "description": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
-      "releaseInfo": "2026",
-      "rank": 2,
-      "imdbRating": 5.6,
-      "imdbId": "tt32375763",
-      "genres": [
-        "Action & Adventure",
-        "Crime",
-        "Drama"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1798169693031/series-2.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/6whFyOhqKUsjyJYQvXXadEMkse0.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-      "background": "https://image.tmdb.org/t/p/original/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/z2op4oY7ob46BQrYNsNC7iBDVeO.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/450094/clearlogo/6aea249cb2df9.png",
-      "posterShape": "portrait"
-    },
     {
       "id": "tt33043892",
       "type": "series",
       "name": "Dexter: Resurrection",
       "description": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
       "releaseInfo": "2025-",
-      "rank": 3,
+      "rank": 1,
       "imdbRating": 9,
       "imdbId": "tt33043892",
       "genres": [
@@ -59,7 +16,7 @@
         "Drama",
         "Mystery"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1798169693031/series-3.png",
+      "poster": "https://posters-rank.vercel.app/image/1798255884941/series-1.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/9KIliGHB1FcIS39Ucmn1rLLID9C.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
       "background": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
@@ -68,25 +25,44 @@
       "posterShape": "portrait"
     },
     {
-      "id": "tt26598805",
+      "id": "tt8962124",
       "type": "series",
-      "name": "Nocturne",
-      "description": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
-      "releaseInfo": "2026-",
-      "rank": 4,
-      "imdbRating": 7.4,
-      "imdbId": "tt26598805",
+      "name": "Emily in Paris",
+      "description": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
+      "releaseInfo": "2020-2026",
+      "rank": 2,
+      "imdbRating": 6.8,
+      "imdbId": "tt8962124",
       "genres": [
-        "Crime",
         "Drama",
-        "Mystery"
+        "Comedy"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1798169693031/series-4.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/4drDox9ypUrAProgRNSQjrr6zQR.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
-      "background": "https://image.tmdb.org/t/p/original/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/yllwzRiqYnUXSV4TwvQz0MVstGL.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/430654/clearlogo/6b088e91458ff.png",
+      "poster": "https://posters-rank.vercel.app/image/1798255884941/series-2.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/zZvPLXYzHX5IelIrA1n7qTPCvO4.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
+      "background": "https://image.tmdb.org/t/p/original/xkKIruOg4NoADdPjJJrvfiJHRdZ.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/iwAKjzptuAS7ITJHMzvvzjPq8rV.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/364439/clearlogo/611cdffe048e4.png",
+      "posterShape": "portrait"
+    },
+    {
+      "id": "tt35685457",
+      "type": "series",
+      "name": "Tantara",
+      "description": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
+      "releaseInfo": "2026",
+      "rank": 3,
+      "imdbRating": 8,
+      "imdbId": "tt35685457",
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1798255884941/series-3.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/w0qAGvgbVBO1kjRJRPO6Mduz2tY.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+      "background": "https://image.tmdb.org/t/p/original/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/xq9KjNWb6tLSvUrcJk0ifFu6GR5.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/451186/clearlogo/6b14408737e99.png",
       "posterShape": "portrait"
     },
     {
@@ -95,7 +71,7 @@
       "name": "Frisco King",
       "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
       "releaseInfo": "2026-",
-      "rank": 5,
+      "rank": 4,
       "imdbRating": 7.2,
       "imdbId": "tt37196475",
       "genres": [
@@ -103,7 +79,7 @@
         "Drama",
         "Comedy"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1798169693031/series-5.png",
+      "poster": "https://posters-rank.vercel.app/image/1798255884941/series-4.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/pupHNLmRPcfUVHKPTwxZcLfDGDN.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
       "background": "https://image.tmdb.org/t/p/original/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
@@ -112,66 +88,47 @@
       "posterShape": "portrait"
     },
     {
-      "id": "tt27792190",
+      "id": "tt32375763",
       "type": "series",
-      "name": "Maxton Hall – The World Between Us",
-      "description": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
-      "releaseInfo": "2024-2026",
-      "rank": 6,
-      "imdbRating": 7.5,
-      "imdbId": "tt27792190",
+      "name": "12 12 12",
+      "description": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
+      "releaseInfo": "2026-",
+      "rank": 5,
+      "imdbRating": 5.6,
+      "imdbId": "tt32375763",
       "genres": [
+        "Action & Adventure",
+        "Crime",
         "Drama"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1798169693031/series-6.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/pUy4jEXXCKY0iW486NWj89chOLK.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/slKAbvY2CjAIyJFqoLSh1WICzg6.jpg",
-      "background": "https://image.tmdb.org/t/p/original/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/2w1CW39DnFXDwx9iDx9GNRxxsY0.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/443586/clearlogo/664b803de20ba.png",
+      "poster": "https://posters-rank.vercel.app/image/1798255884941/series-5.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/6whFyOhqKUsjyJYQvXXadEMkse0.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+      "background": "https://image.tmdb.org/t/p/original/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/z2op4oY7ob46BQrYNsNC7iBDVeO.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/450094/clearlogo/6aea249cb2df9.png",
       "posterShape": "portrait"
     },
     {
-      "id": "tt16358384",
+      "id": "tt26598805",
       "type": "series",
-      "name": "Tulsa King",
-      "description": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
-      "releaseInfo": "2022-",
-      "rank": 7,
-      "imdbRating": 7.9,
-      "imdbId": "tt16358384",
+      "name": "Nocturne",
+      "description": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
+      "releaseInfo": "2026-",
+      "rank": 6,
+      "imdbRating": 7.4,
+      "imdbId": "tt26598805",
       "genres": [
         "Crime",
         "Drama",
-        "Comedy"
+        "Mystery"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1798169693031/series-7.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/ro6mCt4rHkSrLpu86pphY8Jn2lb.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
-      "background": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/8sg6hDWHQLlcZYWQbJcfMKebxys.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/413215/clearlogo/63c60802ef8df.png",
-      "posterShape": "portrait"
-    },
-    {
-      "id": "tt8014982",
-      "type": "series",
-      "name": "The Body",
-      "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
-      "releaseInfo": "2026-",
-      "rank": 8,
-      "imdbRating": 7.3,
-      "imdbId": "tt8014982",
-      "genres": [
-        "Mystery",
-        "Drama"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1798169693031/series-8.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/nlmZnWtJwn5FnedWF52nHmdkNy.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
-      "background": "https://image.tmdb.org/t/p/original/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/p5kAcb0ve2RWOe0i1H8KRsUYl38.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/c7PCh5wDlXODksBXElQHiotV9M5.png",
+      "poster": "https://posters-rank.vercel.app/image/1798255884941/series-6.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/4drDox9ypUrAProgRNSQjrr6zQR.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
+      "background": "https://image.tmdb.org/t/p/original/sWahRDCekZhfmLfO6N9CAgRHuWz.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/yllwzRiqYnUXSV4TwvQz0MVstGL.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/430654/clearlogo/6b088e91458ff.png",
       "posterShape": "portrait"
     },
     {
@@ -180,7 +137,7 @@
       "name": "Signal",
       "description": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
       "releaseInfo": "2016-",
-      "rank": 9,
+      "rank": 7,
       "imdbRating": 8.4,
       "imdbId": "tt5332206",
       "genres": [
@@ -189,12 +146,55 @@
         "Sci-Fi & Fantasy",
         "Drama"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1798169693031/series-9.png",
+      "poster": "https://posters-rank.vercel.app/image/1798255884941/series-7.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/zMVcQIAAAyBgJNEZ4EY2gkd4HCJ.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
       "background": "https://image.tmdb.org/t/p/original/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
       "backdropPoster": "https://image.tmdb.org/t/p/original/c6x7ijSymT4kVMqlywwVnmaqyNP.jpg",
       "logo": "https://artworks.thetvdb.com/banners/v4/series/305167/clearlogo/6b25567fa8715.png",
+      "posterShape": "portrait"
+    },
+    {
+      "id": "tt16358384",
+      "type": "series",
+      "name": "Tulsa King",
+      "description": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
+      "releaseInfo": "2022-",
+      "rank": 8,
+      "imdbRating": 7.9,
+      "imdbId": "tt16358384",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Comedy"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1798255884941/series-8.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/ro6mCt4rHkSrLpu86pphY8Jn2lb.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
+      "background": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/8sg6hDWHQLlcZYWQbJcfMKebxys.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/413215/clearlogo/63c60802ef8df.png",
+      "posterShape": "portrait"
+    },
+    {
+      "id": "tt11041332",
+      "type": "series",
+      "name": "Yellowjackets",
+      "description": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
+      "releaseInfo": "2021-",
+      "rank": 9,
+      "imdbRating": 7.6,
+      "imdbId": "tt11041332",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1798255884941/series-9.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/zoZn9LLNPZvOhd6Pzt0qAYKirzk.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/fW8ZDhrle0t6gQ0FSrIMWqVhbMl.jpg",
+      "background": "https://image.tmdb.org/t/p/original/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/pP7K0FhNXzZd3J9Po0gXFzZ1Dpo.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/399731/clearlogo/619cd9f3a4a31.png",
       "posterShape": "portrait"
     },
     {
@@ -211,7 +211,7 @@
         "Drama",
         "Sci-Fi & Fantasy"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1798169693031/series-10.png",
+      "poster": "https://posters-rank.vercel.app/image/1798255884941/series-10.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/tS8PQabvc5jVTOYPyOQgOiotIK0.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
       "background": "https://image.tmdb.org/t/p/original/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
