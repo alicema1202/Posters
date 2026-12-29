@@ -1,6 +1,6 @@
 {
   "name": "TMDB Top 10 Series Today",
-  "updated": "2026-12-28T03:34:13.583Z",
+  "updated": "2026-12-29T05:03:23.501Z",
   "metas": [
     {
       "id": "tt13918446",
@@ -9,13 +9,13 @@
       "description": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
       "releaseInfo": "2026-",
       "rank": 1,
-      "imdbRating": null,
+      "imdbRating": 8.1,
       "imdbId": "tt13918446",
       "genres": [
         "Sci-Fi & Fantasy",
         "Action & Adventure"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1798428835083/series-1.png",
+      "poster": "https://posters-rank.vercel.app/image/1798520589344/series-1.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/73xNCNaMQNrLaOYozgSdfglqGxx.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
       "background": "https://image.tmdb.org/t/p/original/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
@@ -24,12 +24,35 @@
       "posterShape": "portrait"
     },
     {
+      "id": "tt5332206",
+      "type": "series",
+      "name": "Signal",
+      "description": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
+      "releaseInfo": "2016-2026",
+      "rank": 2,
+      "imdbRating": 8.4,
+      "imdbId": "tt5332206",
+      "genres": [
+        "Crime",
+        "Mystery",
+        "Sci-Fi & Fantasy",
+        "Drama"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1798520589344/series-2.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/zMVcQIAAAyBgJNEZ4EY2gkd4HCJ.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
+      "background": "https://image.tmdb.org/t/p/original/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/c6x7ijSymT4kVMqlywwVnmaqyNP.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/305167/clearlogo/6b25567fa8715.png",
+      "posterShape": "portrait"
+    },
+    {
       "id": "tt23664162",
       "type": "series",
       "name": "The Åre Murders",
       "description": "Two resourceful yet troubled detectives investigate a series of crimes in the snowy resort town of Åre.",
       "releaseInfo": "2025-",
-      "rank": 2,
+      "rank": 3,
       "imdbRating": 6.7,
       "imdbId": "tt23664162",
       "genres": [
@@ -37,7 +60,7 @@
         "Crime",
         "Mystery"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1798428835083/series-2.png",
+      "poster": "https://posters-rank.vercel.app/image/1798520589344/series-3.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/89BjD4K1xD4rEQxECk1Rj0XbGml.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/rnt9JgTtKGjrBe5sCegnbFP9MbV.jpg",
       "background": "https://image.tmdb.org/t/p/original/qlAayjAAB4VN9K7IatbHZ2jUFoW.jpg",
@@ -51,7 +74,7 @@
       "name": "Dexter: Resurrection",
       "description": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
       "releaseInfo": "2025-",
-      "rank": 3,
+      "rank": 4,
       "imdbRating": 9,
       "imdbId": "tt33043892",
       "genres": [
@@ -59,7 +82,7 @@
         "Drama",
         "Mystery"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1798428835083/series-3.png",
+      "poster": "https://posters-rank.vercel.app/image/1798520589344/series-4.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/9KIliGHB1FcIS39Ucmn1rLLID9C.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
       "background": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
@@ -73,13 +96,13 @@
       "name": "Tantara",
       "description": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
       "releaseInfo": "2026",
-      "rank": 4,
-      "imdbRating": 7.9,
+      "rank": 5,
+      "imdbRating": 8.1,
       "imdbId": "tt35685457",
       "genres": [
         "Drama"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1798428835083/series-4.png",
+      "poster": "https://posters-rank.vercel.app/image/1798520589344/series-5.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/w0qAGvgbVBO1kjRJRPO6Mduz2tY.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
       "background": "https://image.tmdb.org/t/p/original/dyTzrmDkl2lcV7vd9YvP2CKvwKX.jpg",
@@ -88,46 +111,25 @@
       "posterShape": "portrait"
     },
     {
-      "id": "tt27846061",
+      "id": "tt37196475",
       "type": "series",
-      "name": "Ludwig",
-      "description": "John Taylor lives in quiet solitude, designing puzzles for a living, under the nom-de-plume of 'Ludwig'. When his identical twin, James, disappears off the face of the earth, John takes over his brother's identity in a quest to discover his whereabouts.",
-      "releaseInfo": "2024-",
-      "rank": 5,
-      "imdbRating": 8.1,
-      "imdbId": "tt27846061",
+      "name": "Frisco King",
+      "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+      "releaseInfo": "2026-",
+      "rank": 6,
+      "imdbRating": 7.1,
+      "imdbId": "tt37196475",
       "genres": [
-        "Mystery",
         "Crime",
         "Drama",
         "Comedy"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1798428835083/series-5.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/ol2KdP81yW3hasVQvGDOqwUGdS7.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/6xpAG4tJKhRT6y2Uxw2nAJareoQ.jpg",
-      "background": "https://image.tmdb.org/t/p/original/9HQnJdzu92M81huqyT9jQQyaU6P.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/kw0VEcjPhpoF83NUoNd6mh2xsyq.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/435298/clearlogo/66f405b337fa9.png",
-      "posterShape": "portrait"
-    },
-    {
-      "id": "tt44981510",
-      "type": "series",
-      "name": "On Your Ground",
-      "description": "An ace baseball pitcher struggles to return after an accident – can a lawyer who had a crush on him in school help him find his spark again?",
-      "releaseInfo": "2026-",
-      "rank": 6,
-      "imdbRating": null,
-      "imdbId": "tt44981510",
-      "genres": [
-        "Drama"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1798428835083/series-6.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/9I8gtPFzp3RiAvOnrSKpPypQUCc.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/vpkVcAiesX8EPMnxfTKVeKDQ8aw.jpg",
-      "background": "https://image.tmdb.org/t/p/original/u6lLmH2AyIHhi2gRS7eOoYAbMF7.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/iSHhJGadglyicgVhNmnRmmGcbFT.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/469290/clearlogo/6b2156b16a726.png",
+      "poster": "https://posters-rank.vercel.app/image/1798520589344/series-6.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/3c3Dm37OvpSbO9v3vEI47Ctmb5M.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+      "background": "https://image.tmdb.org/t/p/original/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/xE8R9V6tW4wgxn6Q9H0K7Bh9ClP.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/464494/clearlogo/6b2792216005a.png",
       "posterShape": "portrait"
     },
     {
@@ -143,7 +145,7 @@
         "Drama",
         "Comedy"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1798428835083/series-7.png",
+      "poster": "https://posters-rank.vercel.app/image/1798520589344/series-7.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/zZvPLXYzHX5IelIrA1n7qTPCvO4.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
       "background": "https://image.tmdb.org/t/p/original/xkKIruOg4NoADdPjJJrvfiJHRdZ.jpg",
@@ -152,42 +154,20 @@
       "posterShape": "portrait"
     },
     {
-      "id": "tt37196475",
-      "type": "series",
-      "name": "Frisco King",
-      "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
-      "releaseInfo": "2026-",
-      "rank": 8,
-      "imdbRating": 7.1,
-      "imdbId": "tt37196475",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Comedy"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1798428835083/series-8.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/pupHNLmRPcfUVHKPTwxZcLfDGDN.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-      "background": "https://image.tmdb.org/t/p/original/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/xE8R9V6tW4wgxn6Q9H0K7Bh9ClP.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/464494/clearlogo/6b2792216005a.png",
-      "posterShape": "portrait"
-    },
-    {
       "id": "tt32375763",
       "type": "series",
       "name": "12 12 12",
       "description": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
       "releaseInfo": "2026",
-      "rank": 9,
-      "imdbRating": 5.8,
+      "rank": 8,
+      "imdbRating": 5.9,
       "imdbId": "tt32375763",
       "genres": [
         "Action & Adventure",
         "Crime",
         "Drama"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1798428835083/series-9.png",
+      "poster": "https://posters-rank.vercel.app/image/1798520589344/series-8.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/6whFyOhqKUsjyJYQvXXadEMkse0.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
       "background": "https://image.tmdb.org/t/p/original/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
@@ -201,7 +181,7 @@
       "name": "FROM",
       "description": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
       "releaseInfo": "2022-",
-      "rank": 10,
+      "rank": 9,
       "imdbRating": 7.7,
       "imdbId": "tt9813792",
       "genres": [
@@ -209,12 +189,32 @@
         "Drama",
         "Sci-Fi & Fantasy"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1798428835083/series-10.png",
+      "poster": "https://posters-rank.vercel.app/image/1798520589344/series-9.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/tS8PQabvc5jVTOYPyOQgOiotIK0.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
       "background": "https://image.tmdb.org/t/p/original/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
       "backdropPoster": "https://image.tmdb.org/t/p/original/mPFwg9BjfgSFcINA0U7i1lpQAIS.jpg",
       "logo": "https://artworks.thetvdb.com/banners/v4/series/401003/clearlogo/6206d93cdb469.png",
+      "posterShape": "portrait"
+    },
+    {
+      "id": "tt31938062",
+      "type": "series",
+      "name": "The Pitt",
+      "description": "The staff of Pittsburgh's Trauma Medical Center work around the clock to save lives in an overcrowded and underfunded emergency department.",
+      "releaseInfo": "2025-",
+      "rank": 10,
+      "imdbRating": 8.9,
+      "imdbId": "tt31938062",
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1798520589344/series-10.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/58uwPn7t9ZGZIRgzcBfxCv60GZ1.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
+      "background": "https://image.tmdb.org/t/p/original/7Sgo1XdCrIpJpiNsTPMi9vwKSuC.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/jLxZPL8OGvkiZW5J7uXN8RK8HCi.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/448176/clearlogo/675d049994d06.png",
       "posterShape": "portrait"
     }
   ]
