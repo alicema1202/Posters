@@ -1,6 +1,6 @@
 {
   "name": "TMDB Top 10 Series Today",
-  "updated": "2026-12-29T05:03:23.501Z",
+  "updated": "2026-12-30T03:52:47.431Z",
   "metas": [
     {
       "id": "tt13918446",
@@ -15,7 +15,7 @@
         "Sci-Fi & Fantasy",
         "Action & Adventure"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1798520589344/series-1.png",
+      "poster": "https://posters-rank.vercel.app/image/1798602761993/series-1.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/73xNCNaMQNrLaOYozgSdfglqGxx.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
       "background": "https://image.tmdb.org/t/p/original/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
@@ -38,7 +38,7 @@
         "Sci-Fi & Fantasy",
         "Drama"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1798520589344/series-2.png",
+      "poster": "https://posters-rank.vercel.app/image/1798602761993/series-2.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/zMVcQIAAAyBgJNEZ4EY2gkd4HCJ.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
       "background": "https://image.tmdb.org/t/p/original/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
@@ -47,34 +47,12 @@
       "posterShape": "portrait"
     },
     {
-      "id": "tt23664162",
-      "type": "series",
-      "name": "The Åre Murders",
-      "description": "Two resourceful yet troubled detectives investigate a series of crimes in the snowy resort town of Åre.",
-      "releaseInfo": "2025-",
-      "rank": 3,
-      "imdbRating": 6.7,
-      "imdbId": "tt23664162",
-      "genres": [
-        "Drama",
-        "Crime",
-        "Mystery"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1798520589344/series-3.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/89BjD4K1xD4rEQxECk1Rj0XbGml.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/rnt9JgTtKGjrBe5sCegnbFP9MbV.jpg",
-      "background": "https://image.tmdb.org/t/p/original/qlAayjAAB4VN9K7IatbHZ2jUFoW.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/yHJxRagDWqRDV5KNO9tj4um8IXW.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/458043/clearlogo/6b20bba3113a5.png",
-      "posterShape": "portrait"
-    },
-    {
       "id": "tt33043892",
       "type": "series",
       "name": "Dexter: Resurrection",
       "description": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
       "releaseInfo": "2025-",
-      "rank": 4,
+      "rank": 3,
       "imdbRating": 9,
       "imdbId": "tt33043892",
       "genres": [
@@ -82,7 +60,7 @@
         "Drama",
         "Mystery"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1798520589344/series-4.png",
+      "poster": "https://posters-rank.vercel.app/image/1798602761993/series-3.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/9KIliGHB1FcIS39Ucmn1rLLID9C.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
       "background": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
@@ -91,88 +69,25 @@
       "posterShape": "portrait"
     },
     {
-      "id": "tt35685457",
+      "id": "tt11691774",
       "type": "series",
-      "name": "Tantara",
-      "description": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
-      "releaseInfo": "2026",
-      "rank": 5,
-      "imdbRating": 8.1,
-      "imdbId": "tt35685457",
+      "name": "Only Murders in the Building",
+      "description": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
+      "releaseInfo": "2021-",
+      "rank": 4,
+      "imdbRating": 8,
+      "imdbId": "tt11691774",
       "genres": [
-        "Drama"
+        "Comedy",
+        "Mystery",
+        "Crime"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1798520589344/series-5.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/w0qAGvgbVBO1kjRJRPO6Mduz2tY.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-      "background": "https://image.tmdb.org/t/p/original/dyTzrmDkl2lcV7vd9YvP2CKvwKX.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/xq9KjNWb6tLSvUrcJk0ifFu6GR5.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/451186/clearlogo/6b14408737e99.png",
-      "posterShape": "portrait"
-    },
-    {
-      "id": "tt37196475",
-      "type": "series",
-      "name": "Frisco King",
-      "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
-      "releaseInfo": "2026-",
-      "rank": 6,
-      "imdbRating": 7.1,
-      "imdbId": "tt37196475",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Comedy"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1798520589344/series-6.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/3c3Dm37OvpSbO9v3vEI47Ctmb5M.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-      "background": "https://image.tmdb.org/t/p/original/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/xE8R9V6tW4wgxn6Q9H0K7Bh9ClP.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/464494/clearlogo/6b2792216005a.png",
-      "posterShape": "portrait"
-    },
-    {
-      "id": "tt8962124",
-      "type": "series",
-      "name": "Emily in Paris",
-      "description": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
-      "releaseInfo": "2020-2026",
-      "rank": 7,
-      "imdbRating": 6.8,
-      "imdbId": "tt8962124",
-      "genres": [
-        "Drama",
-        "Comedy"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1798520589344/series-7.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/zZvPLXYzHX5IelIrA1n7qTPCvO4.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
-      "background": "https://image.tmdb.org/t/p/original/xkKIruOg4NoADdPjJJrvfiJHRdZ.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/iwAKjzptuAS7ITJHMzvvzjPq8rV.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/364439/clearlogo/611cdffe048e4.png",
-      "posterShape": "portrait"
-    },
-    {
-      "id": "tt32375763",
-      "type": "series",
-      "name": "12 12 12",
-      "description": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
-      "releaseInfo": "2026",
-      "rank": 8,
-      "imdbRating": 5.9,
-      "imdbId": "tt32375763",
-      "genres": [
-        "Action & Adventure",
-        "Crime",
-        "Drama"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1798520589344/series-8.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/6whFyOhqKUsjyJYQvXXadEMkse0.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-      "background": "https://image.tmdb.org/t/p/original/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/z2op4oY7ob46BQrYNsNC7iBDVeO.jpg",
-      "logo": "https://artworks.thetvdb.com/banners/v4/series/450094/clearlogo/6aea249cb2df9.png",
+      "poster": "https://posters-rank.vercel.app/image/1798602761993/series-4.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/u3Q4UXvBqC5mH6AQY14KPXtAy0K.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
+      "background": "https://image.tmdb.org/t/p/original/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/gGHKAlge8qI2ERnVNAlHQ6fGPrI.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/399959/clearlogo/641622126ada7.png",
       "posterShape": "portrait"
     },
     {
@@ -181,7 +96,7 @@
       "name": "FROM",
       "description": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
       "releaseInfo": "2022-",
-      "rank": 9,
+      "rank": 5,
       "imdbRating": 7.7,
       "imdbId": "tt9813792",
       "genres": [
@@ -189,7 +104,7 @@
         "Drama",
         "Sci-Fi & Fantasy"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1798520589344/series-9.png",
+      "poster": "https://posters-rank.vercel.app/image/1798602761993/series-5.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/tS8PQabvc5jVTOYPyOQgOiotIK0.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
       "background": "https://image.tmdb.org/t/p/original/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
@@ -198,23 +113,109 @@
       "posterShape": "portrait"
     },
     {
+      "id": "tt23664162",
+      "type": "series",
+      "name": "The Åre Murders",
+      "description": "Two resourceful yet troubled detectives investigate a series of crimes in the snowy resort town of Åre.",
+      "releaseInfo": "2025-",
+      "rank": 6,
+      "imdbRating": 6.7,
+      "imdbId": "tt23664162",
+      "genres": [
+        "Drama",
+        "Crime",
+        "Mystery"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1798602761993/series-6.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/89BjD4K1xD4rEQxECk1Rj0XbGml.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/rnt9JgTtKGjrBe5sCegnbFP9MbV.jpg",
+      "background": "https://image.tmdb.org/t/p/original/qlAayjAAB4VN9K7IatbHZ2jUFoW.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/yHJxRagDWqRDV5KNO9tj4um8IXW.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/458043/clearlogo/6b20bba3113a5.png",
+      "posterShape": "portrait"
+    },
+    {
+      "id": "tt37196475",
+      "type": "series",
+      "name": "Frisco King",
+      "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+      "releaseInfo": "2026-",
+      "rank": 7,
+      "imdbRating": 7.1,
+      "imdbId": "tt37196475",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Comedy"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1798602761993/series-7.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/3c3Dm37OvpSbO9v3vEI47Ctmb5M.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+      "background": "https://image.tmdb.org/t/p/original/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/xE8R9V6tW4wgxn6Q9H0K7Bh9ClP.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/464494/clearlogo/6b2792216005a.png",
+      "posterShape": "portrait"
+    },
+    {
       "id": "tt31938062",
       "type": "series",
       "name": "The Pitt",
       "description": "The staff of Pittsburgh's Trauma Medical Center work around the clock to save lives in an overcrowded and underfunded emergency department.",
       "releaseInfo": "2025-",
-      "rank": 10,
+      "rank": 8,
       "imdbRating": 8.9,
       "imdbId": "tt31938062",
       "genres": [
         "Drama"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1798520589344/series-10.png",
+      "poster": "https://posters-rank.vercel.app/image/1798602761993/series-8.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/58uwPn7t9ZGZIRgzcBfxCv60GZ1.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
       "background": "https://image.tmdb.org/t/p/original/7Sgo1XdCrIpJpiNsTPMi9vwKSuC.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/jLxZPL8OGvkiZW5J7uXN8RK8HCi.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/qhm9MtKbswH0lSJY3uieKjuucwM.jpg",
       "logo": "https://artworks.thetvdb.com/banners/v4/series/448176/clearlogo/675d049994d06.png",
+      "posterShape": "portrait"
+    },
+    {
+      "id": "tt8014982",
+      "type": "series",
+      "name": "The Body",
+      "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
+      "releaseInfo": "2026-",
+      "rank": 9,
+      "imdbRating": 7.3,
+      "imdbId": "tt8014982",
+      "genres": [
+        "Mystery",
+        "Drama"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1798602761993/series-9.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/nlmZnWtJwn5FnedWF52nHmdkNy.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
+      "background": "https://image.tmdb.org/t/p/original/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/p5kAcb0ve2RWOe0i1H8KRsUYl38.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/c7PCh5wDlXODksBXElQHiotV9M5.png",
+      "posterShape": "portrait"
+    },
+    {
+      "id": "tt8962124",
+      "type": "series",
+      "name": "Emily in Paris",
+      "description": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
+      "releaseInfo": "2020-2026",
+      "rank": 10,
+      "imdbRating": 6.8,
+      "imdbId": "tt8962124",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1798602761993/series-10.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/zZvPLXYzHX5IelIrA1n7qTPCvO4.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
+      "background": "https://image.tmdb.org/t/p/original/xkKIruOg4NoADdPjJJrvfiJHRdZ.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/iwAKjzptuAS7ITJHMzvvzjPq8rV.jpg",
+      "logo": "https://artworks.thetvdb.com/banners/v4/series/364439/clearlogo/611cdffe048e4.png",
       "posterShape": "portrait"
     }
   ]

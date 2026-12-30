@@ -1,6 +1,6 @@
 {
   "name": "TMDB Top 10 Movies Today",
-  "updated": "2026-12-29T05:03:23.501Z",
+  "updated": "2026-12-30T03:52:47.430Z",
   "metas": [
     {
       "id": "tt32558705",
@@ -16,7 +16,7 @@
       ],
       "imdbRating": 7.4,
       "imdbId": "tt32558705",
-      "poster": "https://posters-rank.vercel.app/image/1798520589344/movie-landscape1.png",
+      "poster": "https://posters-rank.vercel.app/image/1798602761993/movie-landscape1.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/6nhIBKWA0utSqCjpOpDMC2jh2Kn.jpg",
       "background": "https://image.tmdb.org/t/p/original/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
@@ -37,7 +37,7 @@
       ],
       "imdbRating": 7.5,
       "imdbId": "tt31450459",
-      "poster": "https://posters-rank.vercel.app/image/1798520589344/movie-landscape2.png",
+      "poster": "https://posters-rank.vercel.app/image/1798602761993/movie-landscape2.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/2ikG6AQhfhdas2pIsctPMEzSRJm.jpg",
       "background": "https://image.tmdb.org/t/p/original/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
@@ -46,24 +46,45 @@
       "posterShape": "landscape"
     },
     {
+      "id": "tt34966140",
+      "type": "movie",
+      "name": "Focker In-Law",
+      "description": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
+      "releaseInfo": "2026",
+      "rank": 3,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "imdbRating": 6.3,
+      "imdbId": "tt34966140",
+      "poster": "https://posters-rank.vercel.app/image/1798602761993/movie-landscape3.png",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
+      "HDPoster": "https://image.tmdb.org/t/p/original/5eXAgqztpwmihfUlnr4020c1FuV.jpg",
+      "background": "https://image.tmdb.org/t/p/original/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/hs8Ymk4p0EGrDvHnPrr7NrR6lug.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/xwUjpxnvYxQs6u79PLf7cHHc2tQ.png",
+      "posterShape": "landscape"
+    },
+    {
       "id": "tt38773219",
       "type": "movie",
       "name": "Ebenezer",
       "description": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
       "releaseInfo": "2026",
-      "rank": 3,
+      "rank": 4,
       "genres": [
         "Fantasy",
         "Comedy"
       ],
       "imdbRating": 7.1,
       "imdbId": "tt38773219",
-      "poster": "https://posters-rank.vercel.app/image/1798520589344/movie-landscape3.png",
+      "poster": "https://posters-rank.vercel.app/image/1798602761993/movie-landscape4.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/1xlpGn67p0rYP9tJq5W0H8NGXsL.jpg",
       "background": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
       "backdropPoster": "https://image.tmdb.org/t/p/original/5J00g52JePaoJpRjq4yfpMMxrZL.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/7sOSDgy7H5tYKBw4f2kkEcATDTT.png",
+      "logo": "https://image.tmdb.org/t/p/original/aHgQzaMPhqSzXgwft1PQNEnZSPY.svg",
       "posterShape": "landscape"
     },
     {
@@ -72,7 +93,7 @@
       "name": "Spider-Man: Brand New Day",
       "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "releaseInfo": "2026",
-      "rank": 4,
+      "rank": 5,
       "genres": [
         "Science Fiction",
         "Action",
@@ -80,10 +101,10 @@
       ],
       "imdbRating": 7.8,
       "imdbId": "tt22084616",
-      "poster": "https://posters-rank.vercel.app/image/1798520589344/movie-landscape4.png",
+      "poster": "https://posters-rank.vercel.app/image/1798602761993/movie-landscape5.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/f9mM7tDrZ3LlHPQu9I5A6TTxTb9.jpg",
-      "background": "https://image.tmdb.org/t/p/original/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+      "background": "https://image.tmdb.org/t/p/original/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
       "backdropPoster": "https://image.tmdb.org/t/p/original/yxOxOBxspl3NgC676W62G02g1cR.jpg",
       "logo": "https://image.tmdb.org/t/p/original/dGMb0iSnNp7UMAHkKX63Kh6AJvy.png",
       "posterShape": "landscape"
@@ -94,7 +115,7 @@
       "name": "The Odyssey",
       "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
       "releaseInfo": "2026",
-      "rank": 5,
+      "rank": 6,
       "genres": [
         "Adventure",
         "Action",
@@ -102,7 +123,7 @@
       ],
       "imdbRating": 8.3,
       "imdbId": "tt33764258",
-      "poster": "https://posters-rank.vercel.app/image/1798520589344/movie-landscape5.png",
+      "poster": "https://posters-rank.vercel.app/image/1798602761993/movie-landscape6.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/wkEZ7YmWdn7GeFBoNz2RAiLlwDB.jpg",
       "background": "https://image.tmdb.org/t/p/original/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
@@ -111,26 +132,25 @@
       "posterShape": "landscape"
     },
     {
-      "id": "tt18270542",
+      "id": "tt34206385",
       "type": "movie",
-      "name": "Ray Gunn",
-      "description": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+      "name": "Primetime",
+      "description": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
       "releaseInfo": "2026",
-      "rank": 6,
+      "rank": 7,
       "genres": [
-        "Animation",
-        "Science Fiction",
-        "Crime",
-        "Mystery"
+        "Thriller",
+        "Drama",
+        "Crime"
       ],
-      "imdbRating": 7.4,
-      "imdbId": "tt18270542",
-      "poster": "https://posters-rank.vercel.app/image/1798520589344/movie-landscape6.png",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "HDPoster": "https://image.tmdb.org/t/p/original/gffUh2PKbBepST6eh7ZAOKpVOhC.jpg",
-      "background": "https://image.tmdb.org/t/p/original/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/xdEnDobjfy9iHP3veDT3GQeI0JC.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/eddnqbuR4wCD8qLwHbtuDIgoCTE.png",
+      "imdbRating": 6.8,
+      "imdbId": "tt34206385",
+      "poster": "https://posters-rank.vercel.app/image/1798602761993/movie-landscape7.png",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
+      "HDPoster": "https://image.tmdb.org/t/p/original/vEpJQmwO7iMMPrJzH00AQrQVmOs.jpg",
+      "background": "https://image.tmdb.org/t/p/original/sEsMwSDUWGIx9EfNxzM6KzVSsSQ.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/fB1eePpmuAUgAjqeq9vh3suYSjy.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/4cE5EHq7ifeBmsINDtvdwCKecNv.png",
       "posterShape": "landscape"
     },
     {
@@ -139,42 +159,19 @@
       "name": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
       "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
       "releaseInfo": "2026",
-      "rank": 7,
+      "rank": 8,
       "genres": [
         "Comedy",
         "Crime"
       ],
       "imdbRating": 7.4,
       "imdbId": "tt36408401",
-      "poster": "https://posters-rank.vercel.app/image/1798520589344/movie-landscape7.png",
+      "poster": "https://posters-rank.vercel.app/image/1798602761993/movie-landscape8.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/9pqKz05V2l2ALgyk6JFa3tbfbCX.jpg",
       "background": "https://image.tmdb.org/t/p/original/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
       "backdropPoster": "https://image.tmdb.org/t/p/original/tbHFwMwGaD8wmym1Vm60sKHzhE8.jpg",
       "logo": "https://image.tmdb.org/t/p/original/kzuF8jo49x9a1dqQYPOqvfC9t1x.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "tt2056785",
-      "type": "movie",
-      "name": "Wildwood",
-      "description": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
-      "releaseInfo": "2026",
-      "rank": 8,
-      "genres": [
-        "Animation",
-        "Fantasy",
-        "Adventure",
-        "Family"
-      ],
-      "imdbRating": 8.3,
-      "imdbId": "tt2056785",
-      "poster": "https://posters-rank.vercel.app/image/1798520589344/movie-landscape8.png",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
-      "HDPoster": "https://image.tmdb.org/t/p/original/1CENaUiv104BzYJGeDmHJen0oEH.jpg",
-      "background": "https://image.tmdb.org/t/p/original/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/8h6xjEJr7eC2NvS3sthtCaHMLJg.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/g9MoyXHtNgaR1UC2MoztL80iZl3.png",
       "posterShape": "landscape"
     },
     {
@@ -190,7 +187,7 @@
       ],
       "imdbRating": 7.8,
       "imdbId": "tt37287335",
-      "poster": "https://posters-rank.vercel.app/image/1798520589344/movie-landscape9.png",
+      "poster": "https://posters-rank.vercel.app/image/1798602761993/movie-landscape9.png",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
       "HDPoster": "https://image.tmdb.org/t/p/original/e1qJyp8AE5ejXAaQjxWPTsWeTb.jpg",
       "background": "https://image.tmdb.org/t/p/original/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
@@ -199,25 +196,26 @@
       "posterShape": "landscape"
     },
     {
-      "id": "tt34206385",
+      "id": "tt18270542",
       "type": "movie",
-      "name": "Primetime",
-      "description": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
+      "name": "Ray Gunn",
+      "description": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
       "releaseInfo": "2026",
       "rank": 10,
       "genres": [
-        "Thriller",
-        "Drama",
-        "Crime"
+        "Animation",
+        "Science Fiction",
+        "Crime",
+        "Mystery"
       ],
-      "imdbRating": 6.8,
-      "imdbId": "tt34206385",
-      "poster": "https://posters-rank.vercel.app/image/1798520589344/movie-landscape10.png",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/vuhUSvoR20hbYqOdjPCAVobFdbA.jpg",
-      "HDPoster": "https://image.tmdb.org/t/p/original/vEpJQmwO7iMMPrJzH00AQrQVmOs.jpg",
-      "background": "https://image.tmdb.org/t/p/original/sEsMwSDUWGIx9EfNxzM6KzVSsSQ.jpg",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/fB1eePpmuAUgAjqeq9vh3suYSjy.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/4cE5EHq7ifeBmsINDtvdwCKecNv.png",
+      "imdbRating": 7.4,
+      "imdbId": "tt18270542",
+      "poster": "https://posters-rank.vercel.app/image/1798602761993/movie-landscape10.png",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+      "HDPoster": "https://image.tmdb.org/t/p/original/gffUh2PKbBepST6eh7ZAOKpVOhC.jpg",
+      "background": "https://image.tmdb.org/t/p/original/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/xdEnDobjfy9iHP3veDT3GQeI0JC.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/eddnqbuR4wCD8qLwHbtuDIgoCTE.png",
       "posterShape": "landscape"
     }
   ]
