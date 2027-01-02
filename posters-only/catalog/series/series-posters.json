@@ -1,6 +1,6 @@
 {
   "name": "TMDB Top 10 Series Today",
-  "updated": "2027-01-01T04:15:07.270Z",
+  "updated": "2027-01-02T03:49:24.678Z",
   "metas": [
     {
       "id": "tt13918446",
@@ -15,10 +15,10 @@
         "Sci-Fi & Fantasy",
         "Action & Adventure"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1798776893340/series-1.png",
+      "poster": "https://posters-rank.vercel.app/image/1798861748761/series-1.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/73xNCNaMQNrLaOYozgSdfglqGxx.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
-      "background": "https://posters-rank.vercel.app/image/1798776893340/series-landscape1.png",
+      "background": "https://posters-rank.vercel.app/image/1798861748761/series-landscape1.png",
       "backdropPoster": "https://image.tmdb.org/t/p/original/bqR3sBCS2vObgalpsOQMczjklci.jpg"
     },
     {
@@ -35,127 +35,69 @@
         "Drama",
         "Mystery"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1798776893340/series-2.png",
+      "poster": "https://posters-rank.vercel.app/image/1798861748761/series-2.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/9KIliGHB1FcIS39Ucmn1rLLID9C.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
-      "background": "https://posters-rank.vercel.app/image/1798776893340/series-landscape2.png",
+      "background": "https://posters-rank.vercel.app/image/1798861748761/series-landscape2.png",
       "backdropPoster": "https://image.tmdb.org/t/p/original/m146j8Jdfnblx0ApCda8DpfxEEC.jpg"
     },
     {
-      "id": "tt5332206",
+      "id": "tt43630561",
       "type": "series",
-      "name": "Signal",
-      "description": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
-      "releaseInfo": "2016-2026",
+      "name": "The Day",
+      "description": "In a tense one-day heist, lead negotiator DI Voxley forms an unlikely alliance with hostage-taker Luke. Told from dual perspectives, Vox is determined to secure the hostages' safety while Luke grapples with other personal motives.",
+      "releaseInfo": "2026-",
       "rank": 3,
-      "imdbRating": 8.4,
-      "imdbId": "tt5332206",
+      "imdbRating": null,
+      "imdbId": "tt43630561",
+      "genres": [
+        "Drama"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1798861748761/series-3.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/a2p6znWFwmgGU0XiSGtpSkvx6wL.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/6hns2Gfo7U3ageBUGrNfDkW8SmU.jpg",
+      "background": "https://posters-rank.vercel.app/image/1798861748761/series-landscape3.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/46pZiCQzGABZHzQ028tMjfUAN4t.jpg"
+    },
+    {
+      "id": "tt13622776",
+      "type": "series",
+      "name": "Ahsoka",
+      "description": "Former Jedi Knight Ahsoka Tano investigates an emerging threat to a vulnerable galaxy.",
+      "releaseInfo": "2023-",
+      "rank": 4,
+      "imdbRating": 7.4,
+      "imdbId": "tt13622776",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Action & Adventure",
+        "Drama"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1798861748761/series-4.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/mzBsZtr8ePoec8Iuh3E6pJOck6.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/eiJeWeCAEZAmRppnXHiTWDcCd3Q.jpg",
+      "background": "https://posters-rank.vercel.app/image/1798861748761/series-landscape4.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/eSSpDAvWfpASFacpG3p88fH9Go5.jpg"
+    },
+    {
+      "id": "tt37196475",
+      "type": "series",
+      "name": "Frisco King",
+      "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+      "releaseInfo": "2026-",
+      "rank": 5,
+      "imdbRating": 7.1,
+      "imdbId": "tt37196475",
       "genres": [
         "Crime",
-        "Mystery",
-        "Sci-Fi & Fantasy",
-        "Drama"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1798776893340/series-3.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/zMVcQIAAAyBgJNEZ4EY2gkd4HCJ.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
-      "background": "https://posters-rank.vercel.app/image/1798776893340/series-landscape3.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/c6x7ijSymT4kVMqlywwVnmaqyNP.jpg"
-    },
-    {
-      "id": "tt9813792",
-      "type": "series",
-      "name": "FROM",
-      "description": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
-      "releaseInfo": "2022-",
-      "rank": 4,
-      "imdbRating": 7.7,
-      "imdbId": "tt9813792",
-      "genres": [
-        "Mystery",
         "Drama",
-        "Sci-Fi & Fantasy"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1798776893340/series-4.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/tS8PQabvc5jVTOYPyOQgOiotIK0.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
-      "background": "https://posters-rank.vercel.app/image/1798776893340/series-landscape4.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/mPFwg9BjfgSFcINA0U7i1lpQAIS.jpg"
-    },
-    {
-      "id": "tt31938062",
-      "type": "series",
-      "name": "The Pitt",
-      "description": "The staff of Pittsburgh's Trauma Medical Center work around the clock to save lives in an overcrowded and underfunded emergency department.",
-      "releaseInfo": "2025-",
-      "rank": 5,
-      "imdbRating": 8.9,
-      "imdbId": "tt31938062",
-      "genres": [
-        "Drama"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1798776893340/series-5.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/58uwPn7t9ZGZIRgzcBfxCv60GZ1.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
-      "background": "https://posters-rank.vercel.app/image/1798776893340/series-landscape5.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/qhm9MtKbswH0lSJY3uieKjuucwM.jpg"
-    },
-    {
-      "id": "tt0096697",
-      "type": "series",
-      "name": "The Simpsons",
-      "description": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
-      "releaseInfo": "1989-",
-      "rank": 6,
-      "imdbRating": 8.6,
-      "imdbId": "tt0096697",
-      "genres": [
-        "Animation",
         "Comedy"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1798776893340/series-6.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/meRgydG6BdN9S2jML4fMYWSLdoq.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
-      "background": "https://posters-rank.vercel.app/image/1798776893340/series-landscape6.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/5NW6rUmsJSxtcdL3FgF6vq9Aanr.jpg"
-    },
-    {
-      "id": "tt8014982",
-      "type": "series",
-      "name": "The Body",
-      "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
-      "releaseInfo": "2026-",
-      "rank": 7,
-      "imdbRating": 7.3,
-      "imdbId": "tt8014982",
-      "genres": [
-        "Mystery",
-        "Drama"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1798776893340/series-7.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/nlmZnWtJwn5FnedWF52nHmdkNy.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
-      "background": "https://posters-rank.vercel.app/image/1798776893340/series-landscape7.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/p5kAcb0ve2RWOe0i1H8KRsUYl38.jpg"
-    },
-    {
-      "id": "tt31710249",
-      "type": "series",
-      "name": "Stick",
-      "description": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi—a teenage phenom with immense potential—and maybe save himself.",
-      "releaseInfo": "2025-",
-      "rank": 8,
-      "imdbRating": 7.3,
-      "imdbId": "tt31710249",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "poster": "https://posters-rank.vercel.app/image/1798776893340/series-8.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/uRS08GWEE8FqYmoQcSMA1xGioW9.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/3zkHz1s4PpukMJRs3npzbGK10iV.jpg",
-      "background": "https://posters-rank.vercel.app/image/1798776893340/series-landscape8.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/qGNdgWQdRzAWigtoWANIFrDLmV9.jpg"
+      "poster": "https://posters-rank.vercel.app/image/1798861748761/series-5.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/3c3Dm37OvpSbO9v3vEI47Ctmb5M.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+      "background": "https://posters-rank.vercel.app/image/1798861748761/series-landscape5.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/xE8R9V6tW4wgxn6Q9H0K7Bh9ClP.jpg"
     },
     {
       "id": "tt21263178",
@@ -163,36 +105,92 @@
       "name": "Black Snow",
       "description": "Unsolved murders, missing people, cold cases. How do you cope with not knowing what happened? Detective James Cormack (Travis Fimmel) is focused on solving cold-case mysteries. At the same time, he’s haunted by his personal quest to find his younger brother, who vanished when they were children.",
       "releaseInfo": "2023-",
-      "rank": 9,
+      "rank": 6,
       "imdbRating": 7.3,
       "imdbId": "tt21263178",
       "genres": [
         "Crime"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1798776893340/series-9.png",
+      "poster": "https://posters-rank.vercel.app/image/1798861748761/series-6.png",
       "HDPoster": "https://image.tmdb.org/t/p/original/irdd9bx3qS1WvvL4bXfPYWeX7Z9.jpg",
       "tmdbPoster": "https://image.tmdb.org/t/p/w500/8cYzv4vR2u4IA8rx7yk0r8P8uIp.jpg",
-      "background": "https://posters-rank.vercel.app/image/1798776893340/series-landscape9.png",
+      "background": "https://posters-rank.vercel.app/image/1798861748761/series-landscape6.png",
       "backdropPoster": "https://image.tmdb.org/t/p/original/qUcH8JtwMm2pFOoIvCrN4Gf6RnA.jpg"
     },
     {
-      "id": "tt23112594",
+      "id": "tt11041332",
       "type": "series",
-      "name": "VisionQuest",
-      "description": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
-      "releaseInfo": "2026",
-      "rank": 10,
+      "name": "Yellowjackets",
+      "description": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
+      "releaseInfo": "2021-",
+      "rank": 7,
       "imdbRating": 7.6,
-      "imdbId": "tt23112594",
+      "imdbId": "tt11041332",
       "genres": [
-        "Sci-Fi & Fantasy",
+        "Drama",
+        "Mystery"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1798861748761/series-7.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/zoZn9LLNPZvOhd6Pzt0qAYKirzk.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/fW8ZDhrle0t6gQ0FSrIMWqVhbMl.jpg",
+      "background": "https://posters-rank.vercel.app/image/1798861748761/series-landscape7.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/pP7K0FhNXzZd3J9Po0gXFzZ1Dpo.jpg"
+    },
+    {
+      "id": "tt31938062",
+      "type": "series",
+      "name": "The Pitt",
+      "description": "The staff of Pittsburgh's Trauma Medical Center work around the clock to save lives in an overcrowded and underfunded emergency department.",
+      "releaseInfo": "2025-",
+      "rank": 8,
+      "imdbRating": 8.9,
+      "imdbId": "tt31938062",
+      "genres": [
         "Drama"
       ],
-      "poster": "https://posters-rank.vercel.app/image/1798776893340/series-10.png",
-      "HDPoster": "https://image.tmdb.org/t/p/original/hzuvw1ypblYg2uJxVgz1dkeIvKd.jpg",
-      "tmdbPoster": "https://image.tmdb.org/t/p/w500/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
-      "background": "https://posters-rank.vercel.app/image/1798776893340/series-landscape10.png",
-      "backdropPoster": "https://image.tmdb.org/t/p/original/jfltxthL5nDD14AxOd6gxbBYX6v.jpg"
+      "poster": "https://posters-rank.vercel.app/image/1798861748761/series-8.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/58uwPn7t9ZGZIRgzcBfxCv60GZ1.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
+      "background": "https://posters-rank.vercel.app/image/1798861748761/series-landscape8.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/qhm9MtKbswH0lSJY3uieKjuucwM.jpg"
+    },
+    {
+      "id": "tt9813792",
+      "type": "series",
+      "name": "FROM",
+      "description": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
+      "releaseInfo": "2022-",
+      "rank": 9,
+      "imdbRating": 7.7,
+      "imdbId": "tt9813792",
+      "genres": [
+        "Mystery",
+        "Drama",
+        "Sci-Fi & Fantasy"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1798861748761/series-9.png",
+      "HDPoster": "https://image.tmdb.org/t/p/original/tS8PQabvc5jVTOYPyOQgOiotIK0.jpg",
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
+      "background": "https://posters-rank.vercel.app/image/1798861748761/series-landscape9.png",
+      "backdropPoster": "https://image.tmdb.org/t/p/original/mPFwg9BjfgSFcINA0U7i1lpQAIS.jpg"
+    },
+    {
+      "id": "tt30817086",
+      "type": "series",
+      "name": "Old Dog, New Tricks",
+      "description": "Cash-strapped vet Antón takes a job at a fancy pet store, going from treating rural farm animals to peddling premium treats for pampered pooches.",
+      "releaseInfo": "2025-",
+      "rank": 10,
+      "imdbRating": 7,
+      "imdbId": "tt30817086",
+      "genres": [
+        "Comedy"
+      ],
+      "poster": "https://posters-rank.vercel.app/image/1798861748761/series-10.png",
+      "HDPoster": null,
+      "tmdbPoster": "https://image.tmdb.org/t/p/w500/UgYg7GY6LYQnGhCmt1PQ7OhwEU.jpg",
+      "background": "https://posters-rank.vercel.app/image/1798861748761/series-landscape10.png",
+      "backdropPoster": null
     }
   ]
 }
